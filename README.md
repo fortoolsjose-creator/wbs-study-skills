@@ -9,7 +9,7 @@ A Claude skill for Warwick Business School students. It combines a research pipe
 - Busca fuentes académicas, abre la página de la revista o del índice para confirmar autores, año, DOI y resumen, y entrega un dossier con referencias en Harvard.
 - Escribe bibliografías anotadas, ensayos, reportes y resúmenes ejecutivos, con una autoauditoría contra los criterios de "AI slop" que mencionan los profesores.
 - Entrega con cada trabajo una nota de uso de IA lista para copiar al formulario de declaración.
-- Trae el paquete de IB1450: proyecto grupal de sostenibilidad, juicio profesional, fundamentos de negocio, hábitos de participación.
+- Trae el paquete de IB1450: proyecto grupal de sostenibilidad (brief, entregables semanales, notas de indagación, presentaciones, calendario 2026), juicio profesional (clase de la semana 8 y un examen anterior), fundamentos de negocio (clase general y clase de la semana 7 sobre organización y trabajo), reglas de escritura del Toolkit de WBS (párrafos, transiciones, ensayo, informe, resumen ejecutivo, recomendaciones) y hábitos de participación.
 - Otras materias se agregan llenando `skills/deep-research-wbs/wbs/templates/module-profile.md`.
 
 ## Instalación
@@ -26,7 +26,7 @@ claude.ai: comprime la carpeta `deep-research-wbs` en un `.zip`, renómbralo a `
 
 ## system-wbs: la metodología de trabajo
 
-`skills/system-wbs` es el playbook que ordena el trabajo en cualquier tarea de WBS. Dice qué skill se invoca en cada paso (`deep-research-wbs`, `scientific-critical-thinking`, `critical-thinking-logical-reasoning`, `no-ai-slop`, `humanizer`, más `pptx`, `brainstorming` y `ux-writing` cuando hacen falta), qué sale de cada paso y qué tiene que cumplirse antes de seguir. Trae una regla de alcance: primero trabaja solo con lo que cubre el módulo y pide permiso, con una explicación simple, antes de usar temas más profesionales que el módulo no cubre. También trae el flujo para dar feedback a otro grupo y la nota de uso de IA con las skills realmente invocadas.
+`skills/system-wbs` es el playbook que ordena el trabajo en cualquier tarea de WBS. Dice qué skill se invoca en cada paso (`deep-research-wbs`, `scientific-critical-thinking`, `critical-thinking-logical-reasoning`, `no-ai-slop`, `humanizer`, más `pptx`, `brainstorming` y `ux-writing` cuando hacen falta), qué sale de cada paso y qué tiene que cumplirse antes de seguir. Trae la ruta de trabajo para cada entregable del proyecto grupal (bibliografía anotada, notas de indagación, borradores, resumen ejecutivo, recomendaciones, presentaciones) y para el ensayo individual. Trae una regla de alcance: primero trabaja solo con lo que cubre el módulo y pide permiso, con una explicación simple, antes de usar temas más profesionales que el módulo no cubre. También trae el flujo para dar feedback a otro grupo y la nota de uso de IA con las skills realmente invocadas.
 
 Instalación en Claude Code: copia `skills/system-wbs` a `~/.claude/skills/`. En claude.ai, sube `system-wbs.skill` en Settings > Capabilities > Skills.
 

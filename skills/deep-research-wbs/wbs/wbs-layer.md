@@ -42,7 +42,8 @@ End each assessed deliverable with a short, ready-to-paste note: tools and what 
 | The student says | Run | Delivery format |
 |---|---|---|
 | "Find sources", "references", "literature for my section" | `lit-review` (or `quick` for a small ask) | Source dossier (`wbs/templates/source-dossier.md`), formatted references |
-| "Annotated bibliography" | `lit-review` | Finished annotations (`wbs/templates/annotated-bibliography-entry.md`) |
+| "Annotated bibliography" | `lit-review` | Finished annotations: summary, evaluation, relevance, 100 to 300 words each (`wbs/templates/annotated-bibliography-entry.md`) |
+| "Inquiry note", "reflection" on the group process | Write from the student's record of what happened | 400-word note (800 for the final), `wbs/templates/inquiry-note.md` |
 | "Is this claim true?" | `fact-check` | Verdict per claim with evidence and levels |
 | "Is this article good enough to cite?" | `review` | Quality grade and caveats |
 | "Systematic or scoping review" | `systematic-review` | PRISMA-style report |
@@ -59,12 +60,12 @@ Where the base skill says to send paper writing to `academic-paper`, use this la
 
 - `wbs/source-dossier-workflow.md`: search, verify, rank and deliver sources, with V1 to V4 levels and pairing with the pipeline's checks.
 - `wbs/critical-thinking.md`: claim, evidence, reasoning, the five plain questions, worked exercises.
-- `wbs/writing-and-argument.md`: paragraph pattern, slop detector, review protocol, executive summary, board-report skeleton.
+- `wbs/writing-and-argument.md`: paragraph pattern and rules, transitions, analytical and evaluative writing, essay and report structure, slop detector, review protocol, argument mapping, executive summary, recommendations, board-report skeleton.
 - `wbs/ai-authorship.md`: what WBS means by AI slop and human authorship (Drive, Shape, Own), the 4D framework, prompt patterns.
 - `wbs/study-modes.md`: quiz, teach-back, reflection and planning modes.
-- `wbs/modules/ib1450/`: module pack with university expectations, group project, professional judgement, business foundations.
-- `wbs/templates/`: dossier, annotated entry, worksheet, AI log, declaration draft, Team AI map, participation tracker, module profile.
+- `wbs/modules/ib1450/`: module pack with university expectations (calendar, rules, topics covered), group project (brief, deliverables, inquiry notes, presentations), professional judgement (Week 8 and the past paper), business foundations (overview lecture and Week 7).
+- `wbs/templates/`: dossier, annotated entry, inquiry note, worksheet, AI log, declaration draft, Team AI map, participation tracker, module profile.
 
 ## Language
 
-Chat in the language the student writes (often Spanish). Coursework text, definitions and examples in English with UK spelling. Module content stems from four documents (the business-overview lecture transcript, Week 2 and Week 8 decks, Toolkit 6.7). Ask for the briefs and rubrics when they are missing, because they sharpen every deliverable.
+Chat in the language the student writes (often Spanish). Coursework text, definitions and examples in English with UK spelling. Module content stems from the business-overview lecture transcript, the Week 2 deck, the Week 5, 6 and 8 workshop decks, the Week 7 lecture, the Week 8 lecture (2025 version), the Group Deliverable 3 instructions, a January 2026 past paper, the Assessment Success Toolkit pages (1.5 essays, 1.6 reports, 3.6 analytical writing, 4.5 evaluative writing, 6.7) with the diamond model and point/counterpoint slides, the LSE blog on paragraphs and the Explorations of Style post on transitions. Ask for the briefs and rubrics when they are missing, because they sharpen every deliverable.

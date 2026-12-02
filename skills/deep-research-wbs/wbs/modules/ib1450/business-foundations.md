@@ -1,6 +1,6 @@
 # Business foundations (overview lecture)
 
-Contents: what a business is, purposes and roles, stakeholders, functional areas, Zara illustration, external environment, AI and the anatomy of business, WBS groups, self-test.
+Contents: what a business is, purposes and roles, stakeholders, functional areas, Zara illustration, external environment, AI and the anatomy of business, organisation and work (Week 7), WBS groups, self-test.
 
 Treat this as the lecturers' framing. The transcript is auto-generated and has gaps and mis-transcriptions; check names, dates and figures before using any in coursework.
 
@@ -52,6 +52,27 @@ Political, economic, social, technological, legal, environmental. Apple illustra
 
 Lecturer's view: AI will not transform the fundamental functions. Businesses may specialise more in particular parts. Two patterns of use: narrow specialised systems (for example tumour identification in radiography) and general tools handed to professionals to automate parts of their work. Most organisations do not understand their own processes in detail, so adding AI to improve them is hard.
 
+## Organisation and work (Week 7 lecture, Dr Juan López-Cotarelo, Organisation and Work Group)
+
+The group studies organisation, work, employment, practices, processes, institutions and management. Taught topics: organisational analysis and design, work and employment, human resource management, management practice and leadership skills. Careers named: consulting, HRM, general management, policy and research.
+
+- **Opening poem.** "The Blind Men and the Elephant" by John G. Saxe. Six blind men each touch one part of an elephant. The slides quote the closing lines: "Though each was partly in the right, And all were in the wrong!" The slides place the poem ahead of the four perspectives on organisations, so read it as a prompt to combine perspectives.
+- **What is an organisation? Four perspectives** (further reading: Scott and Davis, 2016, *Organizations and Organizing: Rational, Natural, and Open System Perspectives*, Routledge):
+  - Rational system: a formalised collectivity in pursuit of specific goals.
+  - Natural system: a social system built by consensus and power, seeking to survive.
+  - Open system: coalitions of participants with varied interests.
+  - Critical: a system of domination that serves the interests of those holding power.
+- **What is employment?** A contract to provide labour for a regular wage. The contract is flexible, open-ended, incomplete or indeterminate. The employer agrees to provide certain benefits (for example a wage) independent of the business's economic performance, and the employee agrees to be available for certain types of work as and when the employer directs. The lecture asks whether the actual terms are settled by an exchange of resources based on reciprocity or by a tug of war based on control and resistance.
+- **Why do firms exist?** Coase (1937): firm and market are alternative ways to organise economic activity. Coordinating some activities through a management hierarchy is more efficient than transacting in the market, because using the price mechanism has costs (discovering relevant prices, concluding and enforcing contracts).
+- **Two institutions underpin firms** (Marsden, 1999): limited liability companies organise the supply of capital, and employment contracts organise the supply of labour.
+- **Why employment matters.**
+  - To organisations: the bar chart (source on the slide: Statista, top companies by number of employees) puts Walmart first at about 2,100 thousand employees and Amazon second at 1,546 thousand. The slide's "Although..." table lists 15 well-known firms with employee counts in thousands (for example Apple 164, Microsoft 228, Nvidia 36, Visa 32, Walmart 2,100). The table shows that some of the firms on it employ far fewer people than Walmart or Amazon. The slide gives no ranking criterion for that table, so check Statista before using it.
+  - To individuals: income and material conditions (food, goods, housing, education, healthcare, recreation), health (physical and mental), family life, social identity and political participation.
+  - To economies and societies: the slide cites ILO (2025), World Employment and Social Outlook: Trends 2025, with the share of the 2023 labour force in employment by status. Employees as a share of the labour force: world 49.6%, UK 83.1%, EU 80.1%, North America 89.6%, East Asia 55.3%, South Asia 28.0%, rest of the world 47.2%. Number of employees in millions: UK 29, EU 179, North America 177, East Asia 506, South Asia 225, rest of the world 719, world 1,835. Read the figures from the ILO page before quoting them.
+- **Where it connects.** The Year 1 module Management, Organisations and Society (IB138), listed as compulsory for some courses and elective for Accounting and Finance. Intermediate and final-year electives on human resources, work in the digital era, work and employment, equality and diversity, ethical issues and managing people. These are named for orientation and sit outside IB1450's assessed content.
+
+Use for the group report: the four perspectives give a board member's starting position a name (a rational-system board focuses on goals and efficiency, an open-system board on varied stakeholder interests), and the employment material gives a lens on workers as a stakeholder in a sustainability shift. The statistics need the primary source before use.
+
 ## Where the module's work connects
 
 The nine WBS groups: accounting; behavioural science; entrepreneurship and innovation; finance; information systems management; marketing; operations management; group organisation, work and quality (as transcribed); strategy and international business. Modules map to consultancy careers. The Week 8 deck highlights the accounting group and its modules.
@@ -65,3 +86,6 @@ The nine WBS groups: accounting; behavioural science; entrepreneurship and innov
 5. Walk through PESTLE for a sector of your choice with one item per letter.
 6. Why does the Zara model depend on fast information flow from stores?
 7. State the three pillars and give an example of tension and an example of synergy between two of them.
+8. Describe the rational and the critical view of an organisation. Which would a board member who prioritises shareholder value find more natural, and why?
+9. Using Coase (1937), explain why a firm employs people instead of buying every task on the market.
+10. What is incomplete about an employment contract, and why does it matter for how a firm treats its workers when it changes strategy?

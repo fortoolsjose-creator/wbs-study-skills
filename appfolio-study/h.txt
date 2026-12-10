@@ -1,0 +1,14 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+date: Thu, 10 Dec 2026 14:35:20 GMT
+content-type: text/html; charset=utf-8
+content-length: 125223
+server: appfolio
+last-modified: Wed, 09 Dec 2026 22:44:40 GMT
+etag: "1e927-SczlbVaLggP0IXnX+FInqxsRa+c"
+accept-ranges: none
+vary: Accept-Encoding
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: frame-ancestors 'self' *.appfolio.com *.appfolioinc.com *.appfolioinvestmentmanagement.com *.folio-guard.com *.storyblok.com *.googletagmanager.com *.datagrail.io
+

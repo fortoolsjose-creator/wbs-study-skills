@@ -1,0 +1,63 @@
+{
+  "revision": 5,
+  "brief": {
+    "question": "How is https://www.yardi.com built (frameworks, CMS, hosting/CDN, analytics/3P scripts), how is it structured/navigated, what is Yardi's product lineup and feature areas by segment, and how are visitors funneled to demos?",
+    "purpose": "Learning / competitive study for WBS coursework",
+    "targets": [
+      "https://www.yardi.com"
+    ],
+    "constraints": [
+      "Observation only: browser toolset",
+      "No logins",
+      "No forms submitted",
+      "Label every claim observed/derived/inferred with evidence ids"
+    ],
+    "done_when": "Findings recorded for all 4 questions with evidence ids; unknowns listed; handoff written."
+  },
+  "plan": [
+    {
+      "title": "Open https://www.yardi.com as browser target; capture page source + network",
+      "status": "blocked",
+      "why": "web_site_open returned consent_required; awaiting user approval to run site scripts in private headless browser"
+    },
+    {
+      "title": "Fingerprint frameworks/CMS/CDN/analytics from headers, scripts, network",
+      "status": "todo",
+      "why": "Q1: web_page_show (script text, network, storage names) + web_page_js_analyze + web_page_watch"
+    },
+    {
+      "title": "Map main navigation and site structure",
+      "status": "todo",
+      "why": "Q2: web_site_capture (links, layout outline) + accessibility text"
+    },
+    {
+      "title": "Survey product lineup and segment pages",
+      "status": "todo",
+      "why": "Q3: walkthrough goto-only over segment/product URLs found in nav"
+    },
+    {
+      "title": "Trace CTAs and demo funnel (observe forms, do not submit)",
+      "status": "todo",
+      "why": "Q4: capture form outlines on demo pages; no fill/submit"
+    },
+    {
+      "title": "Record findings, unknowns, handoff",
+      "status": "todo",
+      "why": "Memory"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "hyp_1",
+      "claim": "yardi.com is a CMS-driven marketing site with GTM-managed analytics, a marketing-automation form vendor, consent banner, and a commercial CDN in front.",
+      "prediction": "Page source shows CMS asset paths (e.g. wp-content or equivalent), googletagmanager.com/gtm.js, a forms/MA vendor (Marketo/HubSpot/Pardot) on demo pages, a consent script (OneTrust/Cookiebot), and CDN response markers (cf-ray/akamai/cloudfront) in network outlines.",
+      "status": "testing",
+      "supporting": [],
+      "contradicting": [],
+      "notes": []
+    }
+  ],
+  "findings": [],
+  "handoff": "STATE: Brief + plan written (rev 2+). Browser toolset enabled. No evidence yet. web_site_open(https://www.yardi.com, signed_in=false, settle_ms=4000) -> consent_required; waiting for the user to approve. Do NOT self-approve via core_action_approve.\nNEXT once approved: 1) web_site_open; 2) web_page_show(with_script_text=false first, with_body_outlines, with_storage_names, with_accessibility_text, watch_ms 3000) -> script origins, 3P vendors; 3) web_page_js_analyze for vendor fingerprints; 4) web_page_watch 10s for beacons; 5) web_site_capture to /home/user/wbs-study-skills/yardi-study/captures/home (new dir) for nav links + CTAs + form outlines; 6) web_walkthrough_record goto-only over segment pages (multifamily, commercial, affordable, senior living, etc.) and a demo-request page, capturing dom/accessibility, NO fill/click-submit.\nTRAPS: Response header values are off by default (keep_bodies.header_values) and you need them for CDN detection; to read them, use walkthrough with keep_bodies.header_values=true. Absence of a vendor ≠ not used (may load after consent). Hypothesis on CMS/GTM/MA/CDN is still open.",
+  "updated": "2026-12-10T14:12:37Z"
+}

@@ -1,0 +1,5 @@
+# Handoff
+
+STATE: Brief + plan written (rev 2+). Browser toolset enabled. No evidence yet. web_site_open(https://www.yardi.com, signed_in=false, settle_ms=4000) -> consent_required; waiting for the user to approve. Do NOT self-approve via core_action_approve.
+NEXT once approved: 1) web_site_open; 2) web_page_show(with_script_text=false first, with_body_outlines, with_storage_names, with_accessibility_text, watch_ms 3000) -> script origins, 3P vendors; 3) web_page_js_analyze for vendor fingerprints; 4) web_page_watch 10s for beacons; 5) web_site_capture to /home/user/wbs-study-skills/yardi-study/captures/home (new dir) for nav links + CTAs + form outlines; 6) web_walkthrough_record goto-only over segment pages (multifamily, commercial, affordable, senior living, etc.) and a demo-request page, capturing dom/accessibility, NO fill/click-submit.
+TRAPS: Response header values are off by default (keep_bodies.header_values) and you need them for CDN detection; to read them, use walkthrough with keep_bodies.header_values=true. Absence of a vendor ≠ not used (may load after consent). Hypothesis on CMS/GTM/MA/CDN is still open.

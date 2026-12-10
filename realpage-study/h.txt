@@ -1,0 +1,24 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+cache-control: no-cache, private
+srv: cms 006
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+referrer-policy: no-referrer-when-downgrade
+strict-transport-security: max-age=31536000; includeSubDomains;
+reporting-endpoints: csp-report-only="https://cspreports.realpage.com/api/reports/save/report-only", csp-violation="https://cspreports.realpage.com/api/reports/save/violation"
+report-to: {"group":"csp-violation","max_age":10886400,"endpoints":[{"url":"https://cspreports.realpage.com/api/reports/save/violation"}],"include_subdomains":false},{"group":"csp-report-only","max_age":10886400,"endpoints":[{"url":"https://cspreports.realpage.com/api/reports/save/report-only"}],"include_subdomains":false}
+cache-control: no-cache, must-revalidate, max-age=0
+content-security-policy: object-src players.brightcove.net www.realpage.com s.realpage.com vjs.zencdn.net; frame-ancestors 'self' *.realpage.com *.seismic.com www.realpagelearning.com *.yieldstar.com *.mpfyieldstar.com www.on-site.com; report-to csp-violation; report-uri https://cspreports.realpage.com/api/reports/save/violation;
+content-security-policy-report-only: object-src https://players.brightcove.net https://www.realpage.com https://s.realpage.com https://vjs.zencdn.net;img-src * blob: data:; font-src https://acsbapp.com https://www.realpage.com https://s.realpage.com https://js.qualified.com https://use.typekit.net https://fonts.gstatic.com https://vjs.zencdn.net https://www.slant.co data:; style-src *.typekit.net https://www.realpage.com https://s.realpage.com https://fonts.googleapis.com https://www.gstatic.com https://cdn.jsdelivr.net 'unsafe-inline'; frame-ancestors 'self' *.realpage.com *.seismic.com www.realpagelearning.com *.yieldstar.com *.mpfyieldstar.com; report-to csp-report-only; report-uri https://cspreports.realpage.com/api/reports/save/report-only;
+content-type: text/html; charset=utf-8
+x-akamai-transformed: 0 - 0 -
+date: Thu, 10 Dec 2026 14:32:40 GMT
+set-cookie: realpage_session=eyJpdiI6ImYxWTVmV1pWckVqUnJrbG1aU0dtN0E9PSIsInZhbHVlIjoiemxJd3BTUFV0WmJFdVFZRnV3S1F1YVFKNDRSVDN5QWN2SEkxYjFLWDVXcmZ2WjFadEJSakdBa0pROFl1QWp2LzRtUGRIMDlmSkt3eU5pdHNaNVVPbTdFc3Jjbk9HRDlPemhTdGRpNGkwZlBJd2kxV1JtcWNLRCs1dllobitJZlQiLCJtYWMiOiIxZDc1MDBlYzEwYzBlNTczNjE4NzhkYjA4OWRmYmYzODAwMmZjNDA2MmFmZjQ0ZGQwYWRmOTNmNmMxYTFiMDNlIiwidGFnIjoiIn0%3D; expires=Thu, 10 Dec 2026 16:32:40 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax
+set-cookie: rp_vid=1fef861f-4e3f-4c0f-8664-0703cbed4a97; expires=Sat, 09 Dec 2028 14:32:40 GMT; Max-Age=63072000; path=/; secure; samesite=lax
+set-cookie: rp_utm=%7B%22utm_source%22%3A%22direct%22%2C%22utm_medium%22%3A%22direct%22%7D; expires=Wed, 10 Mar 2027 14:32:40 GMT; Max-Age=7776000; path=/; secure; samesite=lax
+set-cookie: BIGipServerMARKETING-WEB-80=388899082.20480.0000; path=/; Httponly; Secure
+set-cookie: _abck=C8173BF524F077476236C4B90C0F16B8~-1~YAAQs+0gF4Ztk0SiAQAAxuJeYBEtsYKCJsi6ju8bjI7thVPiPqmgWP9xWBi0Pi44NwL5SbPTp/Rs5UpVxR18vazUnGRAe81E0JgjV3UAOQqTSVr896fzPzkTZxIF/aoeZI5QGqdKmTP4dLM1Q27/JZrg3U3QTELP08ZN8RUDG/9Ffb3g1juF1BgRmQ+2oqcvVZfpizxD2FWaO5fok/CU8sw6JCLB1grK2fF4YB41nqknGZA6JQvmDlOoGNl32a22xlyBORUDGBi5FmGrizwl78+kJkEqk3Z4wcvFK6/aXuuh8cKRb6c4iGcijw0vTI2ETQhlxGfklc5ZJszA0kDjKVqnoKkNbTc1uHTnUPfXA3hYxl+oO8GJK9cYtflnmxzKh6EQHLJ3h12uv91wPBt2drz/UvEW6Zc/5POZlyQZykODYKAMwl6J+xGeh9iCgM4Ply/Lnt93Vg==~-1~-1~-1~-1~-1; Domain=.realpage.com; Path=/; Expires=Fri, 10 Dec 2027 14:32:40 GMT; Max-Age=31536000; Secure
+set-cookie: bm_sz=B6F83883C585B4272F4BCF88B3E1A5DA~YAAQs+0gF4dtk0SiAQAAxuJeYAIdx1cMYEV8sM7CyaAje5PphqD6nbJc6ff/ZIHvrf+WnhE5KoaTgJqVwtkKf/3U19oN/FhF444MhVn0Jz3t2Gpovw676r0VysBMiBVR85TP9uHpKaZYwglbJ9F9wpWGptnFqScT4VK71CyVQCFByB2/VpExirR5Z7xfWo0Ve3+sQ1/YpHGmXBKi/FR3wgPUL6vYhQGyUudMLJuNfw2yy8t+Cdf3KokXii/6y0zdnxIs2U/6NYSIOe/rG03Xt8aAFP3pbWH9+oHEWEEuPNGnXbUQPqS+/pf4ow31siAYCXrfX5CJ+36MpFtHpqb8TScNsTWlqETk+YNjwQtZXcCrsR9vyEIJVsfg~3420484~4405062; Domain=.realpage.com; Path=/; Expires=Thu, 10 Dec 2026 18:32:40 GMT; Max-Age=14400
+

@@ -1,0 +1,14 @@
+{
+  "id": "unk_7822ba9a27e1b110",
+  "revision": 1,
+  "question": "Q1–Q4 (stack/CDN/analytics, site structure, product lineup by segment, demo funnel) all unanswered: no evidence yet. web_site_open returns consent_required even in the --allow-run run.",
+  "severity": "high",
+  "domain": "web",
+  "status": "open",
+  "probes": [
+    "User approves the web_site_open prompt in the Craft Anything app, or allows opening websites for this project in Settings",
+    "Then: web_site_open -> web_page_show -> web_page_js_analyze -> web_page_watch -> web_site_capture -> web_walkthrough_record (goto-only)"
+  ],
+  "evidence_for": [],
+  "evidence_against": []
+}

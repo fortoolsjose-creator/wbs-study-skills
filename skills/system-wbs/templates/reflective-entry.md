@@ -1,6 +1,6 @@
 # Reflective entry template
 
-Built from 5.4 pp.1-2, 5.5 pp.1-3 and the slides on structuring reflective writing. Delete the guidance in brackets before submitting. Keep description short and spend most words on meaning and action.
+Built from 5.4 pp.1-2, 5.5 pp.1-2 and Slides-Reflective s.5-26. Delete the guidance in brackets before submitting. Keep description short and spend most words on meaning and action.
 
 ## 0. Focal experience (private notes, 5.4 p.2)
 Type: collective / individual / extra-curricular / professional.
@@ -13,7 +13,7 @@ Private prompts to answer first:
 - What could I continue, stop or start?
 
 ## 1. What? (briefly)
-[What happened, and what was your role? One to three sentences.]
+[What happened, and what was your role? Keep it brief (Slides-Reflective s.6).]
 
 ## 2. What did I notice or feel?
 [Feelings and assumptions at the time, and how they shaped what you did. Include anything that jarred or did not go well.]

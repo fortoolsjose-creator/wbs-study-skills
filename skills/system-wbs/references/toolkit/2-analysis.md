@@ -26,7 +26,7 @@ Distilled from the WBS Assessment Success Toolkit (UG), Topic 3. Paraphrased. Pa
 8. Analysis is one of the four main criteria work is usually marked against. (3.3 p.2)
 9. Quiz 3.2 (one question, no key printed): which statement best sums up good analysis? The options are "extremely well-focused", "loose structure", "extensive knowledge" and "applies evidence, theories and concepts in a coherent and structured way". The last matches the 2:1 wording. (3.2 p.5-6)
 
-Grade-band logic. Full table is in `_parts/criterion-analysis.md`. The printed table is jumbled in the extract, so the lower-band mapping is read from the wording. (3.2 p.2-4)
+Grade-band logic. The full table is in `marking-criteria.md` (checked against the page images of Table 3.2.1). (3.2 p.2-3)
 - Top of First: analysis that exceeds expectations and merits special recognition. (3.2 p.2)
 - First: a completely or extremely well-focused, logical answer, very accurate portrayal of concepts and theories, and a wide, varied range of evidence. (3.2 p.2)
 - Lower First: well-focused and logical, accurate concepts and theories, very good use of evidence. (3.2 p.2)
@@ -202,4 +202,3 @@ Worked examples:
 - Video content is only available as transcripts.
 - Quiz answers are not marked in the files. The options noted in b9, C6.4 and C7.14 are matched to the text, not to a key.
 - The slides attached to 3.4 were not supplied. The 3.3 slides were read in full.
-- The extract of the 3.2 table is jumbled, so lower-band wording is matched to bands by reading order.

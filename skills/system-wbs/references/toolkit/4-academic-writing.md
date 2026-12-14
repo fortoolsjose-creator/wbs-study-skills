@@ -27,7 +27,7 @@ Page numbers follow the "Page N of M" markers in the Drive copies. Phrases in qu
   - Identifying implications: "As a result...", "One possible outcome is...", "Therefore..."
   - Connecting ideas: "This aligns with...", "This builds on...", "This is consistent with..."
 - The file says such phrases show analytical thinking, make arguments more persuasive and improve flow. (3.6 p.1)
-- Paraphrasing means putting another author's ideas into your own words instead of quoting them. It helps show analytical skill. (3.6 p.2)
+- Paraphrasing means restating another author's ideas in your own words. It helps show analytical skill. (3.6 p.2)
 - A quotation also needs interpretation: say what it conveys. (3.6 p.2)
 - Rule of thumb in the video: no more than once per paragraph for quotation. (3.6 p.2)
 - Good paraphrasing means analysing ideas and putting their meaning in your words. It is not patchworking sentences from sources. (3.6 p.2)

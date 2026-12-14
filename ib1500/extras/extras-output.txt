@@ -14,3 +14,8 @@ Age                       1.017   0.617  0.0999   0.03
 Woman                    26.449  15.808  0.0948   0.02
 Hip-Hop/Rap             -14.845  20.875  0.4777   0.25
 New Wave/Indie Rock      36.717  14.426  0.0114   0.18
+
+Out-of-sample validation: 426 complete cases
+Single 70/30 split (train 298, test 128): model RMSE 155.30, baseline (train mean) RMSE 153.28, out-of-sample R2 -0.0265
+1000 random 70/30 splits: model RMSE mean 149.22, baseline RMSE mean 148.83, out-of-sample R2 mean -0.0056 (2.5th-97.5th pct -0.0813 to 0.0385); share of splits where model beats baseline: 0.494
+5-fold CV: model RMSE 148.11, baseline RMSE 148.73, out-of-sample R2 0.0083

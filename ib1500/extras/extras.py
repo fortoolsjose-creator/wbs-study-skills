@@ -99,3 +99,33 @@ print(f"Pooled over M={M} imputations (Rubin's rules), n={n}")
 print(f"{'':22s}{'coef':>9s}{'SE':>8s}{'p':>8s}{'FMI':>7s}")
 for i,nm in enumerate(names):
     print(f"{nm:22s}{qb[i]:9.3f}{np.sqrt(T[i]):8.3f}{t_2tail(abs(qb[i]/np.sqrt(T[i])),dfa[i]):8.4f}{lam[i]:7.2f}")
+
+# ---------- 3. Out-of-sample validation (complete cases, same model as the ToolPak regression) ----------
+rng2 = np.random.default_rng(424242)
+c = pd.read_excel(xl, sheet_name="Clean Data"); c.columns = ["ID","Wks","Age","Genre","Gender","Rank"]
+c = c.dropna().reset_index(drop=True)
+Xc = np.column_stack([c.Wks, c.Age, (c.Gender=="Woman").astype(float),
+                      (c.Genre=="Hip-Hop/Rap").astype(float), (c.Genre=="New Wave/Indie Rock").astype(float)])
+yc = c.Rank.values.astype(float); N = len(c)
+def split_eval(tr, te):
+    beta = ols_fit(Xc[tr], yc[tr]); pred = np.column_stack([np.ones(len(te)), Xc[te]]) @ beta
+    sse = ((yc[te]-pred)**2).sum(); sst = ((yc[te]-yc[tr].mean())**2).sum()
+    return np.sqrt(sse/len(te)), np.sqrt(sst/len(te)), 1-sse/sst
+print(f"\nOut-of-sample validation: {N} complete cases")
+idx = rng2.permutation(N); k = int(round(0.7*N)); tr, te = idx[:k], idx[k:]
+rm, rb, r2 = split_eval(tr, te)
+print(f"Single 70/30 split (train {len(tr)}, test {len(te)}): model RMSE {rm:.2f}, baseline (train mean) RMSE {rb:.2f}, out-of-sample R2 {r2:.4f}")
+R = []
+for _ in range(1000):
+    i = rng2.permutation(N); R.append(split_eval(i[:k], i[k:]))
+R = np.array(R)
+print(f"1000 random 70/30 splits: model RMSE mean {R[:,0].mean():.2f}, baseline RMSE mean {R[:,1].mean():.2f}, "
+      f"out-of-sample R2 mean {R[:,2].mean():.4f} (2.5th-97.5th pct {np.percentile(R[:,2],2.5):.4f} to {np.percentile(R[:,2],97.5):.4f}); "
+      f"share of splits where model beats baseline: {(R[:,2]>0).mean():.3f}")
+# 5-fold cross-validation
+f = rng2.permutation(N) % 5; se = 0.0; sb = 0.0
+for j in range(5):
+    tr_, te_ = np.where(f!=j)[0], np.where(f==j)[0]
+    beta = ols_fit(Xc[tr_], yc[tr_]); pred = np.column_stack([np.ones(len(te_)), Xc[te_]]) @ beta
+    se += ((yc[te_]-pred)**2).sum(); sb += ((yc[te_]-yc[tr_].mean())**2).sum()
+print(f"5-fold CV: model RMSE {np.sqrt(se/N):.2f}, baseline RMSE {np.sqrt(sb/N):.2f}, out-of-sample R2 {1-se/sb:.4f}")

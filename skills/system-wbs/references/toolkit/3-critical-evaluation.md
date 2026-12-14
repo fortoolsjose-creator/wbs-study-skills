@@ -64,7 +64,7 @@ Other debate topics the slides list: how rational consumer behaviour is; the eth
 4. Use a thesis-antithesis-synthesis shape when drawing conclusions from a debate. (Slides-PCP)
 
 ### C4. Explicit evaluation of a source
-1. Question the sources you cite instead of taking claims at face value. Show you have judged quality and relevance and can justify how the evidence supports your argument. (4.4 p.1)
+1. Question the sources you cite and test each claim before accepting it. Show you have judged quality and relevance and can justify how the evidence supports your argument. (4.4 p.1)
 2. Test each source against five criteria. Note both strengths and weaknesses. (4.4 p.2)
    - Bias: a peer-reviewed article that declares its value judgements may be free of implicit bias. Government reports, corporate-sponsored studies and newspapers may carry implicit bias that undermines objectivity.
    - Reliability: a systematic review, meta-analysis or large representative sample raises credibility. An unclear, unvalidated or error-affected method, or a sample that is too small, weakens it.
@@ -76,8 +76,8 @@ Other debate topics the slides list: how rational consumer behaviour is; the eth
 5. Get evaluation points from the study itself first. Start with the abstract, then introduction and conclusion, then the main body once the source is worth using. Use the limitations section as the easiest source of explicit points. Then examine the method. (4.4 p.4-5, student's view)
 6. For theory-based studies, look at later advances in the theory and at contrasting theories. (4.4 p.4)
 7. Manage the risk of undermining your own argument by balancing. Explain the theory, link it to your point, then note limitations ("despite this") and why the source is still useful. Show where others have built on the study and addressed its limits. (4.4 p.5)
-8. Weave evaluation in as you go, paragraph by paragraph, rather than saving it for a section at the end. The student says this shows more criticality. (4.4 p.7)
-9. Expect differences between disciplines. The method is similar, but the points sought differ. Read the marking criteria for the overall picture and the assessment criteria for what module staff want. Ask the module leader in office hours. (4.4 p.5-6)
+8. Weave evaluation in as you go, paragraph by paragraph. The student says this shows more criticality than one evaluation section at the end. (4.4 p.7)
+9. Expect differences between disciplines. The method is similar across disciplines and the points sought vary. Read the marking criteria for the overall picture and the assessment criteria for what module staff want. Ask the module leader in office hours. (4.4 p.5-6)
 
 ### C5. Point-counterpoint structure (Slides-PCP)
 Use it to structure evaluation, especially in argumentative essays. Use it with other forms such as explicit evaluation. The slides show five moves:
@@ -103,17 +103,17 @@ Use `templates/point-counterpoint-paragraph.md` to draft.
 4. Does each key source get its strengths and weaknesses stated? (4.2 p.1; 4.4 p.1)
 5. Has each key source been tested for bias, reliability, validity, generalisability and recency? (4.4 p.2)
 6. Does recency judgement fit the evidence type? (4.4 p.3)
-7. Does the writing offer judgement on which position is more credible, with reasons, instead of counting points? (4.3 p.6)
+7. Does the writing judge which position is more credible, with reasons? (4.3 p.6)
 8. Do counterpoints come from the literature, such as critiques or later studies? (4.3 p.1; Slides-PCP)
 9. Does the work end debates with a conclusion in its own voice? (Slides-PCP; 4.1 p.1)
-10. Is evaluation placed within paragraphs, not only at the end? (4.4 p.7)
+10. Is evaluation placed within paragraphs throughout the piece? (4.4 p.7)
 11. Are limitations balanced with why the source is still useful? (4.4 p.5)
 12. Is evaluation signposted with clear language and structure? (4.1 p.2)
 13. Does the evaluation match what this module's assessment criteria ask for? (4.4 p.6)
 
 ## (e) Traps and common mistakes
 - Summarising what others said without questioning it. (4.1 p.1; 4.2 p.2)
-- Counting points on each side instead of assessing credibility. (4.3 p.6)
+- Counting points on each side without assessing credibility. (4.3 p.6)
 - Treating peer-reviewed status as a guarantee of no bias or limits. The quiz offers this as an option and the file gives no answer key, so treat it as a check, not a rule. (4.4 p.8-9)
 - Assuming older studies are useless. (4.4 p.3, p.9)
 - Always demanding the newest data regardless of topic. Recency depends on the evidence type. (4.4 p.3)

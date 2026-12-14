@@ -69,7 +69,7 @@ Ask of each sentence or passage:
 3. Can the reader see where the claim comes from, and judge its credibility? If not, add citations. (3.3 p.3)
 
 Examples from the files:
-- Profits example. Descriptive: the profits rose by 15%. Analytical: the same fact, plus a cause (cost-cutting and efficiency) and an implication (future growth may depend on keeping those efficiencies rather than expanding revenue). (3.3 p.1)
+- Profits example. Descriptive: the profits rose by 15%. Analytical: the same fact, plus a cause (cost-cutting and efficiency) and an implication (future growth may depend on keeping those efficiencies). (3.3 p.1)
 - Accountability definitions. Student A states what accountability means and links it to transparency, with only a vague nod to "academics". It is descriptive. Student B calls the concept contested, cites Mulgan (2003) and Bovens (2007), contrasts their definitions and notes varying interpretations across contexts. It is analytical, and almost the same length. (3.3 p.3; Slides)
 - Word count is used better by Student B, who also earns marks on other criteria. (3.3 p.3)
 
@@ -126,7 +126,7 @@ The aims list "use language and structure to signpost analytical elements". The 
 10. Are sources checked with CRAAP? (3.4 p.1)
 11. Is tentative language used where claims are uncertain? (3.4 p.1)
 12. Are tables and figures titled, numbered, cited in the text and commented on? (3.5 p.5)
-13. Do numbers get trends, benchmarks and risks, and not only a table? (3.5 p.1)
+13. Do numbers come with trends, benchmarks and risks as well as a table? (3.5 p.1)
 14. Are limitations of the data and analysis discussed? (3.5 p.4)
 15. Is the answer focused, logical and well structured? (3.2 p.2-3)
 

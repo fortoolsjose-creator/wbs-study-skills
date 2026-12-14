@@ -1,8 +1,8 @@
 ---
 name: system-wbs
-description: "Working method for Warwick Business School (WBS) coursework. It sets the order of work and names which skill runs at which step: deep-research-wbs for sources and drafting, scientific-critical-thinking for evidence quality, critical-thinking-logical-reasoning for stress-testing the argument, no-ai-slop and then humanizer for the final edit, plus the checks and the AI use note at the end. Use it at the start of any WBS task (report paragraph, essay, annotated bibliography, inquiry note, presentation, peer feedback on another group's draft, study session), and whenever the student says system wbs, metodologia, WBS rules, IB1450, Deliverable, group assignment, peer feedback, or asks which skills to use and when. It also handles batches of PDFs (lecture decks, readings, briefs, rubrics): it extracts the text locally once, indexes it, and reads only the pages that matter, with page-checked quotes. Spanish triggers: muchos pdfs, subir pdfs, leer los pdf, metodologia de trabajo, como trabajamos, usa todas las skills, reglas WBS, feedback a otro grupo, tarea de WBS. Marketing tasks (strategy, positioning, pricing, brand, marketing plan, analytics, any marketing assignment) go to marketing-master-system-wbs."
+description: "Working method for Warwick Business School (WBS) coursework. It sets the order of work and names which skill runs at which step: deep-research-wbs for sources and drafting, scientific-critical-thinking for evidence quality, critical-thinking-logical-reasoning for stress-testing the argument, no-ai-slop and then humanizer for the final edit, plus the checks and the AI use note at the end. Use it at the start of any WBS task (report paragraph, essay, annotated bibliography, inquiry note, presentation, peer feedback on another group's draft, study session), and whenever the student says system wbs, metodologia, WBS rules, IB1450, Deliverable, group assignment, peer feedback, or asks which skills to use and when. It carries the WBS Assessment Success Toolkit as five skills (comprehension, analysis, critical evaluation, academic writing, reflection) with the marking criteria, templates and checklists, and it decodes assignment questions, builds debate maps and point-counterpoint paragraphs, and runs the criteria self-check. It also handles batches of PDFs (lecture decks, readings, briefs, rubrics): it extracts the text locally once, indexes it, and reads only the pages that matter, with page-checked quotes. Further triggers: marking criteria, grade band, first class, decode the question, point-counterpoint, learning journal, reflective writing, analytical writing, descriptive vs analytical. Spanish triggers: criterios de nota, decodificar la pregunta, escritura reflexiva, muchos pdfs, subir pdfs, leer los pdf, metodologia de trabajo, como trabajamos, usa todas las skills, reglas WBS, feedback a otro grupo, tarea de WBS. Marketing tasks (strategy, positioning, pricing, brand, marketing plan, analytics, any marketing assignment) go to marketing-master-system-wbs."
 metadata:
-  version: "1.3.1"
+  version: "1.4.0"
   status: active
   related_skills:
     - deep-research-wbs
@@ -57,19 +57,39 @@ Permission request template (write it in the language the student is using in ch
 > What it costs: [extra words, reading or risk]
 > Shall I use it? Yes or no. If no, I stay inside the module.
 
+## WBS toolkit layer: marking criteria and five skills
+
+Source: the WBS Assessment Success Toolkit (UG), read page by page. `references/toolkit/00-index-and-coverage.md` lists every file read, the pages, and the gaps (figures, quiz keys, glossaries and videos are missing from the text layer). Load only the file a step needs.
+
+| Skill | Guide | Templates | Used at |
+|---|---|---|---|
+| Comprehension | `references/toolkit/1-comprehension.md` | `templates/decoded-question.md` | steps 0, 2, 3 |
+| Analysis | `references/toolkit/2-analysis.md` | `templates/analytical-paragraph.md` | steps 3, 4 |
+| Critical evaluation | `references/toolkit/3-critical-evaluation.md`, `references/toolkit/argument-rules.md` | `templates/debate-map.md`, `templates/point-counterpoint-paragraph.md` | steps 1, 4, 5 |
+| Academic writing | `references/toolkit/4-academic-writing.md` | `templates/paragraph-self-check.md` | steps 4, 7 |
+| Reflection | `references/toolkit/5-reflection.md` | `templates/reflective-entry.md` | steps 4, 8 |
+| All four criteria | `references/toolkit/marking-criteria.md` | `templates/criteria-self-check.md` | steps 0, 4, 7 |
+
+Rules for the layer:
+1. **Name the criteria.** At step 0, list which of the four criteria the brief and rubric assess (comprehension, analysis, critical evaluation, reflection). When the brief names none, choose by task type. Each paragraph in the plan names the criterion it serves.
+2. **The brief wins.** When the module brief or the module leader's advice differs from the toolkit, follow the brief and say so in one line.
+3. **Toolkit is teaching material.** It shapes the work and it goes in the AI use note. It enters the reference list only when the student cites it.
+4. **Name gaps.** When a point rests on something the ledger marks as missing (a figure, a glossary, a quiz key), say so and ask the student to check the original page.
+5. **Sub-bands are unverified.** The band tables came out scrambled inside the First class (88, 82, 78, 74). Quote classes and descriptors. Check the original table before telling the student a sub-band.
+
 ## The pipeline
 
 | Step | Moment | Skill to invoke | Output | Gate before moving on |
 |---|---|---|---|---|
-| 0. Intake | A new task arrives | `deep-research-wbs` (WBS layer, `wbs/wbs-layer.md`) | Task, word limit, rubric, AI rule, module, list of topics the module covers, assumptions in one line | The exact question is known and the covered topics are listed |
+| 0. Intake | A new task arrives | `deep-research-wbs` (WBS layer, `wbs/wbs-layer.md`) | Task, word limit, rubric, AI rule, module, list of topics the module covers, the decoded question (`templates/decoded-question.md`), the marking criteria the brief assesses, assumptions in one line | The exact question is known, its task words and scope are decoded, and the covered topics are listed |
 | 0b. PDF intake | The student supplies more than two PDFs, or one long one | This skill (`references/pdf-intake.md`, `scripts/pdf_ingest.py`) | `pdf-cache/INDEX.md`, a triage of the files (must read, search only, skip) and the pages flagged for visual reading | Every PDF is extracted and indexed, and no PDF has been read in full by the model without a reason |
-| 1. Plan | Before any searching or writing | `brainstorming` (only when the structure is new), `deep-research-wbs` (`wbs/critical-thinking.md`) | Argument map: question, claim for each paragraph, evidence needed, opposing view, plus any relevant topic outside the module held back for a permission request | Each paragraph has one point that answers the question, and every topic used is covered by the module or approved by the student |
+| 1. Plan | Before any searching or writing | `brainstorming` (only when the structure is new), `deep-research-wbs` (`wbs/critical-thinking.md`) | Argument map: question, claim for each paragraph and the criterion it serves, evidence needed, opposing view, a debate map (`templates/debate-map.md`) when the task asks for evaluation, plus any relevant topic outside the module held back for a permission request | Each paragraph has one point that answers the question, and every topic used is covered by the module or approved by the student |
 | 2. Find and verify sources | The plan lists what evidence is needed | `deep-research-wbs` (`lit-review` or `quick`; subagents when the list is long). Supplied PDFs are read through the cache (`find`, `get`) | Source dossier with a V level for each source, supporting and opposing sources | Each source opened; at least one source that corroborates and one that contradicts or qualifies |
 | 3. Appraise the evidence | Sources are verified | `scientific-critical-thinking` | Evidence card per source: finding, page, four-word quote, design, sample, measure, limit | The strength of each claim matches its card |
-| 4. Draft | Cards are ready | `deep-research-wbs` (`wbs/writing-and-argument.md`) | Paragraph built as PEER with Academic Phrasebank phrases, verbatim, page noted | One point in the first sentence; word count inside the limit |
-| 5. Stress-test | The draft exists | `critical-thinking-logical-reasoning` | List of gaps: unsupported steps, hidden assumptions, evidence that stops short of the conclusion, inconsistencies with other sections | Each gap fixed or cut |
+| 4. Draft | Cards are ready | `deep-research-wbs` (`wbs/writing-and-argument.md`) | Paragraph built as PEER with Academic Phrasebank phrases, verbatim, page noted. The paragraph type (analytical, evaluative, reflective) uses its moves from `references/toolkit/4-academic-writing.md` | One point in the first sentence; word count inside the limit |
+| 5. Stress-test | The draft exists | `critical-thinking-logical-reasoning`, plus the rule-based questions in `references/toolkit/argument-rules.md` | List of gaps: unsupported steps, hidden assumptions, evidence that stops short of the conclusion, inconsistencies with other sections | Each gap fixed or cut |
 | 6. Remove AI patterns | The argument is settled | `no-ai-slop` first, then `humanizer` | Edited text in the writer's voice | Meaning, numbers, citations and word count re-checked after the edit |
-| 7. Final audit | Text is clean | `deep-research-wbs` (self-audit in `wbs/wbs-layer.md`) | Harvard list (alphabetical, hanging indent, no numbering, cited sources only), UK spelling, recount | Checklist passes |
+| 7. Final audit | Text is clean | `deep-research-wbs` (self-audit in `wbs/wbs-layer.md`) | Harvard list (alphabetical, hanging indent, no numbering, cited sources only), UK spelling, recount, and the criteria self-check (`templates/criteria-self-check.md`) with the paragraph check (`templates/paragraph-self-check.md`) | Checklist passes and every "No" is fixed |
 | 8. Declare AI use | The piece is final | `deep-research-wbs` (`wbs/templates/ai-declaration-draft.md`) | AI use note and, when the brief asks, the Inquiry Note | The note names the skills actually invoked and what each did |
 
 PEER stands for Point (one idea in the first sentence), Explanation (why it holds), Evidence (author, year, page), Evaluation (one limit or opposing view), Relevance (one sentence linking to the next paragraph).
@@ -93,11 +113,11 @@ Full method and commands: `references/pdf-intake.md`. The rules in short:
 
 **Report paragraph or essay section.** All steps. In step 4, use the Academic Phrasebank file the student supplied and quote its phrases verbatim with page numbers.
 
-**Inquiry Note or reflection.** Steps 0, 4, 6, 8. Write from what happened in the project, in first person plural, within the limit. The note covers how analytical points were identified, how the argument was built, where and how AI was used, and what was easy and hard.
+**Inquiry Note or reflection.** Steps 0, 4, 6, 8. Write from what happened in the project, in first person plural, within the limit. Structure it with `references/toolkit/5-reflection.md` and `templates/reflective-entry.md`. The note covers how analytical points were identified, how the argument was built, where and how AI was used, and what was easy and hard.
 
 **Peer feedback on another group's draft.**
 1. Read the form and the brief for the task.
-2. Run `critical-thinking-logical-reasoning` and `scientific-critical-thinking` on the paragraphs under review. Check: does the evidence reach the conclusion, does the paragraph contradict the introduction, does it follow the brief's rules, is the evidence specific.
+2. Run `critical-thinking-logical-reasoning` and `scientific-critical-thinking` on the paragraphs under review, and use the matching checklist in `templates/criteria-self-check.md` as the lens. Check: does the evidence reach the conclusion, does the paragraph contradict the introduction, does it follow the brief's rules, is the evidence specific.
 3. Write Strengths, Weaknesses and Suggested actions in the form's layout. Use bullets, plain words, important points only. Add severity tags when asked.
 4. Run `no-ai-slop` and `humanizer` on the feedback.
 5. Put the text in the student's own form layout.

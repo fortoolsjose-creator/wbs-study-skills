@@ -2,7 +2,7 @@
 name: system-wbs
 description: "Working method for Warwick Business School (WBS) coursework. It sets the order of work and names which skill runs at which step: deep-research-wbs for sources and drafting, scientific-critical-thinking for evidence quality, critical-thinking-logical-reasoning for stress-testing the argument, no-ai-slop and then humanizer for the final edit, plus the checks and the AI use note at the end. Use it at the start of any WBS task (report paragraph, essay, annotated bibliography, inquiry note, presentation, peer feedback on another group's draft, study session), and whenever the student says system wbs, metodologia, WBS rules, IB1450, Deliverable, group assignment, peer feedback, or asks which skills to use and when. It also handles batches of PDFs (lecture decks, readings, briefs, rubrics): it extracts the text locally once, indexes it, and reads only the pages that matter, with page-checked quotes. Spanish triggers: muchos pdfs, subir pdfs, leer los pdf, metodologia de trabajo, como trabajamos, usa todas las skills, reglas WBS, feedback a otro grupo, tarea de WBS. Marketing tasks (strategy, positioning, pricing, brand, marketing plan, analytics, any marketing assignment) go to marketing-master-system-wbs."
 metadata:
-  version: "1.3.0"
+  version: "1.3.1"
   status: active
   related_skills:
     - deep-research-wbs
@@ -13,6 +13,7 @@ metadata:
     - brainstorming
     - ux-writing
     - find-skills
+    - pdf-converter
     - marketing-master-system-wbs
 ---
 
@@ -83,7 +84,8 @@ Full method and commands: `references/pdf-intake.md`. The rules in short:
 4. **Delegate long reading.** More than about eight files go to subagents on cheaper models, one per two or three files. They return evidence cards with pages. The main model reads the cards and opens the source pages behind the claims that carry the argument.
 5. **Prove every quote.** Run `check` on each quote and number before it enters a draft. Cite printed page numbers, and confirm them against the rendered page when they differ from the PDF position.
 6. **Keep the source whole.** Full text stays on disk, summaries only point to it, and a claim never goes beyond the pages read. Pages read count as V3 for those pages.
-7. **Say so when extraction fails.** Scanned files, odd characters or a missing tool go in one line to the student, with the fix from the reference.
+7. **MinerU (`pdf-converter`) is the fallback for pages the local tool cannot read.** It uploads the document to mineru.net (Shanghai AI Lab). Local extraction runs first for every PDF. Use `pdf-converter` only for scanned files or flagged pages with complex tables or formulas, and only after the student says yes to the upload for those files. Lecture decks, readings under copyright and anything marked confidential stay local unless the student decides otherwise. Send only the pages needed (`--pages`, with an explicit output file name per range), then run `check` on every quote taken from its output. The free `flash-extract` mode covers 20 pages and 10 MB a file.
+8. **Say so when extraction fails.** Scanned files, odd characters or a missing tool go in one line to the student, with the fix from the reference.
 
 ## Task variants
 

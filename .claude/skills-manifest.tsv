@@ -1,5 +1,5 @@
 # name<TAB>github repo<TAB>pinned commit<TAB>path inside the repo. Read by .claude/hooks/session-start.sh
-# The first 29 rows were reviewed on 2026-11-22 (no scripts run). The last 7 are pinned to the HEAD of that day; humanizer HEAD is a small wording update of the copy used so far (no new code).
+# The first 29 rows were reviewed on 2026-11-22 (no scripts run). The last 7 are pinned to the HEAD of that day; humanizer HEAD is a small wording update of the copy used so far (no new code). pdf-converter (tanis90) reviewed 2026-12-14: SKILL.md only, no scripts; it sends documents to mineru.net.
 ads	coreyhaines31/marketingskills	5b2b400eec1e7e1cec76245a715d0b0d4fd2a9c1	skills/ads
 analytics	coreyhaines31/marketingskills	5b2b400eec1e7e1cec76245a715d0b0d4fd2a9c1	skills/analytics
 customer-research	coreyhaines31/marketingskills	5b2b400eec1e7e1cec76245a715d0b0d4fd2a9c1	skills/customer-research
@@ -36,3 +36,4 @@ find-skills	vercel-labs/skills	57217cf86ba38148a57af9e90d14a4c049558330	skills/f
 brainstorming	obra/superpowers	22f0b463e7a5e579904dd6211a520321035526f7	skills/brainstorming
 scientific-critical-thinking	k-dense-ai/scientific-agent-skills	ec59a29a03d5c40f73ab40878df04860bc00e876	skills/scientific-critical-thinking
 critical-thinking-logical-reasoning	sammcj/agentic-coding	8c3806ba34feba1154b14d9b73d7f1f5bdc571f1	Skills/critical-thinking-logical-reasoning
+pdf-converter	tanis90/pdf-converter-mineru	b8a9478683526be99a51a2d421f8198cfdc723d4	.

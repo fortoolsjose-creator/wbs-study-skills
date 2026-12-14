@@ -68,7 +68,7 @@ The main model then:
 
 | Symptom | Fix |
 |---|---|
-| Index shows `scanned` or many `low-text` pages | Render and read as images, or OCR when available |
+| Index shows `scanned` or many `low-text` pages | Render and read as images, or OCR when available. With the student's permission to upload, `pdf-converter` (MinerU) can OCR chosen pages |
 | Two-column paper with mixed lines | `render` one page and compare. Read the figures from the image |
 | Odd characters, ligatures (fi, fl) or missing symbols | Search with a shorter fragment. `check` ignores hyphen line breaks and curly quotes |
 | Password-protected file | Ask the student for an unlocked copy |

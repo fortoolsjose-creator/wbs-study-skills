@@ -1,6 +1,6 @@
 # Decoded question (fill in)
 
-Source: 2.6 Decoding questions; slides, Decoding assignment questions.
+Source: 2.6 Decoding questions; Slides-Decoding s.1-12.
 
 ## 1. The question, copied exactly
 
@@ -15,13 +15,14 @@ Source: 2.6 Decoding questions; slides, Decoding assignment questions.
 | Content words (topic or subject area) | | Topics I must cover |
 | Limiting words (narrow the scope) | | Boundaries I must keep |
 
-Command list (2.6 p.2):
+Command list (2.6 p.2; Slides-Decoding s.4):
 - Describe: detailed account of a case, model or finding.
 - Reflect on: thoughts, feelings, and any change in actions.
 - Discuss: different points of view.
 - Critically assess: analyse issues, explanations, impacts.
 - Evaluate: weigh up strengths and limitations.
-- Compare: similarities and differences.
+- Compare: similarities and differences. Usually also contrast.
+- To what extent (secondary command, 2.6 p.3): how far has something happened?
 
 ## 3. Scope
 
@@ -44,5 +45,6 @@ Command list (2.6 p.2):
 
 - [ ] Key words underlined
 - [ ] Question restated in my own words
+- [ ] Reading of the question checked with the module leader (2.6 p.4-5, quiz options)
 - [ ] Each key point or subsection refers back to the question
 - [ ] Conclusion or thesis answers the question directly

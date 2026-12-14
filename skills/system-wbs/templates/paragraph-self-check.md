@@ -10,17 +10,19 @@ Which type is it? Analytical, evaluative or reflective. Complete only that block
 - [ ] Is each source idea in your own words, with added meaning? (3.6 p.2)
 - [ ] Is there at most one quotation? (3.6 p.2)
 - [ ] Is every quotation interpreted? (3.6 p.2-3)
+- [ ] Is there no patchworking, meaning no reshuffled source sentences? (3.6 p.2, p.4)
 - [ ] Do you interpret the evidence, with its significance or implication? (3.6 p.4)
 - [ ] Do signpost phrases mark each analytical move? (3.6 p.1)
 - [ ] Does the last sentence link back to the question? (3.6 p.4)
 
 ## Evaluative paragraph (4.5)
 - [ ] Is the point of tension stated clearly at the start? (4.5 p.2)
-- [ ] Is the point backed by evidence from at least one source? (4.5 p.2)
+- [ ] Is the point backed by a main source and, ideally, a second that supports it? (4.5 p.2)
 - [ ] Does a counterpoint follow, with its own evidence? (4.5 p.2)
 - [ ] Does it show where sources agree as well as disagree? (4.5 p.4)
 - [ ] Does it end with a brief position on the debate? (4.5 p.2)
 - [ ] Do agreement or disagreement phrases let a reader find the evaluation? (4.5 p.3)
+- [ ] Does the paragraph explore one main idea from different perspectives? (4.5 p.2)
 
 ## Reflective paragraph (5.6)
 - [ ] Specific: is it about one clear experience or issue? (5.6 p.1)
@@ -33,5 +35,4 @@ Which type is it? Analytical, evaluative or reflective. Complete only that block
 - [ ] Is the voice first person, purposeful and professional? (5.6 p.1, p.6)
 
 ## Shared
-- [ ] Does the paragraph stick to one main idea? (4.5 p.2)
-- [ ] Would a reader know where your thinking sits, thanks to signposting? (3.6 p.1; 4.5 p.3; 5.6 p.5)
+- [ ] Would a reader know where your thinking sits, thanks to signposting? (3.6 p.1; 4.5 p.3; 5.6 p.4-5)

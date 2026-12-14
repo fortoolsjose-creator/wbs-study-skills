@@ -12,6 +12,9 @@ Built from the moves in the WBS Topic 3 files. Fill each slot. Delete any slot t
 8. Judgement: [State the conclusion and the implication, tied back to the question.] (3.3 p.3; 3.4 p.4)
 
 For numbers, add after step 2: [Trend over time], [comparison with a benchmark], [risk or opportunity it shows]. (3.5 p.1)
-For a table or figure: [Refer to it by number in the text, then comment on its significance.] (3.5 p.5, p.7-8)
+For a table or figure: [Refer to it by number in the text, then comment on its significance.] (3.5 p.5; quiz 3.5 p.7-8)
+
+Signposting: mark the analysis with phrases from 3.6 p.1 and from `references/toolkit/4-academic-writing.md`.
 
 Pattern of the file's own example: fact, cause, implication. (3.3 p.1)
+Definition pattern: cite two sources, contrast them, note that the term is contested. (Slides-Descriptive s.6, s.8)

@@ -1,5 +1,6 @@
 # Coverage ledger: every source file, pages read, where the content landed
 
+Re-verified on 2026-12-14 against the original PDFs (downloaded from Drive and extracted locally). Band tables and empty pages were checked as rendered images. Every cited quote was machine-checked against the page it cites. An independent audit compared each guide with the verbatim text.
 Source folder: Drive folder "System wbs" (34 files). Pages are counted from the print markers in each file ("Page N of M"). Slide decks have no page markers in the text layer, so their citations name the section.
 
 | Group | File | Pages read | Pages in file | Landed in | Gaps |
@@ -29,6 +30,19 @@ Source folder: Drive folder "System wbs" (34 files). Pages are counted from the 
 | reflection | 5.4 Getting started with meaningful reflection | 4 | 4 | 5-reflection.md (c); reflective-entry.md | Pages 3-4 empty |
 | reflection | 5.5 Learning journals | 7 | 7 | 5-reflection.md (c, e); reflective-entry.md | Video not seen (transcript present); page 2 empty; poll results are class data and unused; activity 5.4.1 content absent; learning point labelled 5.4.1 inside 5.5 |
 | reflection | Slides - Structuring reflective writing | whole text returned (no slide numbers) | not stated | 5-reflection.md (c, d, g); reflective-entry.md | No slide numbers; animation builds repeated; colour-coded matching of exemplar text to stages is lost; closing summary slide pairing of frames to uses is ambiguous |
+| rulebook | Front matter, Preface, Note to 4th ed., Introduction | 1-16 (text layer) | 180 | structure note in argument-rules.md | Drive text reader returned about 80 pages, no page markers; page numbers for Rules 1-18 are interpolated estimates |
+| rulebook | I Short arguments (Rules 1-6) | approx 17-30 (text layer) | 180 | argument-rules.md Part I | Page numbers approx; printed numbers not visible in scan |
+| rulebook | II Generalisations (Rules 7-11) | approx 31-48 (text layer) | 180 | argument-rules.md Part II | Page numbers approx |
+| rulebook | III Analogy (Rule 12) | approx 49-57 (text layer) | 180 | argument-rules.md Part III | Page numbers approx |
+| rulebook | IV Sources (Rules 13-17) | approx 58-75 (text layer) | 180 | argument-rules.md Part IV | Page numbers approx |
+| rulebook | V Causes (Rules 18-21) | approx 76-88 (text to p.80, page images p.78-88) | 180 | argument-rules.md Part V | Text reader stopped mid Rule 19 at p.80; remainder read from page images via PDF download |
+| rulebook | VI Deduction (Rules 22-28) | 89-108 (page images) | 180 | argument-rules.md Part VI | None |
+| rulebook | VII Extended arguments (Rules 29-33) | 109-126 (page images) | 180 | argument-rules.md Part VII | None |
+| rulebook | VIII Argumentative essays (Rules 34-39) | 127-139 (page images) | 180 | argument-rules.md Part VIII | None |
+| rulebook | IX Oral arguments (Rules 40-45) | 140-151 (page images) | 180 | argument-rules.md Part IX | None |
+| rulebook | Appendix I Fallacies | 152-164 (page images) | 180 | argument-rules.md Appendix I (names and pages only) | Fallacies listed by name, not rewritten in full |
+| rulebook | Appendix II Definitions (D1-D3) | 165-176 (page images) | 180 | argument-rules.md Appendix II | None |
+| rulebook | Resources, back cover | 177-180 (page images) | 180 | not used (reading list only) | No index in this edition scan; book ends with Resources |
 | screenshots | 1 Screenshot.pdf (Table 4.6.1 critical evaluation checklist) | 1 | 1 | templates/criteria-self-check.md | read through the Drive text layer; no visual check of layout |
 | screenshots | 1 Screenshot 2.pdf (Table 5.7.1 reflection checklist) | 1 | 1 | templates/criteria-self-check.md | same |
 | screenshots | 3.7 Additional resources .png (Table 3.7.1 analysis checklist) | 1 | 1 | templates/criteria-self-check.md | same |
@@ -39,6 +53,6 @@ Source folder: Drive folder "System wbs" (34 files). Pages are counted from the 
 | writing | 5.6 Writing reflectively | 8 | 8 | references/toolkit/4-academic-writing.md (reflective sections b,c,d,e,f); templates/paragraph-self-check.md | Pages 7-8 have no text. Three video exemplar paragraphs not in text. Slides attachment not readable. |
 
 ## Known limits of the reading
-- Figures, diagrams, screenshots inside pages, quiz answer keys, glossaries and videos are missing from the text layer. Video transcripts are present where noted.
-- Band tables came out scrambled (see `marking-criteria.md`).
-- To close these gaps, open the original page in the toolkit or upload the PDF and ask for a visual read of the listed pages.
+- The PDFs are print-outs of web pages. Videos, interactive quizzes, answer keys, glossaries and some figures did not print, so they are absent from the PDFs themselves (confirmed by rendering the empty pages). Video transcripts are present where the page printed them.
+- The Rulebook for Arguments (180 pages) and the Locating-debates slides are scanned images with no text layer. The Rulebook page numbers for rules 1 to 18 are approximate (marked approx). The five checklist screenshots are images.
+- To close a gap, open the original page on my.wbs or upload the PDF and ask for a visual read of the listed page.

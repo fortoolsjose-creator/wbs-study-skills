@@ -3,13 +3,13 @@
 Source: the four "WBS marking criteria" topics of the Assessment Success Toolkit (2.2, 3.2, 4.2, 5.2). Descriptors are paraphrased.
 All four criteria use one 20-point scale: 100, 94, 88, 82, 78, 74 (First), 68, 65, 62 (2:1), 58, 55, 52 (2:2), 48, 45, 42 (Third), 38, 32, 25, 12 (Fail bands), 0.
 
-Reading note: the PDF text of each band table came out scrambled, so the descriptors inside the First class (88, 82, 78, 74) were matched by reading order. Treat the sub-band labels there as unverified. The band classes (First, 2:1, 2:2, Third, Fail) and their descriptors are reliable. Check Table 2.2.1, 3.2.1, 4.2.1 and 5.2.1 in the toolkit before quoting a sub-band to the student.
+Verification: checked against the page images of Tables 2.2.1, 3.2.1, 4.2.1 and 5.2.1 (rendered from the original PDFs on 2026-12-14). Band labels in the first column of each table: First (Excellent 1st 100; 94 with no sub-label; High 1st 88; Upper Mid 1st 82; Lower Mid 1st 78; Lower 1st 74), 2:1 (High 68, Mid 65, Low 62), 2:2 (High 58, Mid 55, Low 52), Third (High 48, Mid 45, Low 42), Fail (High, sub honours 38; Fail 32; Low Fail 25 and 12), Zero 0. Neighbouring bands share one descriptor: 88 and 82; 78 and 74; the three sub-bands of 2:1, of 2:2 and of Third.
 
 Use: step 0 (which criteria does the brief assess?), step 4 (write to the band the student wants) and step 7 (self-check with `templates/criteria-self-check.md`). Each criterion has its working guide in this folder.
 
 ## Criterion: Comprehension (showing knowledge and understanding about the subject matter)
 
-Source: 2.2 The WBS marking criteria, Comprehension, Table 2.2.1, p.2-3. Paraphrased. The PDF text layout is garbled, so band-to-descriptor alignment for the first rows follows the reading order.
+Source: 2.2 The WBS marking criteria, Comprehension, Table 2.2.1, p.2-3. Paraphrased.
 
 | Band (points on 20-point scale) | What the work shows |
 |---|---|
@@ -47,13 +47,11 @@ Source: 3.2 Table 3.2.1, pages 2-3. Paraphrased. Marks are on the WBS 20-point s
 | Low Fail (12) | Does not answer the question, incoherent structure, almost no concepts, no evidence. |
 | Zero (0) | No merit, or work absent or not submitted, or a penalty in some misconduct cases. |
 
-Note: the extracted table text is jumbled. Band labels were matched to descriptors by order. The sub-band split of the First class (Upper, Mid, Lower) is not fully clear in the extract. (3.2 p.2-3)
-
 Working guide: `2-analysis.md`.
 
 ## Criterion: Critical evaluation (4.2 p.1-3)
 
-Criterion wording: questioning relevant arguments by identifying their strengths and weaknesses. Marks are on the WBS 20-point scale. The extract has some merged row labels, so sub-band names are not all certain.
+Criterion wording: questioning relevant arguments by identifying their strengths and weaknesses. Marks are on the WBS 20-point scale.
 
 | Band (points) | What the work shows |
 |---|---|
@@ -64,10 +62,10 @@ Criterion wording: questioning relevant arguments by identifying their strengths
 | 2:1, 68 / 65 / 62 | A very good ability to evaluate and synthesise relevant arguments and debates, with some capacity for original thought. |
 | 2:2, 58 / 55 / 52 | A good ability to reproduce relevant arguments and debates, with some ability to synthesise them. |
 | Third, 48 / 45 / 42 | Basic awareness of relevant arguments and debates, with limited ability to reproduce them. |
-| Fail (sub honours), 38 | Little awareness of relevant arguments and debates and/or some confusion about the question. |
-| Fail, 32 | Poor awareness of relevant arguments and debates and/or serious misreading of the question. |
-| Low fail, 25 | Very poor awareness of relevant arguments and debates and/or serious misreading of the question. |
-| Low fail, 12 | Almost no awareness of relevant arguments and debates and/or serious misreading of the question. |
+| Fail (sub honours), 38 | Little awareness of relevant arguments and debates and/or some evidence of confusion about the question. |
+| Fail, 32 | Poor awareness of relevant arguments and debates and/or misinterpretation of the question. |
+| Low fail, 25 | Very poor awareness of relevant arguments and debates and/or serious misinterpretation of the question. |
+| Low fail, 12 | Almost no awareness of relevant arguments and debates and/or serious misinterpretation of the question. |
 | Zero, 0 | Work of no merit, or absent or not submitted, or a penalty in some misconduct cases. |
 
 Working guide: `3-critical-evaluation.md`.
@@ -75,8 +73,6 @@ Working guide: `3-critical-evaluation.md`.
 ## Criterion: Reflection (WBS 20-point scale)
 
 Source: 5.2 The WBS marking criteria - Reflection, Table 5.2.1, pp.1-3. Criterion meaning (p.1): identifying and questioning personal values, beliefs, emotions, assumptions and knowledge in relation to particular experiences. Descriptors paraphrased.
-
-Note: the extract scrambles the sub-band labels inside the First class. Points are listed as printed. Labels for 88 to 74 follow the order in the text and may be misaligned.
 
 | Class | Points | What the work shows |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Criterion: Comprehension (showing knowledge and understanding about the subject matter)
 
-Source: 2.2 The WBS marking criteria, Comprehension, Table 2.2.1, p.2-3. Paraphrased. The PDF text layout is garbled, so band-to-descriptor alignment for the first rows follows the reading order.
+Source: 2.2 The WBS marking criteria, Comprehension, Table 2.2.1, p.2-3. Paraphrased.
 
 | Band (points on 20-point scale) | What the work shows |
 |---|---|

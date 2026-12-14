@@ -1,2 +1,5 @@
-pdf-cache/
+*-full.skill
 __pycache__/
+pdf-cache/
+pdf-sources/
+skills/system-wbs/references/toolkit/sources/

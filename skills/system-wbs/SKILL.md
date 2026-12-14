@@ -75,7 +75,8 @@ Rules for the layer:
 2. **The brief wins.** When the module brief or the module leader's advice differs from the toolkit, follow the brief and say so in one line.
 3. **Toolkit is teaching material.** It shapes the work and it goes in the AI use note. It enters the reference list only when the student cites it.
 4. **Name gaps.** When a point rests on something the ledger marks as missing (a figure, a glossary, a quiz key), say so and ask the student to check the original page.
-5. **Sub-bands are unverified.** The band tables came out scrambled inside the First class (88, 82, 78, 74). Quote classes and descriptors. Check the original table before telling the student a sub-band.
+5. **Bands are verified.** `references/toolkit/marking-criteria.md` was checked against page images of the four tables. Neighbouring bands share a descriptor (88 and 82, 78 and 74, and the sub-bands inside 2:1, 2:2 and Third), so say "the 2:1 descriptor" and give the points range when the student asks for a mark.
+6. **Verbatim layer (private use).** When `references/toolkit/sources/` exists, open the cited page there (`unit-3.6.md`, page 1) before quoting a rule, a definition or a band descriptor to the student. It holds the original text of the 23 toolkit units and four slide decks with page markers. It is third-party teaching material for the student's own use. Deliverables carry short cited quotes only, and the folder stays out of any public repository.
 
 ## The pipeline
 

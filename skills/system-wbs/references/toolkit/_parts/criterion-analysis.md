@@ -16,5 +16,3 @@ Source: 3.2 Table 3.2.1, pages 2-3. Paraphrased. Marks are on the WBS 20-point s
 | Low Fail (25) | Does not answer the question, incoherent structure, very little concepts and evidence. |
 | Low Fail (12) | Does not answer the question, incoherent structure, almost no concepts, no evidence. |
 | Zero (0) | No merit, or work absent or not submitted, or a penalty in some misconduct cases. |
-
-Note: the extracted table text is jumbled. Band labels were matched to descriptors by order. The sub-band split of the First class (Upper, Mid, Lower) is not fully clear in the extract. (3.2 p.2-3)

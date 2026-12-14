@@ -223,7 +223,7 @@ Slides can oversimplify, repeat one format and break down. Consider handouts, br
 Example: Show one chart, switch the screen off, keep talking.
 
 **45. End in style** (p.151)
-Finish on time and finish with a strong close rather than trailing off.
+Finish on time, and finish with a strong close so the talk does not trail away.
 Example: Close with a one-line call to action and a thank-you.
 
 ---
@@ -244,7 +244,7 @@ Example: Defining a practice as "a subsidy" does not decide whether it should en
 
 ---
 
-## Appendix I. Fallacies (pp.152 to p.164)
+## Appendix I. Fallacies (p.152 to p.164)
 
 The book treats a fallacy as a break of one of the rules above. Named items: ad hominem (attack the person, p.152); ad ignorantiam (absence of disproof, p.153); ad misericordiam (pity, p.154); ad populum (the crowd, p.154); affirming the consequent (p.154); begging the question and circular argument (p.155 to p.156); complex question (p.157); denying the antecedent (p.157); equivocation (p.158); false cause; false dilemma (p.160); loaded language; non sequitur; overgeneralising; overlooking alternatives (p.161 to p.162); persuasive definition; petitio principii; poisoning the well (p.163); post hoc; red herring; straw man (p.164).
 

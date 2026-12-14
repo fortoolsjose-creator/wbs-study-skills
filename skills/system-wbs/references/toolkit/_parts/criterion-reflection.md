@@ -2,8 +2,6 @@
 
 Source: 5.2 The WBS marking criteria - Reflection, Table 5.2.1, pp.1-3. Criterion meaning (p.1): identifying and questioning personal values, beliefs, emotions, assumptions and knowledge in relation to particular experiences. Descriptors paraphrased.
 
-Note: the extract scrambles the sub-band labels inside the First class. Points are listed as printed. Labels for 88 to 74 follow the order in the text and may be misaligned.
-
 | Class | Points | What the work shows |
 |---|---|---|
 | First, excellent | 100 | Exceptional use of all features of reflective writing, worth special recognition. |

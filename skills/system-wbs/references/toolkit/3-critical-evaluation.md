@@ -110,12 +110,11 @@ Use `templates/point-counterpoint-paragraph.md` to draft.
 11. Are limitations balanced with why the source is still useful? (4.4 p.5)
 12. Is evaluation signposted with clear language and structure? (4.1 p.2)
 13. Does the evaluation match what this module's assessment criteria ask for? (4.4 p.6)
-14. Is any claim of originality backed by an argument built from the evidence? (4.1 p.1; 4.2 p.1-2)
 
 ## (e) Traps and common mistakes
 - Summarising what others said without questioning it. (4.1 p.1; 4.2 p.2)
 - Counting points on each side instead of assessing credibility. (4.3 p.6)
-- Treating peer-reviewed status as a guarantee of no bias or limits (a quiz option the file marks as the wrong kind of answer). (4.4 p.8-9)
+- Treating peer-reviewed status as a guarantee of no bias or limits. The quiz offers this as an option and the file gives no answer key, so treat it as a check, not a rule. (4.4 p.8-9)
 - Assuming older studies are useless. (4.4 p.3, p.9)
 - Always demanding the newest data regardless of topic. Recency depends on the evidence type. (4.4 p.3)
 - Undermining your own argument by dwelling on limitations. Balance with why the source is still useful. (4.4 p.5)

@@ -1,0 +1,16 @@
+n HipHop=59 mean=85.56  n NewWave=115 mean=57.60
+Welch t=1.8007 df=73.07 p=0.0759  diff=27.96
+Bootstrap 95% CI of the difference: [0.34, 60.75]
+Permutation p-value (10000 shuffles): 0.0272
+Wks mean=64.27, n=572, bootstrap 95% CI [58.37, 70.48]
+t-based CI [58.10, 70.44]
+
+MI data: n=679; missing Wks 113, Age 4, Genre 159, Gender 10
+Pooled over M=30 imputations (Rubin's rules), n=679
+                           coef      SE       p    FMI
+Intercept               212.690  22.359  0.0000   0.07
+Wks                      -0.169   0.079  0.0329   0.08
+Age                       1.017   0.617  0.0999   0.03
+Woman                    26.449  15.808  0.0948   0.02
+Hip-Hop/Rap             -14.845  20.875  0.4777   0.25
+New Wave/Indie Rock      36.717  14.426  0.0114   0.18

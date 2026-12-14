@@ -1,8 +1,8 @@
 ---
 name: system-wbs
-description: "Working method for Warwick Business School (WBS) coursework. It sets the order of work and names which skill runs at which step: deep-research-wbs for sources and drafting, scientific-critical-thinking for evidence quality, critical-thinking-logical-reasoning for stress-testing the argument, no-ai-slop and then humanizer for the final edit, plus the checks and the AI use note at the end. Use it at the start of any WBS task (report paragraph, essay, annotated bibliography, inquiry note, presentation, peer feedback on another group's draft, study session), and whenever the student says system wbs, metodologia, WBS rules, IB1450, Deliverable, group assignment, peer feedback, or asks which skills to use and when. Spanish triggers: metodologia de trabajo, como trabajamos, usa todas las skills, reglas WBS, feedback a otro grupo, tarea de WBS. Marketing tasks (strategy, positioning, pricing, brand, marketing plan, analytics, any marketing assignment) go to marketing-master-system-wbs."
+description: "Working method for Warwick Business School (WBS) coursework. It sets the order of work and names which skill runs at which step: deep-research-wbs for sources and drafting, scientific-critical-thinking for evidence quality, critical-thinking-logical-reasoning for stress-testing the argument, no-ai-slop and then humanizer for the final edit, plus the checks and the AI use note at the end. Use it at the start of any WBS task (report paragraph, essay, annotated bibliography, inquiry note, presentation, peer feedback on another group's draft, study session), and whenever the student says system wbs, metodologia, WBS rules, IB1450, Deliverable, group assignment, peer feedback, or asks which skills to use and when. It also handles batches of PDFs (lecture decks, readings, briefs, rubrics): it extracts the text locally once, indexes it, and reads only the pages that matter, with page-checked quotes. Spanish triggers: muchos pdfs, subir pdfs, leer los pdf, metodologia de trabajo, como trabajamos, usa todas las skills, reglas WBS, feedback a otro grupo, tarea de WBS. Marketing tasks (strategy, positioning, pricing, brand, marketing plan, analytics, any marketing assignment) go to marketing-master-system-wbs."
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
   status: active
   related_skills:
     - deep-research-wbs
@@ -61,8 +61,9 @@ Permission request template (write it in the language the student is using in ch
 | Step | Moment | Skill to invoke | Output | Gate before moving on |
 |---|---|---|---|---|
 | 0. Intake | A new task arrives | `deep-research-wbs` (WBS layer, `wbs/wbs-layer.md`) | Task, word limit, rubric, AI rule, module, list of topics the module covers, assumptions in one line | The exact question is known and the covered topics are listed |
+| 0b. PDF intake | The student supplies more than two PDFs, or one long one | This skill (`references/pdf-intake.md`, `scripts/pdf_ingest.py`) | `pdf-cache/INDEX.md`, a triage of the files (must read, search only, skip) and the pages flagged for visual reading | Every PDF is extracted and indexed, and no PDF has been read in full by the model without a reason |
 | 1. Plan | Before any searching or writing | `brainstorming` (only when the structure is new), `deep-research-wbs` (`wbs/critical-thinking.md`) | Argument map: question, claim for each paragraph, evidence needed, opposing view, plus any relevant topic outside the module held back for a permission request | Each paragraph has one point that answers the question, and every topic used is covered by the module or approved by the student |
-| 2. Find and verify sources | The plan lists what evidence is needed | `deep-research-wbs` (`lit-review` or `quick`; subagents when the list is long) | Source dossier with a V level for each source, supporting and opposing sources | Each source opened; at least one source that corroborates and one that contradicts or qualifies |
+| 2. Find and verify sources | The plan lists what evidence is needed | `deep-research-wbs` (`lit-review` or `quick`; subagents when the list is long). Supplied PDFs are read through the cache (`find`, `get`) | Source dossier with a V level for each source, supporting and opposing sources | Each source opened; at least one source that corroborates and one that contradicts or qualifies |
 | 3. Appraise the evidence | Sources are verified | `scientific-critical-thinking` | Evidence card per source: finding, page, four-word quote, design, sample, measure, limit | The strength of each claim matches its card |
 | 4. Draft | Cards are ready | `deep-research-wbs` (`wbs/writing-and-argument.md`) | Paragraph built as PEER with Academic Phrasebank phrases, verbatim, page noted | One point in the first sentence; word count inside the limit |
 | 5. Stress-test | The draft exists | `critical-thinking-logical-reasoning` | List of gaps: unsupported steps, hidden assumptions, evidence that stops short of the conclusion, inconsistencies with other sections | Each gap fixed or cut |
@@ -71,6 +72,18 @@ Permission request template (write it in the language the student is using in ch
 | 8. Declare AI use | The piece is final | `deep-research-wbs` (`wbs/templates/ai-declaration-draft.md`) | AI use note and, when the brief asks, the Inquiry Note | The note names the skills actually invoked and what each did |
 
 PEER stands for Point (one idea in the first sentence), Explanation (why it holds), Evidence (author, year, page), Evaluation (one limit or opposing view), Relevance (one sentence linking to the next paragraph).
+
+## PDF intake: many files, low cost, no loss
+
+Full method and commands: `references/pdf-intake.md`. The rules in short:
+
+1. **Extract locally first.** Run `python3 scripts/pdf_ingest.py ingest <folder>` once. It costs no model tokens, runs in parallel, skips files already done, and writes `pdf-cache/INDEX.md` with the kind of each file, page count, token estimate, section pages and flagged pages.
+2. **Read the index, then triage.** Must read, search only, skip. Use `find` to locate the plan's key terms and `get` to read only those pages. A paper is read by sections and stops before its reference list.
+3. **Pay for images only where text fails.** Tables, charts, figures and scanned pages are rendered (`render`) and viewed. Numbers from a table or chart come from the image.
+4. **Delegate long reading.** More than about eight files go to subagents on cheaper models, one per two or three files. They return evidence cards with pages. The main model reads the cards and opens the source pages behind the claims that carry the argument.
+5. **Prove every quote.** Run `check` on each quote and number before it enters a draft. Cite printed page numbers, and confirm them against the rendered page when they differ from the PDF position.
+6. **Keep the source whole.** Full text stays on disk, summaries only point to it, and a claim never goes beyond the pages read. Pages read count as V3 for those pages.
+7. **Say so when extraction fails.** Scanned files, odd characters or a missing tool go in one line to the student, with the fix from the reference.
 
 ## Task variants
 

@@ -21,4 +21,6 @@ D14 `=COUNTIF('Raw Data'!K2:K698,"duplicate")/2` 11; D15 `=COUNTIF('Raw Data'!E2
 D17 `=COUNTIF('Raw Data'!C2:C698,"Soul/Blues/Jaz")` 14; D18 `=COUNTIF('Raw Data'!D2:D698,"Mxed")` 11; D19 `=COUNTIF('Raw Data'!H2:H698,"<1")` 1.
 F: COUNTBLANK of Clean Data (A, B, C, D, E, F rows 2:687): 0, 114, 4, 161, 10, 7.
 
-## E. Action list (A21:A28), seven lines.
+## E. Action list (A21:A28), analytical version: action, reason, evidence
+A21 `Action list (action, reason and evidence)`. A22, A25, A26, A27, A28 are formulas that join text and counts with `&` (D14, D17, D18, D19, F15, F17, D15, D16). A23 and A24 are typed text.
+Each text piece inside a formula stays under 255 characters (Excel limit). Line 7 points to the sensitivity check in Section 2 T-test (F13).

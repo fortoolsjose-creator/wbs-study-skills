@@ -1,0 +1,109 @@
+##### A1  (pegar en A1)
+CONTINUOUS VARIABLES (Table 1)
+Variable	Mean	Median	Mode	SD	Q1	Q3	Minimum	Maximum	n (non-blank)
+='Clean Data'!B1	=AVERAGE('Clean Data'!B2:B687)	=MEDIAN('Clean Data'!B2:B687)	=MODE.SNGL('Clean Data'!B2:B687)	=STDEV.S('Clean Data'!B2:B687)	=QUARTILE.EXC('Clean Data'!B2:B687,1)	=QUARTILE.EXC('Clean Data'!B2:B687,3)	=MIN('Clean Data'!B2:B687)	=MAX('Clean Data'!B2:B687)	=COUNT('Clean Data'!B2:B687)
+='Clean Data'!C1	=AVERAGE('Clean Data'!C2:C687)	=MEDIAN('Clean Data'!C2:C687)	=MODE.SNGL('Clean Data'!C2:C687)	=STDEV.S('Clean Data'!C2:C687)	=QUARTILE.EXC('Clean Data'!C2:C687,1)	=QUARTILE.EXC('Clean Data'!C2:C687,3)	=MIN('Clean Data'!C2:C687)	=MAX('Clean Data'!C2:C687)	=COUNT('Clean Data'!C2:C687)
+='Clean Data'!F1	=AVERAGE('Clean Data'!F2:F687)	=MEDIAN('Clean Data'!F2:F687)	=MODE.SNGL('Clean Data'!F2:F687)	=STDEV.S('Clean Data'!F2:F687)	=QUARTILE.EXC('Clean Data'!F2:F687,1)	=QUARTILE.EXC('Clean Data'!F2:F687,3)	=MIN('Clean Data'!F2:F687)	=MAX('Clean Data'!F2:F687)	=COUNT('Clean Data'!F2:F687)
+
+##### A7  (pegar en A7)
+Rule: if the mean and the median are close, the mean describes the typical value. If they are far apart, the median describes it better.
+
+##### B  (pegar en A9)
+DISCRETE VARIABLES
+Album Genre (Table 2)	Count	% of non-blank
+='Group Data'!A1	=COUNTIF('Clean Data'!$D$2:$D$687,A11)	=B11/SUM(B$11:B$15)
+='Group Data'!B1	=COUNTIF('Clean Data'!$D$2:$D$687,A12)	=B12/SUM(B$11:B$15)
+='Group Data'!C1	=COUNTIF('Clean Data'!$D$2:$D$687,A13)	=B13/SUM(B$11:B$15)
+='Group Data'!D1	=COUNTIF('Clean Data'!$D$2:$D$687,A14)	=B14/SUM(B$11:B$15)
+='Group Data'!E1	=COUNTIF('Clean Data'!$D$2:$D$687,A15)	=B15/SUM(B$11:B$15)
+Total non-blank	=SUM(B11:B15)
+Blank (missing)	=COUNTBLANK('Clean Data'!D2:D687)
+
+Artist Gender (Table 3)	Count	% of non-blank
+='Group Data'!G1	=COUNTIF('Clean Data'!$E$2:$E$687,A20)	=B20/SUM(B$20:B$22)
+='Group Data'!H1	=COUNTIF('Clean Data'!$E$2:$E$687,A21)	=B21/SUM(B$20:B$22)
+='Group Data'!I1	=COUNTIF('Clean Data'!$E$2:$E$687,A22)	=B22/SUM(B$20:B$22)
+Total non-blank	=SUM(B20:B22)
+Blank (missing)	=COUNTBLANK('Clean Data'!E2:E687)
+
+##### C1 (pegar en A26)
+CORRELATION (Table 4)
+
+##### C2 (pegar en B27)
+Wks on Billboard	Age	Max RS Rank
+
+##### C3 (pegar en A28)
+Wks on Billboard	=CORREL('Clean Data'!B2:B687,'Clean Data'!B2:B687)	=CORREL('Clean Data'!B2:B687,'Clean Data'!C2:C687)	=CORREL('Clean Data'!B2:B687,'Clean Data'!F2:F687)
+Age	=CORREL('Clean Data'!C2:C687,'Clean Data'!B2:B687)	=CORREL('Clean Data'!C2:C687,'Clean Data'!C2:C687)	=CORREL('Clean Data'!C2:C687,'Clean Data'!F2:F687)
+Max RS Rank	=CORREL('Clean Data'!F2:F687,'Clean Data'!B2:B687)	=CORREL('Clean Data'!F2:F687,'Clean Data'!C2:C687)	=CORREL('Clean Data'!F2:F687,'Clean Data'!F2:F687)
+
+##### D1 (pegar en A33)
+AVERAGE Max RS Rank BY GROUP (Tables 5 and 6)
+Album Genre	Average Max RS Rank	n
+='Group Data'!A1	=AVERAGE('Group Data'!A2:A300)	=COUNT('Group Data'!A2:A300)
+='Group Data'!B1	=AVERAGE('Group Data'!B2:B300)	=COUNT('Group Data'!B2:B300)
+='Group Data'!C1	=AVERAGE('Group Data'!C2:C300)	=COUNT('Group Data'!C2:C300)
+='Group Data'!D1	=AVERAGE('Group Data'!D2:D300)	=COUNT('Group Data'!D2:D300)
+='Group Data'!E1	=AVERAGE('Group Data'!E2:E300)	=COUNT('Group Data'!E2:E300)
+
+##### D2 (pegar en A41)
+Artist Gender	Average Max RS Rank	n
+='Group Data'!G1	=AVERAGE('Group Data'!G2:G600)	=COUNT('Group Data'!G2:G600)
+='Group Data'!H1	=AVERAGE('Group Data'!H2:H600)	=COUNT('Group Data'!H2:H600)
+='Group Data'!I1	=AVERAGE('Group Data'!I2:I600)	=COUNT('Group Data'!I2:I600)
+Note: rank 1 is the best. A lower average rank means critics rank the group higher.
+
+##### E1 (pegar en A48)
+Histogram bins: Wks on Billboard	Lower	Upper	Count
+=B49&" to <"&C49	0	50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C49)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B49)
+=B50&" to <"&C50	=C49	=C49+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C50)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B50)
+=B51&" to <"&C51	=C50	=C50+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C51)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B51)
+=B52&" to <"&C52	=C51	=C51+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C52)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B52)
+=B53&" to <"&C53	=C52	=C52+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C53)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B53)
+=B54&" to <"&C54	=C53	=C53+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C54)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B54)
+=B55&" to <"&C55	=C54	=C54+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C55)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B55)
+=B56&" to <"&C56	=C55	=C55+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C56)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B56)
+=B57&" to <"&C57	=C56	=C56+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C57)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B57)
+=B58&" to <"&C58	=C57	=C57+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C58)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B58)
+=B59&" to <"&C59	=C58	=C58+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C59)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B59)
+=B60&" to <"&C60	=C59	=C59+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C60)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B60)
+=B61&" to <"&C61	=C60	=C60+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C61)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B61)
+=B62&" to <"&C62	=C61	=C61+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<"&C62)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B62)
+=B63&" to "&C63	=C62	=C62+50	=COUNTIF('Clean Data'!$B$2:$B$687,"<="&C63)-COUNTIF('Clean Data'!$B$2:$B$687,"<"&B63)
+
+##### E2 (pegar en A66)
+Histogram bins: Age	Lower	Upper	Count
+=B67&" to <"&C67	15	20	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C67)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B67)
+=B68&" to <"&C68	=C67	=C67+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C68)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B68)
+=B69&" to <"&C69	=C68	=C68+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C69)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B69)
+=B70&" to <"&C70	=C69	=C69+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C70)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B70)
+=B71&" to <"&C71	=C70	=C70+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C71)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B71)
+=B72&" to <"&C72	=C71	=C71+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C72)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B72)
+=B73&" to <"&C73	=C72	=C72+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C73)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B73)
+=B74&" to <"&C74	=C73	=C73+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C74)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B74)
+=B75&" to <"&C75	=C74	=C74+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C75)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B75)
+=B76&" to <"&C76	=C75	=C75+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C76)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B76)
+=B77&" to <"&C77	=C76	=C76+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C77)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B77)
+=B78&" to <"&C78	=C77	=C77+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C78)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B78)
+=B79&" to <"&C79	=C78	=C78+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C79)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B79)
+=B80&" to <"&C80	=C79	=C79+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<"&C80)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B80)
+=B81&" to "&C81	=C80	=C80+5	=COUNTIF('Clean Data'!$C$2:$C$687,"<="&C81)-COUNTIF('Clean Data'!$C$2:$C$687,"<"&B81)
+
+##### E3 (pegar en A84)
+Histogram bins: Max RS Rank	Lower	Upper	Count
+=B85&" to <"&C85	0	50	=COUNTIF('Clean Data'!$F$2:$F$687,"<"&C85)-COUNTIF('Clean Data'!$F$2:$F$687,"<"&B85)
+=B86&" to <"&C86	=C85	=C85+50	=COUNTIF('Clean Data'!$F$2:$F$687,"<"&C86)-COUNTIF('Clean Data'!$F$2:$F$687,"<"&B86)
+=B87&" to <"&C87	=C86	=C86+50	=COUNTIF('Clean Data'!$F$2:$F$687,"<"&C87)-COUNTIF('Clean Data'!$F$2:$F$687,"<"&B87)
+=B88&" to <"&C88	=C87	=C87+50	=COUNTIF('Clean Data'!$F$2:$F$687,"<"&C88)-COUNTIF('Clean Data'!$F$2:$F$687,"<"&B88)
+=B89&" to <"&C89	=C88	=C88+50	=COUNTIF('Clean Data'!$F$2:$F$687,"<"&C89)-COUNTIF('Clean Data'!$F$2:$F$687,"<"&B89)
+=B90&" to <"&C90	=C89	=C89+50	=COUNTIF('Clean Data'!$F$2:$F$687,"<"&C90)-COUNTIF('Clean Data'!$F$2:$F$687,"<"&B90)
+=B91&" to <"&C91	=C90	=C90+50	=COUNTIF('Clean Data'!$F$2:$F$687,"<"&C91)-COUNTIF('Clean Data'!$F$2:$F$687,"<"&B91)
+=B92&" to <"&C92	=C91	=C91+50	=COUNTIF('Clean Data'!$F$2:$F$687,"<"&C92)-COUNTIF('Clean Data'!$F$2:$F$687,"<"&B92)
+=B93&" to <"&C93	=C92	=C92+50	=COUNTIF('Clean Data'!$F$2:$F$687,"<"&C93)-COUNTIF('Clean Data'!$F$2:$F$687,"<"&B93)
+=B94&" to "&C94	=C93	=C93+50	=COUNTIF('Clean Data'!$F$2:$F$687,"<="&C94)-COUNTIF('Clean Data'!$F$2:$F$687,"<"&B94)
+
+##### Control sumas (pegar en N1, luego borrar)
+=SUM(D49:D63)
+=SUM(D67:D81)
+=SUM(D85:D94)
+

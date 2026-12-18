@@ -8,7 +8,8 @@ Source: Wikipedia "Signs of AI writing" (WikiProject AI Cleanup, Dec 2026 snapsh
 2. **Fix the cause.** A sign points at a deeper problem (an unsupported claim, a missing source, no real point). Deleting the flagged word and keeping the empty claim only makes the text harder to detect. Ask "what is the concrete fact here?" and write that.
 3. **No single tell proves anything.** Humans write some of these too. Density is the signal: many signs together, repeated, in the same passage. Clear a passage of clusters, not only isolated words.
 4. **Vocabulary drifts by model and year.** Swapping one flagged word for a synonym does not help, because the pattern (inflation, vagueness, formula) survives. A word is flagged for the way it is used: "underscore" the underline mark or "landscape" the scenery are fine.
-5. **Output of a model that is told to avoid a sign shifts to the next sign.** Em dashes suppressed leads to flat comma-and-period rhythm in short 8 to 20 word sentences. Vary rhythm on purpose.
+5. **Durable signs outrank surface signs.** Structural habits last across model versions: frequent use of the rule of three (B6) and negative parallelism (B4). Surface signs fade fast once people learn them, as em dashes did after chatbots were identified by them. Weight a cluster of durable signs above a stray em dash, and rewrite durable patterns even when the surface words look clean.
+6. **Output of a model that is told to avoid a sign shifts to the next sign.** Em dashes suppressed leads to flat comma-and-period rhythm in short 8 to 20 word sentences. Vary rhythm on purpose.
 
 ## A. Content signs
 

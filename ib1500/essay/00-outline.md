@@ -305,7 +305,7 @@ No formulas. Each subsection has Question, the method in one sentence, statistic
 - P2 point-counterpoint (about 70 words).
   - Point: the direction favours Hip-Hop/Rap.
   - Counterpoint: Wks has a long right tail, and with groups of this size a few very long chart runs can move a mean. Without the albums above the 99th percentile (411 weeks) the test gives t=1.07, df=95.31, p=0.285.
-  - Bootstrap (extras with permission): 10,000 resamples of the difference give a 95% interval of 0.59 to 61.67 weeks, with 1.8% of resamples below zero. [confirm the number of resamples in the Extras sheet]
+  - Bootstrap (extras with permission): 1,000 resamples of the difference give a 95% interval of 0.59 to 61.67 weeks, with 1.8% of resamples below zero. [confirm the number of resamples in the Extras sheet]
   - Synthesis: the evidence leans towards a gap, and the size of the gap depends on a handful of albums. This is the core Critical Evaluation sentence of Section 2.
 - Why should you care? (about 35 words). A label that picks a genre for chart longevity has weak evidence for choosing between these two. Advice: look at album-level history before signing, and treat the 28-week gap as an upper bound that a few hits drive.
 - Phrases (point-counterpoint, CE10): point "The direction favours Hip-Hop/Rap."; evidence "Welch t=1.80, p=0.076"; positive evaluation CE1 "Similarly, the bootstrap interval leans the same way."; counterpoint CE7 "However, ..." with the 99th percentile check; synthesis "While the test leans one way, the check shows the gap depends on a handful of albums."; AN6 "Therefore, a label should check album histories."

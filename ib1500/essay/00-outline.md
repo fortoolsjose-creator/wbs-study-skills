@@ -127,7 +127,7 @@ No formulas in this section. Each subsection: Question, method in one sentence, 
 - Question: is the genre mix different in the top half and the bottom half of the ranking?
 - Two-sample test: chi-square 10.49, df=4, p=0.033, rejected at 5%. Proportions in the top half: Hip-Hop/Rap 63.9%, Country/Rock n' Roll 58.8%, Soul/Blues/Jazz 54.5%, Other 48.3%, New Wave/Indie Rock 42.9%.
 - One-sample sentence: genres are not equally common, chi-square 105.41, df=4, p<0.001 (176 against 58 albums).
-- Check required: all expected counts above 20 (cohort feedback, the rule of about 20). Confirm in the Excel before writing; if one is below, say so in one sentence.
+- Count rule (cohort feedback, about 20): checked in the notes, smallest observed count 22 and smallest expected count 27.55 (n = 520), so the rule holds. Say so in one clause.
 - Why care: advice for a curator or label, which genres the critics favour. Association, not cause.
 
 ### Section 3: Regression analysis
@@ -157,7 +157,7 @@ For each variable, in this order: significant or not, predicted or not, coeffici
   - Validation: 70/30 split, out-of-sample R-squared -4.3% (RMSE 144.1 against 141.1 for the mean), so the model does not predict better than the average.
   - Imputation: with 679 albums, Wks b=-0.173, p=0.028 and New Wave b=38.3, p=0.0065. Complete-case analysis lost about 250 albums and power. The imputation assumes data are missing at random.
   - Synthesis (Critical Evaluation): the two checks point in opposite directions on significance, and the same checks agree on weak prediction.
-- Assumption check: one sentence on residuals with exact wording (symmetric is not normal). Needs the residual output; see section 9.
+- Assumption check (about 85 words, checked on the 426 cases by recalculation): residual mean 0, median -7.3, SD about 147, skew 0.13 but flat-topped (excess kurtosis -1.16), so symmetric and not normal. Residual SD by thirds of the predicted values 149.1, 143.4, 149.2 (no funnel). Largest correlation between two predictors -0.23 (Hip-Hop/Rap and New Wave/Indie Rock). Mean residual near 0 across Wks bands. No single album drives the fit (largest Cook's distance 0.08, my own check). Possible dependence between albums by the same artist is a limitation (conjecture). The claim that p-values stay approximately reliable with a large sample needs a verified source (Lumley et al. 2002 is a candidate).
 
 ### Section 4: Conclusion (320 words)
 - Paragraph 1 (150): one summary sentence from each of descriptive statistics, CIs, hypothesis tests and regression, then one take-away (the thesis in section 2).
@@ -227,5 +227,5 @@ Titles and numbers are confirmed against the final Excel before drafting.
 1. Upload the final saved Excel (needed for table titles, the chi-square expected counts, Age and Rank descriptives, and the numbers in Table 1 and Table 3).
 2. my.wbs page on generative AI: the student reads it and tells me what it permits.
 3. Rename the Excel tab to `Section 5 Infographic`.
-4. Residual output for the assumption sentence (OPTIONAL, ToolPak Residuals option or a residual plot).
+4. Residual columns and Figures 9a and 9b in the Excel (OPTIONAL, guided build in progress).
 5. Permission decision on the multiple-tests sentence (held back).

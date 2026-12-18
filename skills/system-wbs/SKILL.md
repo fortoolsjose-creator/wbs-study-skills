@@ -66,7 +66,7 @@ Permission request template (write it in the language the student is using in ch
 | 3. Appraise the evidence | Sources are verified | `scientific-critical-thinking` | Evidence card per source: finding, page, four-word quote, design, sample, measure, limit | The strength of each claim matches its card |
 | 4. Draft | Cards are ready | `deep-research-wbs` (`wbs/writing-and-argument.md`) | Paragraph built as PEER with Academic Phrasebank phrases, verbatim, page noted | One point in the first sentence; word count inside the limit |
 | 5. Stress-test | The draft exists | `critical-thinking-logical-reasoning` | List of gaps: unsupported steps, hidden assumptions, evidence that stops short of the conclusion, inconsistencies with other sections | Each gap fixed or cut |
-| 6. Remove AI patterns | The argument is settled | `no-ai-slop` first, then `humanizer` | Edited text in the writer's voice | Meaning, numbers, citations and word count re-checked after the edit |
+| 6. Remove AI patterns | The argument is settled | `references/ai-writing-signs.md` checklist, then `no-ai-slop`, then `humanizer` | Edited text in the writer's voice | Meaning, numbers, citations and word count re-checked after the edit |
 | 7. Final audit | Text is clean | `deep-research-wbs` (self-audit in `wbs/wbs-layer.md`) | Harvard list (alphabetical, hanging indent, no numbering, cited sources only), UK spelling, recount | Checklist passes |
 | 8. Declare AI use | The piece is final | `deep-research-wbs` (`wbs/templates/ai-declaration-draft.md`) | AI use note and, when the brief asks, the Inquiry Note | The note names the skills actually invoked and what each did |
 
@@ -99,6 +99,7 @@ PEER stands for Point (one idea in the first sentence), Explanation (why it hold
 - `scientific-critical-thinking`: tests the quality of one piece of evidence (design, sample, measure, effect size, confounders, causation).
 - `critical-thinking-logical-reasoning`: tests the argument as a whole (fallacies, unsupported steps, hidden assumptions, consistency).
 - `no-ai-slop`: removes AI patterns and keeps the writer's voice. It runs before `humanizer`.
+- `references/ai-writing-signs.md`: the full field guide of AI writing signs (content, vocabulary by era, contrast structures, chatbot leftovers, citation checks, human-writing targets). Read it while drafting and before step 6.
 - `humanizer`: a second pass that makes the text read like a person wrote it.
 - `brainstorming`: shapes a new structure or plan before building it.
 - `marketing-master-system-wbs`: the front door for marketing work. It routes a request through seven phases (diagnose, strategy, offer and price, plan and goals, execute, measure, operate) and names the lead skill for each.

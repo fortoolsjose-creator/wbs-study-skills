@@ -4,24 +4,24 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
 <style>
-*{box-sizing:border-box}html,body{height:100%;margin:0}
-body{font:15px/1.55 Georgia,serif;color:#1d1d1f;display:flex;flex-direction:column}
-header{padding:8px 12px;border-bottom:1px solid #ccc;font:600 14px system-ui,sans-serif;background:#fafafa}
+:root{color-scheme:light}*{box-sizing:border-box}html,body{height:100%;margin:0;background:#fff;color:#1d1d1f}
+body{font:15px/1.55 Georgia,serif;display:flex;flex-direction:column}
+header{padding:8px 12px;border-bottom:1px solid #ccc;font:600 13px system-ui,sans-serif;background:#fafafa;color:#1d1d1f;display:flex;gap:10px;align-items:center;flex-wrap:wrap}header span{flex:1}
 #wrap{flex:1;display:flex;min-height:0}
-.pane{overflow:auto;padding:12px 18px;min-width:0}
+.pane{overflow:auto;padding:12px 18px;min-width:0;background:#fff;color:#1d1d1f}#wrap.col{flex-direction:column}#wrap.col #left{flex:0 0 50%}#wrap.col #bar{flex:0 0 7px;cursor:row-resize}
 #left{flex:0 0 52%}#right{flex:1}
 #bar{flex:0 0 7px;background:#ddd;cursor:col-resize}#bar:hover{background:#999}
-.tools{position:sticky;top:-12px;background:#fff;padding:8px 0;border-bottom:1px solid #ddd;z-index:3;font:13px system-ui,sans-serif}
-button,select,input{font:13px system-ui,sans-serif;padding:5px 9px;margin-right:6px;border:1px solid #888;border-radius:6px;background:#f4f4f4}
-button.on{background:#222;color:#fff;cursor:pointer}button{cursor:pointer}input{background:#fff;width:210px}
+.tools{position:sticky;top:-12px;background:#fff;color:#1d1d1f;padding:8px 0;border-bottom:1px solid #ddd;z-index:3;font:13px system-ui,sans-serif}
+button,select,input{font:13px system-ui,sans-serif;padding:5px 9px;margin-right:6px;border:1px solid #888;border-radius:6px;background:#f4f4f4;color:#1d1d1f}
+button.on{background:#222;color:#fff;cursor:pointer}button{cursor:pointer}input{background:#fff;color:#1d1d1f;width:210px}
 .l{white-space:pre-wrap;margin:1px 0;padding:1px 3px;border-radius:3px;cursor:copy}.l:hover{background:#fff3c4}
 .hide{display:none}h2,h3{font-family:system-ui,sans-serif}h3{margin:16px 0 4px;font-size:15px}h4{margin:16px 0 3px;color:#666;font:600 12px system-ui,sans-serif}
 .note{font:12px system-ui,sans-serif;color:#555}.tab{display:none}.tab.on{display:block}
 #doc table{border-collapse:collapse;font-size:13px}#doc td,#doc th{border:1px solid #bbb;padding:3px 6px}#doc{overflow-wrap:anywhere}
 #toast{position:fixed;bottom:14px;right:14px;background:#222;color:#fff;padding:6px 12px;border-radius:6px;font:13px system-ui,sans-serif;opacity:0;transition:.2s}
-@media(max-width:700px){#wrap{flex-direction:column}#left{flex:0 0 50%}#bar{flex:0 0 7px;cursor:row-resize}}
+
 </style></head><body>
-<header>IB1500 essay workspace: outline on the left, phrase banks on the right. Click any phrase to copy it.</header>
+<header><span>IB1500 workspace. Click any phrase to copy it.</span><button id="lay">Stack top/bottom</button></header>
 <div id="wrap">
  <div id="left" class="pane">
   <div class="tools"><select id="docsel"><option value="outline">Outline v2</option><option value="essay">Essay draft (2,836 words)</option></select></div>
@@ -49,10 +49,14 @@ function filt(){const v=q.value.trim().toLowerCase();
  document.querySelectorAll('#f h3').forEach(h=>{let n=h.nextElementSibling,any=false;while(n&&n.tagName!='H3'){if(n.classList.contains('l')&&!n.classList.contains('hide'))any=true;n=n.nextElementSibling}h.classList.toggle('hide',!!v&&!any)})}
 document.getElementById('right').addEventListener('click',e=>{const d=e.target.closest('.l');if(!d)return;
  try{navigator.clipboard.writeText(d.textContent.trim()).then(t,()=>{})}catch(x){}function t(){const o=document.getElementById('toast');o.style.opacity=1;setTimeout(()=>o.style.opacity=0,900)}});
-const bar=document.getElementById('bar'),left=document.getElementById('left');let drag=false;
+const wrap=document.getElementById('wrap'),lay=document.getElementById('lay'),left=document.getElementById('left');
+function setCol(c){wrap.classList.toggle('col',c);left.style.flex='';lay.textContent=c?'Side by side':'Stack top/bottom'}
+lay.onclick=()=>setCol(!wrap.classList.contains('col'));
+const bar=document.getElementById('bar');let drag=false;
 bar.onpointerdown=e=>{drag=true;bar.setPointerCapture(e.pointerId)};
 bar.onpointerup=()=>drag=false;
 bar.onpointermove=e=>{if(!drag)return;const r=document.getElementById('wrap').getBoundingClientRect();
- const col=getComputedStyle(document.getElementById('wrap')).flexDirection=='column';
+ const col=wrap.classList.contains('col');
  const p=col?(e.clientY-r.top)/r.height:(e.clientX-r.left)/r.width;left.style.flex='0 0 '+Math.min(80,Math.max(20,p*100))+'%'};
+if(innerWidth<480)setCol(true);
 </script></body></html>

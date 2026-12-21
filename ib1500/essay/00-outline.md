@@ -189,6 +189,8 @@ Check that the codes do the work: a sentence with a signpost and no number fails
 
 ## 7. Section-by-section skeleton
 
+Phrase blocks for every paragraph (moves in order, verbatim from both phrase banks) are in `02-skeleton-with-phrases.md`. This section stays unchanged so the outline remains short.
+
 Notation: S1, S2 are the planned sentences. [fn] is a footnote. [Excel] is the workbook location. [student slot] marks a detail only the student can supply. Tables and figures stay outside the word count. Each paragraph follows PEER (point in the first sentence, explanation, evidence, evaluation, relevance link).
 
 ### Header (10 words)

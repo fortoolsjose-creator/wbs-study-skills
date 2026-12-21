@@ -130,7 +130,7 @@ The residuals centre on zero (median -7.3) and look roughly symmetric, but their
 
 A 70/30 split (298 training and 128 test albums) gives an out-of-sample R-squared of -4.3% (RMSE 144.1 against 141.1 for the training mean), so the model predicts worse than the average. With 679 albums and multiple imputation, Wks has b = -0.173 (p = 0.028) and New Wave/Indie Rock has b = 38.3 (p = 0.0065).⁸ This assumes the data are missing at random. The complete-case model finds no result at 5% and the imputed model finds two. The imputed model uses 679 albums against 426, which narrows the standard errors. Both models agree on small effects, and neither predicts well.
 
-TABLE 9: Regression of Max RS Rank on five predictors (n = 426, R-squared 2.4%)
+TABLE 9: Regression of Max RS Rank on five predictors (n = 426, R-squared 2.4%). Rows: Intercept 217.76 (SE 33.25, t 6.55); Wks -0.178 (0.102, t -1.74, p 0.082)*; Age 0.887 (1.026, p 0.388); Woman 16.37 (20.43, p 0.423); Hip-Hop/Rap -15.50 (22.23, p 0.486); New Wave/Indie Rock 33.35 (17.31, t 1.93, p 0.055)*. Note: * p<0.1, ** p<0.05, *** p<0.01.
 FIGURE 8: Regression coefficients with 95% CIs
 FIGURE 9a: Histogram of regression residuals
 FIGURE 9b: Residuals against predicted Max RS Rank
@@ -147,7 +147,7 @@ Question: Which genres do Rolling Stone critics rank highest, and do those album
 
 The Hip-Hop/Rap average of 214.8 (95% CI 177.7 to 251.9) overlaps the interval of every other genre, so no genre is reliably ahead. The estimates come from the Section 5 Infographic tab of the Excel file.
 
-INFOGRAPHIC: image supplied by the student (3 graphs, 3 key numbers with 95% CIs, at most 80 words of text).
+INFOGRAPHIC (your image): 3 graphs, 3 key numbers with 95% CIs, text of at most 80 words. Suggested key numbers: Hip-Hop/Rap average rank 214.8 [177.7, 251.9]; New Wave/Indie Rock 270.0 [246.6, 293.5]; weeks on chart, Hip-Hop/Rap 85.6 [56.3, 114.8] against New Wave/Indie Rock 57.6 [47.3, 67.9].
 
 ---
 

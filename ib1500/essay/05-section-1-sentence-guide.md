@@ -636,19 +636,19 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - A major advantage of X is that … (M p32)
 - Perhaps the most serious disadvantage of this method is that ... (M p59)
 - One major drawback of this approach is that ... (M p59)
-- The second advantage of using the multivariate method is ... (M p32)
+- to ensure that … (M p33)
 - such explanations tend to overlook the fact that ... (M p59)
-- It was decided that the best method to adopt for this investigation was to ... (M p32)
+- to help understand how … (M p33)
 - there are limits to how far the idea of/concept of X can be taken. (M p59)
-- Qualitative methods can be more useful for identifying and characterising … (M p32)
+- to assess the management practices of … (M p33)
 - one of the problems with the instrument the researchers used to measure X was ... (M p59)
 **Feynman (6, OPTIONAL).**
 - we assume that we have (F p24)
 - The only difficulty is that (F p171)
-- Let us suppose that (F p58)
 - Nobody has been able to solve this problem (F p158)
-- provided the (F p178)
+- Let us suppose that (F p58)
 - It was soon discovered that ... was not sufficient, since it cannot (F p180)
+- provided the (F p178)
 
 ### 1.3.1 Wks S1  [CO, AN]
 **Idea.** Media 64.27 por encima de la mediana 44.5, así que la distribución tiene sesgo a la derecha (Figure 1a).
@@ -659,13 +659,13 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - The mean score for X was ... (M p39)
 - As shown in Figure 1, (M p39)
 - In Fig.10 there is a clear trend of decreasing ... (M p39)
-- Further statistical tests revealed ... (M p39)
+- Strong evidence of X was found when ... (M p39)
 - the proportion of different categories of ... (M p38)
 - This table is quite revealing in several ways. First, unlike the other tables ... (M p39)
-- On average, Xs were shown to have ... (M p39)
+- Post hoc analysis revealed that during ... (M p39)
 - The results obtained from the preliminary analysis of X are summarised (M p39)
 - From the data in Figure 9, it is apparent that the length of time left between ... (M p39)
-- Strong evidence of X was found when ... (M p39)
+- The results, as shown in Table 1, indicate that ... (M p39)
 **Feynman (6, OPTIONAL).**
 - Physically, this means that (F p151)
 - The corresponding probabilities are (F p166)
@@ -680,15 +680,15 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 **Toolkit.** CO1 "In other words, half of the albums fall between 20 and 81 weeks."
 **Manchester (10, OPTIONAL).**
 - Just over half of those who answered this question reported that ... (M p41)
-- Further analysis showed that ... (M p39)
-- The majority of those who responded to this item felt that ... (M p41)
-- Further statistical tests revealed ... (M p39)
-- On average, Xs were shown to have ... (M p39)
-- Strong evidence of X was found when ... (M p39)
 - Post hoc analysis revealed that during ... (M p39)
+- The majority of those who responded to this item felt that ... (M p41)
 - The results, as shown in Table 1, indicate that ... (M p39)
 - A positive correlation was found between X and Y. (M p39)
 - The mean score for X was ... (M p39)
+- Further analysis showed that ... (M p39)
+- Further statistical tests revealed ... (M p39)
+- On average, Xs were shown to have ... (M p39)
+- Strong evidence of X was found when ... (M p39)
 **Feynman (6, OPTIONAL).**
 - In other words, all the theories ... would give equivalent results (F p66)
 - the present results are just consistent with it (F p74)
@@ -704,12 +704,12 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - A descriptive case study differs from an exploratory study in that it uses … (M p72)
 - There are a number of similarities between X and Y. (M p72)
 - X is different from Y in a number of respects. (M p72)
-- tend to perform better/worse in tests of X (M p73)
-- Since this difference has not been found elsewhere it is probably not due to ... (M p66)
+- [author] ([year]) reports that ... However, [author]’s ([year]) study of Y found no ... (M p74)
+- There would therefore seem to be a definite need for ... (M p67)
 - These results are similar to those reported by ([author] et al. [year]). (M p72)
 - In contrast to earlier findings, however, no evidence of X was detected. (M p72)
-- … ([author], [year]; [author], [year]) (M p74)
-- are due to … (M p66)
+- Similarly, [author] ([year]) asserts that ... (M p74)
+- A reasonable approach to tackle this issue could be to ... (M p67)
 - [author] ([year]) found dramatic differences in the rate of decline of X between Y and Z. (M p72)
 **Feynman (4, OPTIONAL).**
 - Thus the dominant contribution is (F p53)
@@ -724,7 +724,6 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 **Manchester (10, OPTIONAL).**
 - This is evident in the case of ... (M p85)
 - X is a good illustration of ... (M p85)
-- X illustrates this point clearly. (M p85)
 - This can be illustrated briefly by ... (M p85)
 - By way of illustration, [author] ([year]) shows how the data for ... (M p85)
 - These experiments illustrate that X and Y have distinct functions in ... (M p85)
@@ -732,29 +731,30 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - This is exemplified in the work undertaken by ... (M p85)
 - This distinction is further exemplified in studies using ... (M p85)
 - An example of this is the study carried out by [author] ([year]) in which ... (M p85)
+- The effectiveness of the X technique has been exemplified in a report by [author] et al. ([year]). (M p85)
 **Feynman (6, OPTIONAL).**
 - Consider, for instance, the scattering of (F p160)
 - To take an example of the kind of problem involved, consider (F p53)
+- Suppose that ... scatters from ..., for instance (F p111)
 - As another example, (F p61)
 - As an example of a host of models proposed to understand ..., I shall discuss (F p64)
 - As an example, consider (F p84)
-- Suppose that ... scatters from ..., for instance (F p111)
 
 ### 1.3.1 Age S1  [CO, AN, RE]
 **Idea.** Media 29.66 por encima de la mediana 27, y el histograma tiene una cola larga hasta 88, así que la mediana es el valor típico (Figure 1b).
 **Frase de apoyo en inglés (OPTIONAL).** The mean (29.66) is above the median (27), and the histogram has a long right tail up to 88, so the median is the better typical value (Figure 1b). (OPTIONAL) I report the median as the typical value.
 **Nota.** Datos: Age (n 682; mean 29.66, median 27, SD 9.36, Q1 24, Q3 31, min 17, max 88; confirma contra la Tabla 4).
 **Manchester (10, OPTIONAL).**
+- This table is quite revealing in several ways. First, unlike the other tables ... (M p39)
+- From the data in Figure 9, it is apparent that the length of time left between ... (M p39)
 - It is apparent from this table that very few ... (M p39)
 - In Fig.10 there is a clear trend of decreasing ... (M p39)
 - From this data, we can see that Study X resulted in the lowest value of ... (M p39)
-- This table is quite revealing in several ways. First, unlike the other tables ... (M p39)
-- From the data in Figure 9, it is apparent that the length of time left between ... (M p39)
-- Further statistical tests revealed ... (M p39)
-- In the current study, comparing X with Y showed that the mean degree of ... (M p44)
+- The results, as shown in Table 1, indicate that ... (M p39)
+- In this study, Xs were found to cause ... (M p43)
 - the proportion of different categories of ... (M p38)
 - The more surprising correlation is with the ... (M p40)
-- On average, Xs were shown to have ... (M p39)
+- A positive correlation was found between X and Y. (M p39)
 **Feynman (6, OPTIONAL).**
 - The corresponding probabilities are (F p166)
 - Thus the dominant contribution is (F p53)
@@ -770,20 +770,20 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - A possible explanation (M p66)
 - Another possible explanation for this is that ... (M p45)
 - It may be (M p65)
-- This result may be explained by the fact that ... (M p45)
+- It is difficult to explain this result, but it might be related to ... (M p45)
 - There is a small chance (M p68)
-- These relationships may partly be explained by … (M p45)
+- The possible interference of X cannot be ruled out. (M p45)
 - There is a strong possibility (M p68)
-- A possible explanation for these results may be the lack of adequate ... (M p45)
-- These differences can be explained in part by the proximity of X and Y. (M p45)
-- These factors may explain the relatively good correlation between X and Y. (M p45)
+- Differences between X and Y may have influenced ... (M p45)
+- These possible sources of error could have affected … (M p45)
+- There are two likely causes for the differences between ... (M p45)
 **Feynman (6, OPTIONAL).**
 - This is as far as we have been able to proceed (F p74)
+- Notice that (F p175)
 - in practice (F p157)
 - Suffice to say that at present it is not possible to calculate (F p53)
 - We must wait for more precise data to see if this is true (F p74)
 - Unfortunately critical tests of this hypothesis have not yet been found (F p66)
-- Very roughly, (F p160)
 
 ### 1.3.1 Max RS Rank S1  [CO]
 **Idea.** El histograma es casi plano, como sería una uniforme de 1 a 500 (media esperada 250.5) (Figure 1c). Media observada 244.25.
@@ -797,9 +797,9 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - There are a number of similarities between X and Y. (M p72)
 - No increase in X was detected. (M p40)
 - X is different from Y in a number of respects. (M p72)
-- Likewise, [author] ([year]) holds the view that ... (M p74)
+- tend to perform better/worse in tests of X (M p73)
 - This interpretation differs from that of [author] and [author] ([year]) who argue that ... (M p73)
-- The mean score for X was ... (M p39)
+- Strong evidence of X was found when ... (M p39)
 - The more surprising correlation is with the ... (M p40)
 **Feynman (6, OPTIONAL).**
 - The measurements agree with the spectrum corresponding to (F p179)
@@ -813,15 +813,15 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 **Idea.** Un número menor es un rank mejor, así que la media de 244 es un rank algo mejor que el centro de la escala.
 **Frase de apoyo en inglés (OPTIONAL).** Lower numbers are better ranks, so the mean of 244 is a slightly better rank than the middle of the scale.
 **Manchester (10, OPTIONAL).**
-- … ([author], [year]; [author], [year]) (M p74)
-- [author] ([year]) reports that ... However, [author]’s ([year]) study of Y found no ... (M p74)
 - Similarly, [author] ([year]) asserts that ... (M p74)
 - [author] argues that ... (M p74)
 - Likewise, [author] ([year]) holds the view that ... (M p74)
 - [author] ([year]) sees X as ... (M p74)
 - tend to perform better/worse in tests of X (M p73)
-- On average, Xs were shown to have ... (M p39)
-- In this study, Xs were found to cause ... (M p43)
+- … ([author], [year]; [author], [year]) (M p74)
+- [author] ([year]) reports that ... However, [author]’s ([year]) study of Y found no ... (M p74)
+- A positive correlation was found between X and Y. (M p39)
+- On the question of X, this study found that ... (M p43)
 - [author] ([year]) found dramatic differences in the rate of decline of X between Y and Z. (M p72)
 **Feynman (6, OPTIONAL).**
 - Unfortunately we cannot compute this rate either, because (F p54)
@@ -839,19 +839,19 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - In the section that follows, it will be argued that ... (M p88)
 - These analytical procedures and the results obtained from them are described in the next section. (M p88)
 - The problem of X is discussed in the following section. (M p88)
-- Having discussed how to construct X, the final section of this paper addresses ways of ... (M p87)
+- Before employing these theories to examine X, it is necessary to ... (M p87)
 - The next section describes synthesis and evaluation of ... (M p88)
-- use the results obtained to discuss … (M p88)
-- This section has analysed the causes of X and has argued that ... The next part of this paper will ... (M p87)
+- In this section, it has been explained that ...The section that follows moves on to consider the... (M p88)
+- Having defined what is meant by X, I will now move on to discuss ... (M p87)
 - This raises questions about X which will be discussed in the next section. (M p88)
-- draws together … (M p89)
+- In the next section, I will present some of the findings of my empirical research on the impact of ... (M p88)
 **Feynman (6, OPTIONAL).**
 - Before we proceed further with this discussion we must consider (F p108)
 - Now we must consider (F p15)
-- We shall concentrate on the ideas themselves (F p42)
-- Let us illustrate this idea for the example that (F p77)
-- Next we seek an expression for (F p81)
-- Let us discuss the relation between (F p108)
+- We have discussed (F p169)
+- Later we shall find rules for calculating (F p14)
+- we shall go into it in some detail (F p69)
+- we shall now have to consider more seriously (F p70)
 
 ## 1.3.2 Discrete variables
 
@@ -865,11 +865,11 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - The results obtained from the preliminary analysis of X are summarised (M p39)
 - The bottom half of the table shows (M p38)
 - The top half of the table shows (M p38)
-- Further analysis showed that ... (M p39)
+- Post hoc analysis revealed that during ... (M p39)
 - Just over half of those who answered this question reported that ... (M p41)
-- It is apparent from this table that very few ... (M p39)
-- Changes in X and Y were compared using ... (M p38)
-- Further statistical tests revealed ... (M p39)
+- This table is quite revealing in several ways. First, unlike the other tables ... (M p39)
+- Regression analysis was used to predict the ... (M p38)
+- The results, as shown in Table 1, indicate that ... (M p39)
 - The majority of those who responded to this item felt that ... (M p41)
 **Feynman (6, OPTIONAL).**
 - the present results are just consistent with it (F p74)
@@ -889,18 +889,18 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - The problem of X is discussed in the following section. (M p88)
 - This raises questions about X which will be discussed in the next section. (M p88)
 - In particular, the analysis of X was problematic. (M p37)
-- were influenced by the lack of … (M p46)
+- A note of caution is due here since … (M p46)
 - The following is a brief report on a ... (M p88)
 - In observational studies, there is a potential for bias from … (M p37)
-- may underestimate the role of … (M p46)
+- These findings may be somewhat limited by … (M p46)
 - In the section that follows, it will be argued that ... (M p88)
 **Feynman (6, OPTIONAL).**
 - We discuss now the analogue of this problem in (F p153)
-- Before we proceed further with this discussion we must consider (F p108)
-- Let us look at its value for (F p156)
-- We now show that (F p146)
-- Next, we turn to an entirely new type of (F p149)
-- We have discussed (F p169)
+- Accordingly, we begin with a review of (F p14)
+- First, we consider in detail (F p14)
+- Now we must consider (F p15)
+- Let us now go to the general analysis (F p26)
+- We shall concentrate on the ideas themselves (F p42)
 
 ### 1.3.2 S3  [CO, CE, AN]
 **Idea.** Artist Gender: man 513 (75.9%), woman 100 (14.8%), mixed 63 (9.3%). Las mujeres son casi un álbum de cada siete. Las listas muestran quién fue grabado y canonizado (selección), y la Sección 2.1 lo usa.
@@ -908,21 +908,21 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 **Nota.** Datos: Gender (676 albums con género): man 513 (75.9%), woman 100 (14.8%), mixed 63 (9.3%). Movimiento CE de 7B: es selección hecha por los críticos y dice poco del gusto de los oyentes. RE OPTIONAL: I keep Other and Hip-Hop/Rap as groups even though they are the smallest.
 **Manchester (10, OPTIONAL).**
 - Selection bias is another potential concern because ... (M p59)
-- are limited to … (M p66)
-- one of the problems with the instrument the researchers used to measure X was ... (M p59)
-- are only valid for … (M p66)
-- One major drawback of this approach is that ... (M p59)
-- have been confounded by ... (M p66)
+- Another possible area of future research would be to investigate why ... (M p67)
 - Perhaps the most serious disadvantage of this method is that ... (M p59)
-- may have been skewed by … (M p66)
+- This inconsistency may be due to ... (M p66)
 - All the studies reviewed so far, however, suffer from the fact that ... (M p59)
-- might be biased because of … (M p66)
+- This discrepancy could be attributed to ... (M p66)
+- Another problem with this approach is that it fails to take X into account. (M p59)
+- A possible explanation for this might be that ... (M p66)
+- such explanations tend to overlook the fact that ... (M p59)
+- It seems possible that these results are due to ... (M p66)
 **Feynman (6, OPTIONAL).**
 - This is uncomfortable because (F p75)
 - Nobody has been able to solve this problem (F p158)
-- Very roughly, (F p160)
+- Unfortunately critical tests of this hypothesis have not yet been found (F p66)
 - It was soon discovered that ... was not sufficient, since it cannot (F p180)
-- Notice that (F p175)
+- Very roughly, (F p160)
 - There is trouble, because (F p123)
 
 ### 1.3.2 mode sentence  [CO]
@@ -952,19 +952,19 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - The correlation between X and Y was tested using … (M p38)
 - The results, as shown in Table 1, indicate that ... (M p39)
 - On average, Xs were shown to have ... (M p39)
-- caused by Y. (M p84)
-- It is therefore likely that such connections exist between ... (M p46)
+- due to Y. (M p84)
+- It may be the case therefore that these variations ... (M p46)
 - Table 1 compares the summary statistics for ... (M p38)
 - Strong evidence of X was found when ... (M p39)
-- X may have been (M p84)
-- These results provide further support for the hypothesis that ... (M p46)
+- caused by Y. (M p84)
+- It is therefore likely that such connections exist between ... (M p46)
 **Feynman (6, OPTIONAL).**
 - Very roughly, (F p160)
+- Suffice to say that at present it is not possible to calculate (F p53)
 - This is as far as we have been able to proceed (F p74)
 - We must wait for more precise data to see if this is true (F p74)
 - Unfortunately critical tests of this hypothesis have not yet been found (F p66)
 - Notice that (F p175)
-- in practice (F p157)
 
 ### 1.3.3 P1 reasons (conjecture labels)  [AN, CE]
 **Idea.** Una razón por par, rotulada conjetura. Wks y rank: los álbumes que están años en la lista llegan a más críticos. Age y rank: los críticos juzgan el álbum, así que la edad del artista al lanzar no tiene una vía directa al rank. Wks y Age: los artistas mayores sacaron álbumes antes de 2014, cuando las listas contaban menos semanas (nota 3). Límite: una correlación no da causa y r se mueve con unas pocas permanencias largas.
@@ -978,16 +978,16 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - It is not yet clear whether X is made worse by Y. (M p83)
 - These results therefore need to be interpreted with caution. (M p46)
 - The most likely causes of X are poor diet and lack of exercise. (M p81)
-- Recent research has revealed that X has a detrimental effect on … (M p83)
-- This rather contradictory result may be due to ... (M p45)
-- There is some evidence that X may affect Y. (M p83)
+- X has contributed to the decline in … (M p83)
+- can be explained by X. (M p45)
+- attributed to Y. (M p84)
 **Feynman (6, OPTIONAL).**
 - but that is far from determining them completely (F p64)
-- However, I do not have a complete proof (F p181)
 - However, we prefer the following viewpoint (F p15)
 - But we may still assume (F p53)
 - although some of them may be proved wrong in the future (F p71)
 - There is just one complication, however (F p101)
+- However, we have left out (F p158)
 
 ### 1.3.3 P2 promedios  [AN, CO]
 **Idea.** Promedios de Max RS Rank (menor es mejor). Género musical: Hip-Hop/Rap 214.8, Country/Rock n' Roll 226.2, Soul/Blues/Jazz 233.5, New Wave/Indie Rock 270.0, Other 283.5. Género del artista: man 239.0, mixed 262.4, woman 262.9. Idea: la brecha entre géneros musicales (68.7 puestos) es mayor que la brecha entre hombres y mujeres (23.9), y eso prepara 2.1 y la Sección 3. Verificado en tu Clean Data.
@@ -997,20 +997,20 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - [author] ([year]) found dramatic differences in the rate of decline of X between Y and Z. (M p72)
 - In contrast to earlier findings, however, no evidence of X was detected. (M p72)
 - A descriptive case study differs from an exploratory study in that it uses … (M p72)
-- [author] argues that ... (M p74)
-- X is different from Y in a number of respects. (M p72)
-- Likewise, [author] ([year]) holds the view that ... (M p74)
 - [author] ([year]) sees X as ... (M p74)
+- X is different from Y in a number of respects. (M p72)
 - tend to perform better/worse in tests of X (M p73)
 - … ([author], [year]; [author], [year]) (M p74)
 - [author] ([year]) reports that ... However, [author]’s ([year]) study of Y found no ... (M p74)
+- Similarly, [author] ([year]) asserts that ... (M p74)
+- [author] argues that ... (M p74)
 **Feynman (6, OPTIONAL).**
 - By combining them we obtain an (F p93)
-- But we may still assume (F p53)
-- Physically, this means that (F p151)
 - although some of them may be proved wrong in the future (F p71)
-- The corresponding probabilities are (F p166)
+- Physically, this means that (F p151)
 - There is just one complication, however (F p101)
+- The corresponding probabilities are (F p166)
+- However, we have left out (F p158)
 
 ### 1.3.3 P2 reason and limit  [CE, AN]
 **Idea.** Razón (conjetura): la regla del mejor de tres listas y la reconstrucción de 2020 dieron más oportunidades a Hip-Hop/Rap (nota 2). Límite: los promedios vienen de grupos de 58 a 509 álbumes y todavía no llevan intervalos, así que una diferencia puede ser ruido. La Sección 2.1 prueba la brecha de género.
@@ -1020,19 +1020,19 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - These findings may be somewhat limited by … (M p46)
 - These results therefore need to be interpreted with caution. (M p68)
 - In the section that follows, it will be argued that ... (M p88)
-- Another source of uncertainty is … (M p46)
-- This discrepancy could be attributed to ... (M p66)
+- are due to … (M p46)
+- may have been skewed by … (M p66)
 - Although exclusion of X did not ..., these results should be interpreted with caution. (M p68)
-- What follows is a description/outline/account of … (M p88)
-- A note of caution is due here since … (M p46)
-- A possible explanation for this might be that ... (M p66)
+- This raises questions about X which will be discussed in the next section. (M p88)
+- are limited to … (M p46)
+- might be biased because of … (M p66)
 **Feynman (6, OPTIONAL).**
 - Unfortunately critical tests of this hypothesis have not yet been found (F p66)
 - There is trouble, because (F p123)
+- in practice (F p157)
 - Suffice to say that at present it is not possible to calculate (F p53)
-- This is as far as we have been able to proceed (F p74)
 - The only difficulty is that (F p171)
-- We must wait for more precise data to see if this is true (F p74)
+- This is as far as we have been able to proceed (F p74)
 
 ### 1.3.3 P2 closing sentence  [AN, RE]
 **Idea.** Ningún par de variables tiene un vínculo fuerte, así que la regresión parte de señales débiles. (OPTIONAL, solo si es cierto) Cláusula en primera persona: vi la Table 7 antes de escribir las hipótesis 4 y 5.
@@ -1045,23 +1045,23 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - The results in this section indicate that ... The next section, therefore, moves on to discuss the ... (M p42)
 - Comparing the two results, it can be seen that ... (M p88)
 - As was pointed out in the introduction to this paper, ... (M p87)
-- Having discussed how to construct X, the final section of this paper addresses ways of ... (M p87)
+- Before proceeding to examine X, it will be necessary to ... (M p87)
 - A comparison of the two results reveals ... (M p88)
 - As was mentioned in the previous section, ... (M p87)
-- This section has analysed the causes of X and has argued that ... The next part of this paper will ... (M p87)
+- Before employing these theories to examine X, it is necessary to ... (M p87)
 **Feynman (6, OPTIONAL).**
 - At this point it would be well to summarize (F p78)
 - In other words, all the theories ... would give equivalent results (F p66)
-- We must wait for more precise data to see if this is true (F p74)
+- This is as far as we have been able to proceed (F p74)
 - Unfortunately we cannot compute this rate either, because (F p54)
-- Unfortunately critical tests of this hypothesis have not yet been found (F p66)
+- We must wait for more precise data to see if this is true (F p74)
 - As a result of a study of (F p182)
 
 ## Verificación y cierre
 
-- 438 apariciones del Manchester (252 frases distintas) y 251 de Feynman (71 distintas) en 40 tarjetas.
-- Se comprobaron 323 frases distintas contra el texto de los dos PDF en la página indicada: 319 por búsqueda de texto y 4 a mano, porque el PDF parte las filas de tabla en columnas. La comprobación usa el texto original del banco. Después, una sustitución mecánica cambió los apellidos por [author], los años de cita por [year], los porcentajes por X% y los demás números por N, y "chapter" por "section" y "dissertation" o "thesis" por "essay".
-- Filtro de reglas: esta versión retiró 109 frases de la versión anterior. Los bancos excluyen las frases con palabras de la lista 4.2, con suggest, important, interesting, refer to, represent, Despite, In summary u Overall, y los ejemplos con vocabulario de otras disciplinas (pacientes, cultivos, física). Las frases de apoyo y el outline se revisaron con las mismas reglas y se corrigieron tres puntos: dos con "matters" y una negación que sonaba a contraste ("the gap is not sampling error").
+- 438 apariciones del Manchester (248 frases distintas) y 251 de Feynman (73 distintas) en 44 tarjetas.
+- Se comprobaron 321 frases distintas contra el texto de los dos PDF en la página indicada: 317 por búsqueda de texto y 4 a mano, porque el PDF parte las filas de tabla en columnas. La comprobación usa el texto original del banco. Después, una sustitución mecánica cambió los apellidos por [author], los años de cita por [year], los porcentajes por X% y los demás números por N, y "chapter" por "section" y "dissertation" o "thesis" por "essay".
+- Filtro de reglas: esta versión retiró 113 frases de la versión anterior. Los bancos excluyen las frases con palabras de la lista 4.2, con suggest, important, interesting, refer to, represent, Despite, In summary u Overall, y los ejemplos con vocabulario de otras disciplinas (pacientes, cultivos, física). Las frases de apoyo y el outline se revisaron con las mismas reglas y se corrigieron tres puntos: dos con "matters" y una negación que sonaba a contraste ("the gap is not sampling error").
 - Feynman: el banco tiene unas 80 frases que sirven fuera de la física, así que se repiten entre tarjetas. La tarjeta de la moda no lleva ninguna de Feynman porque ninguna encaja.
 - Sin verificar: las cifras de las frases planeadas vienen del outline v3.2 y de tu Excel. Confírmalas contra tus tablas finales.
 - Skills invocadas para este archivo: ninguna.

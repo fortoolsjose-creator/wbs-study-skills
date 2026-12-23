@@ -19,7 +19,7 @@ From this data, I can see that albums with no Wks average a Max RS Rank of 280.0
 TABLE 2: Sample size before and after cleaning
 TABLE 3: Missing values and issues by variable
 
-## Frases de banco usadas (10)
+## Frases de banco usadas (9 en el texto y 1 en la frase OPTIONAL)
 
 | Frase en el ensayo | Banco y página |
 |---|---|
@@ -33,7 +33,7 @@ TABLE 3: Missing values and issues by variable
 | A possible explanation for this might be that | Manchester p45 y p66 |
 | may have been skewed by | Manchester p66 |
 
-La décima frase, "I have left out" (Feynman p158, "However, we have left out"), va en la frase OPTIONAL de abajo.
+La décima, "I have left out" (Feynman p158, "However, we have left out"), va en la frase OPTIONAL de abajo.
 
 ## Frase OPTIONAL (18 palabras)
 

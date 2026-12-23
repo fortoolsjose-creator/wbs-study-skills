@@ -1,8 +1,10 @@
-# IB1500 Individual Assignment: complete outline (version 3.1, 23 Dec 2026)
+# IB1500 Individual Assignment: complete outline (version 3.2, 23 Dec 2026)
 
 Version 3 change: every paragraph carries all four criteria (section 7B grid). The "Lead criterion" labels below name the lead only.
 
 Version 3.1 change (audit against the brief, the my.wbs table, the lecture notes, the cohort feedback and the workbook): section 7C lists every brief requirement and where the outline covers it. Eleven gaps were closed and four number errors were fixed (see section 7C and the numbers in section 9).
+
+Version 3.2 change: the student declined the beyond-module interval for the difference between women and men (23 Dec 2026). Section 2.1 now rests on the class overlap rule and on the regression Woman coefficient, so no new Excel block is needed for it.
 
 Status: plan only. No sentence of the essay is final. This version adds sentence-level skeletons, the footnote ledger, the voice rules taken from `ai-writing-signs.md`, a number ledger and a drafting protocol.
 
@@ -38,7 +40,7 @@ The 94 band is "Exceptional work of the highest quality". No outline can promise
 |---|---|---|
 | Comprehension | exemplary command, beyond expectations for the level | Every method matches its data type. Terms are exact: symmetric differs from normal, overlapping CIs leave sampling error possible, a non-significant coefficient shows no detectable relationship. Every number traces to a visible Excel formula (section 9 ledger). The Excel carries titles that match the essay. |
 | Analysis | completely focused and logical, accurate concepts, wide and varied evidence | Each subsection runs question, method, numbers, meaning, advice. Evidence covers descriptives, two CIs, a t-test, a chi-square, a regression, a residual check and two robustness checks. One thread runs through all sections (section 3). |
-| Critical Evaluation | evaluates and synthesises arguments, debates and interpretations, original thought | Debates are competing readings of the same numbers (section 8). Three point-counterpoint blocks: Welch against bootstrap (2.2), complete cases against imputation (3.1), CI overlap against CI of the difference (2.1). Original thought: selection into the lists, non-random missing data, a model that does not predict out of sample, the 2014 Billboard counting change, the 2020 list rebuild. |
+| Critical Evaluation | evaluates and synthesises arguments, debates and interpretations, original thought | Debates are competing readings of the same numbers (section 8). Three point-counterpoint blocks: Welch against bootstrap (2.2), complete cases against imputation (3.1), the overlap rule against its limits, checked with the regression (2.1). Original thought: selection into the lists, non-random missing data, a model that does not predict out of sample, the 2014 Billboard counting change, the 2020 list rebuild. |
 
 All four in every paragraph (version 3). Comprehension, Analysis and Critical Evaluation are in the my.wbs table; Reflection is the fourth WBS criterion and is added as a light first-person clause (section 7B). The 94 descriptors for critical evaluation ask for evaluating and synthesising arguments and a developed capacity for original thought, so critical moves start in Section 1.1 and continue through Sections 2 to 4.
 
@@ -118,7 +120,7 @@ Version 2 planned 2,775 words with a 225-word reserve. Version 3 and the audit a
 | 1.3.1 Continuous variables | 215 | 245 | Comprehension, Analysis | discrete-as-continuous sentence; Age shape |
 | 1.3.2 Discrete variables | 130 | 130 | Comprehension, Analysis | CE clause replaces an existing sentence |
 | 1.3.3 Relationships | 175 | 200 | Analysis | reasons for each pair (brief) |
-| 2.1 Confidence intervals | 160 | 170 | Analysis, Critical Evaluation | CI of the difference becomes required |
+| 2.1 Confidence intervals | 160 | 170 | Analysis, Critical Evaluation | P2 rests on the limits of the overlap rule and on the regression (no new Excel) |
 | 2.2 t-test | 185 | 195 | Analysis, Critical Evaluation | null in words, group sizes |
 | 2.3 Chi-square | 155 | 165 | Analysis | derived variable sentence |
 | 3 Question and hypotheses | 160 | 160 | Comprehension, Analysis, Critical Evaluation | none |
@@ -306,7 +308,7 @@ No formulas. Each subsection has Question, the method in one sentence, statistic
   - S1: The mean Max RS Rank is 239.0 for men (95% CI 226.4 to 251.6, n 509) and 262.9 for women (95% CI 234.5 to 291.4, n 100) (Figure 5).
   - S2: The intervals overlap, so the gap of 23.9 ranks could be sampling error.
   - S3: The share in the top half (rank 250 or better) is 53.8% for men (49.5 to 58.2) and 48.0% for women (38.2 to 57.8) (Figure 6), and these intervals overlap too.
-- P2 point-counterpoint (about 40 words). Counterpoint: overlap alone is only a rough guide. [fn4] The interval for the difference settles it: women minus men is 23.9 ranks (95%CI [-7.1, 55.0], p-value=0.130), and the interval contains zero. So the difference is not statistically reliable. [REQUIRED Excel add: this sentence answers the brief's question on whether the difference is reliable, and the numbers are my calculation, not yet in the workbook]
+- P2 point-counterpoint (about 50 words). Counterpoint: overlap is only a rough guide, and overlapping intervals can still hide a real difference. [fn4] With 100 women the interval spans 57 ranks, so the data cannot separate a small gap from none. The regression in Section 3 agrees (Woman coefficient 16.4, p-value=0.423). So the difference is not statistically reliable. [All numbers are already in the workbook: Section 2 CI and Section 3 Regression]
 - Why should you care? (about 45 words). Women are 15% of the albums, which fits earlier findings on gender and consecration in popular music. [fn5] Among albums already on the lists, the data show no reliable rank gap. Advice: a label scouting acts has no rank-based reason to avoid women artists, and the larger gap is in how many reach the lists.
 - Trap: write "no reliable gap" once. Skip "reflecting deeper structural inequalities" (A1, A5).
 - Phrases: CE9 "A key tension is that overlapping intervals can still hide a real difference."; CE8 "However, overlap is only a rough guide (Greenland et al., 2016; Wilke, 2019)."; CE5 where both sources agree; CE4 "This is consistent with Schmutz and Faupel (2010)."; AN6 "As a result, a label has no rank-based reason to avoid women artists."
@@ -450,8 +452,8 @@ Strength rule for CE. Every CE move names a reason and an effect ("because X, so
 | 1.3.2 discrete | CO | Counts and shares; mode is the most common category. | Groups under about 20 cause test problems, which 2.3 checks (thread idea 3). | The lists record who got recorded and canonised (women 1 in 7), which is selection by critics and says little about listeners' taste. | I keep Other and Hip-Hop/Rap as groups even though they are the smallest. |
 | 1.3.3 P1 correlations | AN | r shows direction and strength; r squared is the shared share (1%, 0.4%, 0.6%). | Each r is tied to its figure and to the regression that follows, and each pair gets a reason or a reason for its absence (brief), labelled conjecture. | Correlation gives no cause, and Pearson r moves with a few long chart runs. | I read r of -0.10 as weak and expect a weak model. |
 | 1.3.3 P2 averages | AN | Lower average rank is better; five genre averages and three gender averages. | The genre gap is larger than the gender gap, which sets up 2.1 and 3. | Averages come from groups of 58 to 509 albums and have no intervals yet, so a gap here can be noise. | I saw Table 7 before I wrote hypotheses 4 and 5 (stated in Section 3). |
-| 2.1 P1 | CO | A 95% CI is the range of means that the data support. | Intervals overlap, so the 23.9-rank gap could be sampling error. | The women's interval is wide because n is 100. | I read the overlap first and then test the difference. |
-| 2.1 P2 point-counterpoint | CE | The 95%CI of the difference [-7.1, 55.0] contains zero, so the difference is not statistically reliable. | Point (overlap), counterpoint (overlap is a rough guide), synthesis (use the difference). | Greenland et al. (2016) and Wilke (2019) warn that overlap alone misleads. | I check the difference as well as the overlap. |
+| 2.1 P1 | CO | A 95% CI is the range of means that the data support. | Intervals overlap, so the 23.9-rank gap could be sampling error. | The women's interval is wide because n is 100. | I used the class overlap rule first. |
+| 2.1 P2 point-counterpoint | CE | Overlapping 95% intervals mean the data cannot separate the two means, so the difference is not statistically reliable. | Point (overlap), counterpoint (overlap is a rough guide), synthesis (the regression agrees, p 0.423). | Greenland et al. (2016) and Wilke (2019) warn that overlap alone misleads; the women's interval spans 57 ranks. | I checked the overlap against the regression. |
 | 2.1 Why should you care | AN | Plain reading: no reliable rank gap among listed albums. | Advice follows from the number: no rank-based reason to avoid women artists. | The interval runs from 7 ranks better to 55 worse, so equal treatment is not proven. Schmutz and Faupel (2010) fit the 15% share. | I do not read this as proof of equal treatment. |
 | 2.2 method and P1 | CO | Welch fits unequal spreads (SD 112.3 and 55.9, n 59 and 115) and two groups of one variable; null in words, two-sided at 5%; p of 0.076 is between 0.05 and 0.10. | Result leads to the check in P2. | The 10% line is a convention, and 5% is the module rule. | I report p as it is and do not call it significant at 5%. |
 | 2.2 P2 point-counterpoint | CE | Bootstrap (1,000 resamples) gives a 95% interval of 0.59 to 61.67 weeks. | Point, evidence, counterpoint, synthesis (CE10 frame). | Two albums above the 99th percentile move the gap from 28 to 11 weeks (p=0.285). | I reran the test without them. |
@@ -488,7 +490,7 @@ Sources for the audit: assessment brief (pp. 1 to 9), my.wbs marking table (13 D
 | Correlation table, scatter plots with trendline, averages by group, bar charts (brief 1.3) | 1.3.3, Tables 6 and 7, Figures 3 and 4 | Covered |
 | For each pair: context, strength, reason for the relationship or its absence (brief 1.3) | 1.3.3 | Gap closed: reasons added |
 | Section 2: Question, "Why should you care?", advice, no formulas, statistic and p-value (brief 2) | 2.1, 2.2, 2.3 | Covered |
-| 2.1: two CIs and a conclusion on whether the difference is reliable (brief 2.1) | 2.1 P1, P2 | Gap closed: CI of the difference is now required in the Excel; value corrected to [-7.1, 55.0] |
+| 2.1: two CIs and a conclusion on whether the difference is reliable (brief 2.1) | 2.1 P1, P2 | Closed with the class overlap rule and the regression Woman coefficient (p 0.423). The CI of the difference was offered and declined on 23 Dec 2026, so no extra Excel block |
 | 2.2: 5% test, comparable means (brief 2.2) | 2.2 | Gap closed: null in words, group sizes 59 and 115 |
 | 2.3: categorical counts, low-count rule (brief 2.3, cohort feedback) | 2.3 | Gap closed: derived variable stated |
 | Regression: question; why each variable and its sign before the run (brief 3) | Section 3 | Covered, with the honest statement that hypotheses 4 and 5 used Table 7 |
@@ -512,7 +514,7 @@ Not covered by anything in the folder: the Week 9 "Regression Examples 2026" PDF
 | Wks and genre explain rank | R-squared 2.4%; Wks p=0.082; New Wave p=0.055; signs match | Predicted signs | Out-of-sample R-squared -4.3%; Section 4 limits |
 | Missing data lowered power | Imputed Wks p=0.028, New Wave p=0.0065 | Uses 679 albums | Assumes missing at random; complete cases drop to 426 |
 | Missing weeks are random | Albums with no Wks average 280.0 against 237.1; CIs do not overlap | Direction is clear and uses the module CI rule | The cause (never charted) is a conjecture; the check is mine and not yet in the Excel |
-| Women's albums rank worse | Mean difference 23.9 (CI -7.1 to 55.0); regression p=0.423 | Sign matches | Interval includes zero |
+| Women's albums rank worse | Mean difference 23.9 with overlapping 95% CIs; regression Woman coefficient 16.4, p=0.423 | Sign and size agree | Intervals overlap and the regression p-value is far above 0.10 |
 | Judgement | The data carry weak signals; genre has the most; the sample is selected | | |
 
 ## 9. Number ledger (every figure in the essay has a cell)
@@ -531,7 +533,6 @@ Not covered by anything in the folder: the Week 9 "Regression Examples 2026" PDF
 | Average Max RS Rank by genre and gender | 214.8, 226.2, 233.5, 270.0, 283.5; man 239.0, mixed 262.4, woman 262.9 | Descriptive A33:C44 |
 | CI men and women, mean | 239.0 [226.4, 251.6] n 509; 262.9 [234.5, 291.4] n 100 | Section 2 CI |
 | CI men and women, top-half share | 53.8% [49.5, 58.2]; 48.0% [38.2, 57.8] | Section 2 CI |
-| Difference women minus men (REQUIRED Excel add) | 23.92, SE 15.72, df 141.4, CI [-7.1, 55.0], p 0.130 | Section 2 CI W1:X13 (new block) |
 | Max RS Rank when Wks is missing or present (REQUIRED Excel add) | 280.0 [255.8, 304.1] n 113; 237.1 [225.0, 249.2] n 566; difference 42.9 [15.9, 69.8], p 0.002 | Section 1 Data Cleaning A41:H45 (helper columns Clean Data M:N) |
 | Group sizes for the t-test | Hip-Hop/Rap n 59, SD 112.3; New Wave/Indie Rock n 115, SD 55.9 | Section 2 T-test |
 | Welch test | 85.56, 57.60, diff 27.96, t 1.80, df 73.07, p 0.076 | Section 2 T-test |
@@ -594,12 +595,13 @@ After all blocks:
 1. REQUIRED. Upload the final saved Excel (table titles, Age and Rank descriptives, Table 1 and Table 3 numbers, chi-square expected counts, group sizes for the t-test, the five audit label fixes, the Pooling check).
 2. REQUIRED. Rename the tab `infographic` (the name in the saved workbook) to `Section 5 Infographic`. The repo copy of Table 1 says "Six groups" for Album Genre, and the student's saved sheet says "Genre of album", so no fix is needed there. OPTIONAL: Table 1 pulls the text from Legend!B8, so fix the typos there ("Rolling stones" becomes "Rolling Stone", "three list" becomes "three lists").
 3. REQUIRED. Read the my.wbs page on generative AI use and tell me what it allows. The AI use note depends on it.
-4. REQUIRED. Decide on the Week 5 Probability sheet (delete recommended).
+4. DONE. The Week 5 Probability sheet is no longer in the saved workbook.
 5. REQUIRED. Answer the permission question on multiple tests (yes or no, 25 words in Section 4).
 6. REQUIRED before submission. Open the pages behind footnotes 2, 3, 4 and 7 and confirm the sentence (V4). Confirm the title and year of the dataset for footnote 1.
 7. OPTIONAL. Residual columns and Figures 9a and 9b (the assumption check can run on the numbers alone if the Excel stays as is).
-8. REQUIRED Excel adds (the essay sentences rest on them): gender-difference CI in Section 2 CI; Max RS Rank by missing or present Wks (means, CIs). OPTIONAL: expected-count table in Section 2 Chi-Square; Release Year by decade table.
+8. REQUIRED Excel add (the essay sentences rest on it): Max RS Rank by missing or present Wks (means, CIs), built in Section 1 Data Cleaning A41:H45 with helper columns Clean Data M:N; the student confirmed rows 43 and 44, and the B45 check is pending. OPTIONAL: expected-count table in Section 2 Chi-Square; Release Year by decade table.
 9. OPTIONAL. Upload the ISLR PDF and re-download the damaged Week 9 "Regression Examples 2026" PDF.
+10. DECIDED (23 Dec 2026). Permission question on the interval for the difference between women and men: the student said no. The essay stays inside the module and does not raise it again. If the Excel still holds the labels in Section 2 CI W1:W13, deleting them is OPTIONAL.
 
 ## 13. Skills and verification
 

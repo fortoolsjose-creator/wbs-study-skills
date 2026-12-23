@@ -32,7 +32,12 @@ Una idea por cada S. Ninguna deja un hueco para inventar. Los números se verifi
 
 - **1.2 P1 S1** [CO, AN]. Cuánto se perdió al limpiar: 697 observaciones crudas, 686 limpias, 11 menos (1.58%) (Table 2).
 - **1.2 P1 S2** [CO, RE]. Qué se hizo con duplicados y conflictos: 8 filas idénticas eliminadas. Tres IDs tenían valores en conflicto (First Take, Tapestry, That's the Way of the World) y en cada uno se conservó la fila con más valores registrados.
-- **1.2 P1 viñetas** [AN, CE]. Máximo cuatro viñetas de una línea: duplicados eliminados (efecto en n); el Max RS Rank imposible de 0 puesto en blanco; dos categorías mal escritas recodificadas (Soul/Blues/Jaz, Mxed); outliers por encima del percentil 99 conservados porque son valores válidos. Ellos suben las medias, así que 2.2 prueba su efecto (Table 3).
+- **1.2 P1 viñetas** [CO, AN, CE]. Cuatro viñetas de una línea, una por acción de limpieza. Cada dato sale de tu hoja Section 1 Data Cleaning (D14 a D19).
+  1. Duplicados: 11 filas eliminadas. Es el único paso que cambió el número de filas.
+  2. Rank 0: un Max RS Rank de 0 no puede existir porque los rankings empiezan en 1, así que se pone en blanco.
+  3. Ortografía: Soul/Blues/Jaz (14 filas) pasa a Soul/Blues/Jazz y Mxed (11 filas) pasa a Mixed.
+  4. Outliers: 5 valores de Wks y 6 de Age por encima del percentil 99 se conservan porque son valores válidos (Table 3).
+  Después de las viñetas va una frase: los outliers de Wks suben la media, así que la Sección 2.2 repite el test de Welch sin ellos.
 - **1.2 P1 observación del archivo crudo** [CE, CO, RE]. (OPTIONAL) Dato verificado en tu hoja Raw Data: Release Year tiene dos valores imposibles, 1884 (Purple Rain, de Prince) y 2063 (With the Beatles, de The Beatles). Release Year queda fuera de las cinco variables, así que las Secciones 1 a 3 no cambian. Conjetura que puedes rotular como tal: parecen erratas de 1984 y 1963.
 
 ### P2 (≈75 palabras, criterio principal CE)

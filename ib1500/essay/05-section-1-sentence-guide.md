@@ -362,13 +362,13 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - To control for bias, measurements were carried out by another person. (M p35)
 - To rule out the possibility that X, the participants were ... (M p35)
 - Publications were only included in the analysis if .… (M p34)
-- To determine whether …, the cells were incubated for ... (M p35)
+- To establish whether ..., (M p35)
 - Five individuals were excluded from the study on the basis of ... (M p34)
-- The solution was washed three times with deionized water and ... (M p34)
-- To assess whether and how Xs are produced and received, we measured ... (M p35)
+- Independent tests were carried out on the x and y scores for the four years from ... (M p34)
+- To better understand how … (M p35)
 - A small sample was chosen because of the expected difficulty of obtaining ... (M p34)
-- Published studies were identified using a search strategy developed in ... (M p34)
-- To see if the two methods gave the same measurement, the data was plotted and ... (M p35)
+- to provide feedback on … (M p34)
+- To determine whether …, the cells were incubated for ... (M p35)
 **Feynman (6, OPTIONAL).**
 - For this reason we shall also (F p171)
 - Let us suppose that (F p58)
@@ -378,20 +378,29 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 - The hypothesis that ... imposes great restrictions on (F p21)
 
 ### 1.2 P1 viñetas  [CO, AN, CE]
-**Idea.** Máximo cuatro viñetas de una línea: duplicados eliminados (efecto en n); el Max RS Rank imposible de 0 puesto en blanco; dos categorías mal escritas recodificadas (Soul/Blues/Jaz, Mxed); outliers por encima del percentil 99 conservados porque son valores válidos. Ellos suben las medias, así que 2.2 prueba su efecto (Table 3).
-**Frase de apoyo en inglés (OPTIONAL).** duplicates removed (effect on n); the impossible Max RS Rank of 0 set to blank; two misspelt categories recoded (Soul/Blues/Jaz, Mxed); outliers above the 99th percentile kept because they are valid values, they pull means up, so Section 2.2 tests the effect (Table 3).
+**Idea.** Cuatro viñetas de una línea, una por acción de limpieza. Cada dato sale de tu hoja Section 1 Data Cleaning (D14 a D19).
+   1. Duplicados: 11 filas eliminadas. Es el único paso que cambió el número de filas.
+   2. Rank 0: un Max RS Rank de 0 no puede existir porque los rankings empiezan en 1, así que se pone en blanco.
+   3. Ortografía: Soul/Blues/Jaz (14 filas) pasa a Soul/Blues/Jazz y Mxed (11 filas) pasa a Mixed.
+   4. Outliers: 5 valores de Wks y 6 de Age por encima del percentil 99 se conservan porque son valores válidos (Table 3).
+   Después de las viñetas va una frase: los outliers de Wks suben la media, así que la Sección 2.2 repite el test de Welch sin ellos.
+**Frase de apoyo en inglés (OPTIONAL).** • Duplicates: 11 rows removed, the only step that changed the row count.
+   • Rank 0: one impossible Max RS Rank (ranks start at 1) set to blank.
+   • Spelling: Soul/Blues/Jaz (14 rows) and Mxed (11 rows) corrected to Soul/Blues/Jazz and Mixed.
+   • Outliers: 5 Wks and 6 Age values above the 99th percentile kept as valid values (Table 3).
+   The Wks outliers raise the mean, so Section 2.2 repeats the Welch test without them. [Excel Section 1 Data Cleaning D14:D19]
 **Toolkit.** AN6 "As a result, each analysis uses the albums that have the values it needs."
 **Manchester (10, OPTIONAL).**
-- The data were normalised using ... (M p34)
-- Descriptive data were generated for all variables. (M p34)
+- Five individuals were excluded from the study on the basis of ... (M p34)
 - could be a statistical anomaly (M p66)
-- To see if the two methods gave the same measurement, the data was plotted and ... (M p35)
-- to explain what happened during … (M p34)
-- will not be reproducible on a wide scale across … (M p66)
+- This inconsistency may be due to ... (M p45)
+- Descriptive data were generated for all variables. (M p34)
+- To identify X, the following parameters were used … (M p34)
+- There would therefore seem to be a definite need for ... (M p67)
 - To assess whether and how Xs are produced and received, we measured ... (M p35)
-- to describe what had happened when … (M p34)
-- may not be generalisable to a broader range of ... (M p66)
-- To increase the reliability of measures, each X was tested twice with a N-minute break between ... (M p35)
+- might be explained by the fact that … (M p45)
+- to explain what happened during … (M p34)
+- The area of study was chosen for its relatively small ... (M p34)
 **Feynman (6, OPTIONAL).**
 - the present results are just consistent with it (F p74)
 - There is just one complication, however (F p101)
@@ -945,9 +954,9 @@ Los dos bancos ya pasaron este filtro. Las reglas siguen valiendo para cada fras
 
 ## Verificación y cierre
 
-- 398 apariciones del Manchester (241 frases distintas) y 227 de Feynman (73 distintas) en 40 tarjetas.
-- Se comprobaron 314 frases distintas contra el texto de los dos PDF en la página indicada: 309 por búsqueda de texto y 5 a mano, porque el PDF parte las filas de tabla en columnas. La comprobación usa el texto original del banco. Después, una sustitución mecánica cambió los apellidos por [author], los años de cita por [year], los porcentajes por X% y los demás números por N, y "chapter" por "section" y "dissertation" o "thesis" por "essay".
-- Filtro de reglas: esta versión retiró 117 frases de la versión anterior. Los bancos excluyen las frases con palabras de la lista 4.2, con suggest, important, interesting, refer to, represent, Despite, In summary u Overall, y los ejemplos con vocabulario de otras disciplinas (pacientes, cultivos, física). Las frases de apoyo y el outline se revisaron con las mismas reglas y se corrigieron tres puntos: dos con "matters" y una negación que sonaba a contraste ("the gap is not sampling error").
+- 398 apariciones del Manchester (239 frases distintas) y 227 de Feynman (73 distintas) en 40 tarjetas.
+- Se comprobaron 312 frases distintas contra el texto de los dos PDF en la página indicada: 307 por búsqueda de texto y 5 a mano, porque el PDF parte las filas de tabla en columnas. La comprobación usa el texto original del banco. Después, una sustitución mecánica cambió los apellidos por [author], los años de cita por [year], los porcentajes por X% y los demás números por N, y "chapter" por "section" y "dissertation" o "thesis" por "essay".
+- Filtro de reglas: esta versión retiró 118 frases de la versión anterior. Los bancos excluyen las frases con palabras de la lista 4.2, con suggest, important, interesting, refer to, represent, Despite, In summary u Overall, y los ejemplos con vocabulario de otras disciplinas (pacientes, cultivos, física). Las frases de apoyo y el outline se revisaron con las mismas reglas y se corrigieron tres puntos: dos con "matters" y una negación que sonaba a contraste ("the gap is not sampling error").
 - Feynman: el banco tiene unas 80 frases que sirven fuera de la física, así que se repiten entre tarjetas. La tarjeta de la moda no lleva ninguna de Feynman porque ninguna encaja.
 - Sin verificar: las cifras de las frases planeadas vienen del outline v3.2 y de tu Excel. Confírmalas contra tus tablas finales.
 - Skills invocadas para este archivo: ninguna.

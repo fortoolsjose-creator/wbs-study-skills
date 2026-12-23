@@ -1,6 +1,8 @@
-# IB1500 Individual Assignment: complete outline (version 3, 23 Dec 2026)
+# IB1500 Individual Assignment: complete outline (version 3.1, 23 Dec 2026)
 
-Version 3 change: every paragraph now carries all four criteria (section 7B grid). The "Criterion:" labels below name the lead criterion only.
+Version 3 change: every paragraph carries all four criteria (section 7B grid). The "Lead criterion" labels below name the lead only.
+
+Version 3.1 change (audit against the brief, the my.wbs table, the lecture notes, the cohort feedback and the workbook): section 7C lists every brief requirement and where the outline covers it. Eleven gaps were closed and four number errors were fixed (see section 7C and the numbers in section 9).
 
 Status: plan only. No sentence of the essay is final. This version adds sentence-level skeletons, the footnote ledger, the voice rules taken from `ai-writing-signs.md`, a number ledger and a drafting protocol.
 
@@ -38,7 +40,7 @@ The 94 band is "Exceptional work of the highest quality". No outline can promise
 | Analysis | completely focused and logical, accurate concepts, wide and varied evidence | Each subsection runs question, method, numbers, meaning, advice. Evidence covers descriptives, two CIs, a t-test, a chi-square, a regression, a residual check and two robustness checks. One thread runs through all sections (section 3). |
 | Critical Evaluation | evaluates and synthesises arguments, debates and interpretations, original thought | Debates are competing readings of the same numbers (section 8). Three point-counterpoint blocks: Welch against bootstrap (2.2), complete cases against imputation (3.1), CI overlap against CI of the difference (2.1). Original thought: selection into the lists, non-random missing data, a model that does not predict out of sample, the 2014 Billboard counting change, the 2020 list rebuild. |
 
-All four in every paragraph (version 3). Comprehension, Analysis and Critical Evaluation are in the my.wbs table; Reflection is the fourth WBS criterion and is added as a light first-person clause (section 7B). The 94 descriptors for critical evaluation ask for evaluating and synthesising arguments and a developed capacity for original thought, so critical moves start in Section 1.1 and not only in Sections 2 and 3.
+All four in every paragraph (version 3). Comprehension, Analysis and Critical Evaluation are in the my.wbs table; Reflection is the fourth WBS criterion and is added as a light first-person clause (section 7B). The 94 descriptors for critical evaluation ask for evaluating and synthesising arguments and a developed capacity for original thought, so critical moves start in Section 1.1 and continue through Sections 2 to 4.
 
 ## 3. Thread of the argument
 
@@ -75,6 +77,7 @@ The reference is a field guide to chatbot prose. Density of signs matters more t
 | Plain endings. | A8, D3 | The Conclusion opens with its finding. It avoids "In conclusion" and "Overall". It ends on the last fact or on the advice, with no outlook sentence. |
 | Format. | C | No bold in the body, no emoji, straight quotes, sentence-case headings, Word styles for headings, bullets only where the template asks (variable list in 1.1, actions in 1.2, results in 3.1). |
 | Em dashes. | C | House rule: none. Recast the sentence. |
+| Reporting format. | Week 10 slides | Use the class format: "mean 239.0; 95%CI [226.4, 251.6]", "t-stat=1.80, df=73.07, p-value=0.076", "chi2 stat.=10.49, df=4, p-value=0.033", "b=-0.178, p=0.082", counts as "(176, 34%)", R-squared in %, and p<0.001 when small. Figures with means or proportions carry the 95% CIs on the graph. |
 | Same word for the same thing. | G | Use "Max RS Rank" every time, and "weeks on Billboard" or "Wks" every time. Skip rotating synonyms such as "ranking position", "placement" and "standing". |
 | Rhythm. | Core rule 6, G | Mix sentences of 5 to 30 words. Avoid a strict 8 to 20 word band. Include a few plain connectors ("so", "but", "because"). |
 
@@ -101,34 +104,36 @@ Stats-specific traps:
 
 Scan for: the B1 words, trailing "-ing" clauses, "not X but Y / rather than", triplets, "serves as / boasts / features / represents", "associated with", "Despite... challenges", "In conclusion / Overall / In summary". For each hit ask which concrete fact it replaced and write that fact. Then run steps 5 to 7 of the procedure at the end (sources opened, read aloud, `no-ai-slop`, `humanizer`).
 
-## 5. Word budget (version 2)
+## 5. Word budget (version 3.1)
 
-The first version had no room for the assumption check and 8 footnotes. This version recovers 160 words from earlier subsections, so the plan lands at 2,775 words and leaves 225 words of reserve.
+Version 2 planned 2,775 words with a 225-word reserve. Version 3 and the audit add content: the four-criteria clauses (section 7B) and eleven brief gaps closed (section 7C). Planned total: 2,940 words, 60 below the limit. This is a plan and the drafting recount decides.
 
-| Part | Words | Lead criterion (all four present, 7B) |
-|---|---|---|
-| Word-count line | 10 | none |
-| Section and subsection names, "Question" and "Why should you care?" labels | 90 | none |
-| Footnotes (8 notes, ledger in section 6) | 175 | Comprehension |
-| 1.1 Data description | 255 | Comprehension, Critical Evaluation |
-| 1.2 Data cleaning | 130 | Comprehension, Critical Evaluation |
-| 1.3.1 Continuous variables | 215 | Comprehension, Analysis |
-| 1.3.2 Discrete variables | 130 | Comprehension, Analysis |
-| 1.3.3 Relationships | 175 | Analysis |
-| 2.1 Confidence intervals | 160 | Analysis, Critical Evaluation |
-| 2.2 t-test | 185 | Analysis, Critical Evaluation |
-| 2.3 Chi-square | 155 | Analysis |
-| 3 Question and hypotheses | 160 | Comprehension, Analysis |
-| 3.1 Results per variable | 260 | Analysis |
-| 3.1 Overall model, worked example, fit, next steps | 185 | Analysis, Critical Evaluation |
-| 3.1 Assumption check | 70 | Critical Evaluation |
-| 3.1 Robustness | 70 | Critical Evaluation |
-| 4 Summary | 150 | Analysis, Critical Evaluation |
-| 4 Data quality and limits | 160 | Critical Evaluation |
-| 5 Infographic: question and caption | 40 | Analysis |
-| Total | 2,775 | |
+| Part | v2 | v3.1 | Lead criterion (all four present, 7B) | What changed |
+|---|---|---|---|---|
+| Word-count line | 10 | 10 | none | |
+| Section and subsection names, "Question" and "Why should you care?" labels | 90 | 90 | none | |
+| Footnotes (8 notes, ledger in section 6) | 175 | 175 | Comprehension | |
+| 1.1 Data description | 255 | 270 | Comprehension, Critical Evaluation | CE clauses, RE clauses |
+| 1.2 Data cleaning | 130 | 185 | Comprehension, Critical Evaluation | duplicates and actions with numbers; missing-weeks evidence (280.0 against 237.1) |
+| 1.3.1 Continuous variables | 215 | 245 | Comprehension, Analysis | discrete-as-continuous sentence; Age shape |
+| 1.3.2 Discrete variables | 130 | 130 | Comprehension, Analysis | CE clause replaces an existing sentence |
+| 1.3.3 Relationships | 175 | 200 | Analysis | reasons for each pair (brief) |
+| 2.1 Confidence intervals | 160 | 170 | Analysis, Critical Evaluation | CI of the difference becomes required |
+| 2.2 t-test | 185 | 195 | Analysis, Critical Evaluation | null in words, group sizes |
+| 2.3 Chi-square | 155 | 165 | Analysis | derived variable sentence |
+| 3 Question and hypotheses | 160 | 160 | Comprehension, Analysis, Critical Evaluation | none |
+| 3.1 Results per variable | 260 | 285 | Analysis | conjecture for every variable, unsupported predictions stated |
+| 3.1 Overall model, worked example, fit, next steps | 185 | 200 | Analysis, Critical Evaluation | who would care |
+| 3.1 Assumption check | 70 | 70 | Critical Evaluation | |
+| 3.1 Robustness | 70 | 45 | Critical Evaluation | shortened; beyond-module block, cuttable |
+| 4 Summary | 150 | 140 | Analysis, Critical Evaluation | tightened |
+| 4 Data quality and limits | 160 | 165 | Critical Evaluation | missing-data evidence |
+| 5 Infographic: question and caption | 40 | 40 | Analysis | |
+| Total | 2,775 | 2,940 | | |
 
-Reserve of 225 words: multiple-testing sentence (25, only with permission), gender difference CI (25, if added to the Excel), Delacre footnote (20), 100 words as a safety margin below 3,000, remainder for overshoot. If the draft passes 2,900 words, cut in this order: Robustness (down to 40), Assumption check (down to 45), 1.3.3 relationships (down to 140), footnotes 8 and 7.
+Margin to 3,000: 60 words.
+
+Reserve use: the multiple-testing sentence (25 words, only with permission) takes the plan to 2,965. If the draft passes 2,965 words, cut in this order: (1) the RE clauses (about 60 words in total; the brief does not assess Reflection), (2) Robustness to zero (45, beyond-module block), (3) 1.3.3 reasons for the two weakest pairs (25), (4) footnotes 8 and 7, (5) Delacre footnote (never planned).
 
 ## 6. Footnote ledger (Harvard references in footnotes, counted in the 3,000)
 
@@ -233,17 +238,17 @@ P3 (about 75 words). Population and special features. Lead criterion: Critical E
 
 P1 (about 55 words). Lead criterion: Comprehension. All four present (7B).
 - S1: The raw file has 697 observations and the cleaned file has 686, a loss of 11 (1.58%) (Table 2). [Excel A1:C2]
-- S2: State the number of duplicate IDs found and how conflicting records were resolved [confirm count and rule from the Data Cleaning sheet].
-- Bullets (maximum four, one line each): duplicates removed; invalid values set to blank [confirm which]; spelling of categories made consistent; outliers kept and checked (Table 3).
+- S2: I found 8 identical duplicate rows and removed them. Three IDs had conflicting values (First Take, Tapestry, That's the Way of the World), and for each I kept the row with more recorded values. [Excel Section 1 Data Cleaning E14 and A22:A28]
+- Bullets (maximum four, one line each): duplicates removed; the impossible Max RS Rank of 0 set to blank; two misspelt categories recoded (Soul/Blues/Jaz, Mxed); outliers above the 99th percentile kept because they are valid, with key results re-run without them (Table 3).
 - [student slot]: what the student saw when checking the raw data, for example the odd Release Year values (earliest 1884, latest 2063, outside Raw Data variables used in the essay).
 - Phrases: AN2 "According to Table 2,..."; AN6 "As a result, each analysis uses the albums that have the values it needs."
 
 P2 (about 75 words). Missing data. Lead criterion: Critical Evaluation. All four present (7B).
-- S1: Table 3 shows the missing values by variable: 114, 4, 164, 11 and 7 [map each count to its variable from Table 3].
+- S1: Table 3 shows the missing values by variable: Wks 114, Age 4, Album Genre 161, Artist Gender 10 and Max RS Rank 7.
 - S2: I left missing values blank, so each analysis uses the albums that have the values it needs.
 - S3: The regression needs all six columns, so it keeps 426 of 686 albums (62%).
-- S4: The missing values may follow a pattern, and Section 3 tests how much it matters.
-- Note: the sentence on the pattern is a forward link and gives the synthesis a start.
+- S4 (evidence, my check of the workbook): albums with no Wks average a Max RS Rank of 280.0 (95%CI [255.8, 304.1], n 113) and albums with Wks average 237.1 (95%CI [225.0, 249.2], n 566). The intervals do not overlap, so the gap is not sampling error, and the missing weeks follow a pattern. Wks and Peak Billboard Position are both blank in 110 albums, which fits albums that never entered the Billboard 200 (conjecture, the file does not say). So complete cases leave out lower-ranked albums, and Section 3 tests how much it matters. [REQUIRED Excel add: two means and CIs by missing or present Wks; delete the sentence if the Excel does not carry it]
+- Note: S4 is the strongest Critical Evaluation point of Section 1 and the start of the synthesis (thread idea 4).
 - Phrases: AN1 "One possible explanation is that albums with missing weeks differ from the rest, and Section 3 tests this."; AN7 "This builds on Table 3."
 
 #### 1.3 Descriptive statistics (heading only)
@@ -251,14 +256,15 @@ P2 (about 75 words). Missing data. Lead criterion: Critical Evaluation. All four
 #### 1.3.1 Continuous variables (215 words). Table 4, Figures 1a to 1c.
 
 Template questions per variable: skew, mean or median, theoretical distribution, central 50%, typical value. Describe all three variables in one paragraph each of about 65 words, plus one link sentence.
+- Opening sentence (brief NB on discrete numbers, about 25 words): Wks (a count of weeks), Age (whole years) and Max RS Rank (a rank) are whole numbers, and I treat all three as continuous in every table, test and the regression. Treating them as categories would give hundreds of groups. The cost is that each is bounded (Wks starts at 1, Max RS Rank runs from 1 to 500).
 - Wks (n 572; mean 64.27, median 44.5, mode 19, SD 75.14, Q1 20.25, Q3 81, min 1, max 741).
   - S1: The mean (64.27) is above the median (44.5), so the distribution is skewed to the right (Figure 1a).
   - S2: The median is the better typical value, and half of the albums spent between 20 and 81 weeks on the chart.
   - S3: The shape resembles a Poisson distribution, but the SD of 75 is far above the 8 weeks that a Poisson with mean 64 gives, so the data are more spread out.
   - S4: A few albums stay for years (maximum 741 weeks).
-- Age (n [confirm]; mean 29.66; median, SD, Q1 and Q3 [confirm in Table 4]).
-  - S1: Compare mean and median to say whether Age is symmetric. Do not call it normal unless the histogram supports it, and say "roughly symmetric" if so (cohort feedback: normal differs from symmetric).
-  - S2: Typical value and central 50% with numbers.
+- Age (n 682; mean 29.66, median 27, SD 9.36, Q1 24, Q3 31, min 17, max 88; confirm against Table 4).
+  - S1: The mean (29.66) is above the median (27), and the histogram has a long right tail up to 88, so the median is the better typical value (Figure 1b).
+  - S2: The central 50% lies between 24 and 31 years, so a typical artist is in their mid-twenties at release. The shape resembles a Poisson distribution with a long tail (SD 9.4 against 5.4 for a Poisson with mean 29.66). Blues and country artists make the tail (conjecture from the 99th percentile check).
 - Max RS Rank (n 679; mean 244.25).
   - S1: The histogram is roughly flat, as a uniform distribution on 1 to 500 would be (expected mean 250.5) (Figure 1c).
   - S2: Lower numbers are better ranks, so the mean of 244 is a slightly better rank than the middle of the scale.
@@ -280,10 +286,12 @@ Template questions per variable: skew, mean or median, theoretical distribution,
 - P1 correlations (about 80 words). Rank and Wks r=-0.10, Rank and Age r=0.06, Wks and Age r=-0.08.
   - Each sentence has the strength, the direction and a plain reading. Example: "Albums with more weeks on the chart have slightly better ranks (r = -0.10), which shares about 1% of the variation." Age shares 0.4% and Wks with Age 0.6%.
   - Tie each to its figure (3a to 3c).
+  - Reason for each pair (brief: propose a reason for the relationship or its absence; label each as conjecture). Wks and Rank: albums that stay on the chart for years meet more critics. Age and Rank: critics judge the album, so the artist's age at release has no direct route to the rank. Wks and Age: older artists released albums before 2014, when charts counted fewer weeks (fn3, same conjecture as Section 4).
   - Phrases: AN2 "According to Table 6,..."; AN5 "Similarly, Age has a negligible link with Max RS Rank (r = 0.06)."
 - P2 (about 95 words). Averages (Table 7, Figures 4a and 4b).
   - Genre averages of Max RS Rank: Hip-Hop/Rap 214.8, Country/Rock n' Roll 226.2, Soul/Blues/Jazz 233.5, New Wave/Indie Rock 270.0, Other 283.5. Lower is better.
   - Gender: man 239.0, mixed 262.4, woman 262.9.
+  - Reason and limit (conjecture): the best-of-three rule and the 2020 rebuild gave Hip-Hop/Rap more chances (fn2). These averages come from groups of 58 to 509 albums and carry no intervals yet, so a gap can be noise, and Section 2.1 tests the gender gap.
   - S: No pair of variables has a strong link, so the regression starts from weak signals. Table 7 also shows the genre pattern that the later hypotheses use (said again in section 3).
   - Phrases: AN5 "In contrast to the genre gap, the gender gap is small."; AN8 "Taken together, these tables give weak signals for the regression."
 
@@ -298,7 +306,7 @@ No formulas. Each subsection has Question, the method in one sentence, statistic
   - S1: The mean Max RS Rank is 239.0 for men (95% CI 226.4 to 251.6, n 509) and 262.9 for women (95% CI 234.5 to 291.4, n 100) (Figure 5).
   - S2: The intervals overlap, so the gap of 23.9 ranks could be sampling error.
   - S3: The share in the top half (rank 250 or better) is 53.8% for men (49.5 to 58.2) and 48.0% for women (38.2 to 57.8) (Figure 6), and these intervals overlap too.
-- P2 point-counterpoint (about 40 words). Counterpoint: overlap alone is only a rough guide. [fn4] The interval for the difference settles it: women minus men is 23.9 ranks (95% CI -7.2 to 55.0, p about 0.13), and the interval contains zero. [OPTIONAL Excel add; skip the sentence if the Excel does not carry it]
+- P2 point-counterpoint (about 40 words). Counterpoint: overlap alone is only a rough guide. [fn4] The interval for the difference settles it: women minus men is 23.9 ranks (95%CI [-7.1, 55.0], p-value=0.130), and the interval contains zero. So the difference is not statistically reliable. [REQUIRED Excel add: this sentence answers the brief's question on whether the difference is reliable, and the numbers are my calculation, not yet in the workbook]
 - Why should you care? (about 45 words). Women are 15% of the albums, which fits earlier findings on gender and consecration in popular music. [fn5] Among albums already on the lists, the data show no reliable rank gap. Advice: a label scouting acts has no rank-based reason to avoid women artists, and the larger gap is in how many reach the lists.
 - Trap: write "no reliable gap" once. Skip "reflecting deeper structural inequalities" (A1, A5).
 - Phrases: CE9 "A key tension is that overlapping intervals can still hide a real difference."; CE8 "However, overlap is only a rough guide (Greenland et al., 2016; Wilke, 2019)."; CE5 where both sources agree; CE4 "This is consistent with Schmutz and Faupel (2010)."; AN6 "As a result, a label has no rank-based reason to avoid women artists."
@@ -306,8 +314,8 @@ No formulas. Each subsection has Question, the method in one sentence, statistic
 #### 2.2 t-test (185 words). Figure 7. Footnote 9 optional.
 
 - Question: Do Hip-Hop/Rap and New Wave/Indie Rock albums spend a different number of weeks on the Billboard 200?
-- Method (one sentence): Welch's two-sample test, since the groups have different spreads and I compare the same variable across two groups.
-- P1 result (about 55 words). Hip-Hop/Rap averages 85.56 weeks and New Wave/Indie Rock 57.60, a difference of 27.96. Welch's test gives t=1.80, df=73.07, p=0.076. This is not significant at 5% and is significant at 10%. [group sizes n confirm from the T-test sheet]
+- Method (one sentence): Welch's two-sample test, since the groups have different spreads and I compare the same variable across two groups. State the null in words (the two genres have the same mean weeks) and say the test is two-sided at 5%. Groups: Hip-Hop/Rap n 59 (SD 112.3), New Wave/Indie Rock n 115 (SD 55.9).
+- P1 result (about 55 words). Hip-Hop/Rap averages 85.56 weeks and New Wave/Indie Rock 57.60, a difference of 27.96. Welch's test gives t=1.80, df=73.07, p=0.076. The result is not significant at 5% and is significant at 10%. Report as "t-stat=1.80, df=73.07, p-value=0.076" (Week 10 format).
 - P2 point-counterpoint (about 70 words).
   - Point: the direction favours Hip-Hop/Rap.
   - Counterpoint: Wks has a long right tail, and with groups of this size a few very long chart runs can move a mean. Without the albums above the 99th percentile (411 weeks) the test gives t=1.07, df=95.31, p=0.285.
@@ -320,6 +328,7 @@ No formulas. Each subsection has Question, the method in one sentence, statistic
 
 - Question: Is the genre mix different in the top half and the bottom half of the Max RS Rank?
 - P1 (about 80 words). Two-sample test of independence on genre by top half or bottom half (n 520): chi-square 10.49, df 4, p=0.033, so I reject independence at 5%. Shares in the top half: Hip-Hop/Rap 63.9%, Country/Rock n' Roll 58.8%, Soul/Blues/Jazz 54.5%, Other 48.3%, New Wave/Indie Rock 42.9%. One-sample test: the genres are not equally common (chi-square 105.41, df 4, p<0.001, from 176 albums in the largest group to 58 in the smallest).
+- Derived variable (about 20 words, CO and CE): top half means a Max RS Rank of 250 or better, so a rank becomes two categories. This loses information, and the cut-off of 250 is my choice (the middle of the scale), so I read the shares as approximate.
 - Count rule (about 20 words): the smallest observed count is 22 and the smallest expected count is 27.55, above the class rule of about 20, so the test is valid.
 - Why should you care? (about 40 words). Critics put Hip-Hop/Rap in the top half more often than New Wave/Indie Rock. This is an association in this dataset and gives no cause. Advice: a curator or label that follows critical favour can use genre as a guide, with the caveat of the 2020 list rebuild (section 3.1 conjecture).
 - [OPTIONAL Excel add] small table of expected counts so that 27.55 is visible.
@@ -343,15 +352,15 @@ No formulas. Each subsection has Question, the method in one sentence, statistic
 
 #### 3.1 Results (260 + 185 + 70 + 70 words). Table 9, Figure 8, Figures 9a and 9b (OPTIONAL).
 
-Table 9: "Regression of Max RS Rank on five predictors (n 426, R-squared 2.4%)" with coefficient, SE or t, p-value, Lower 95%, Upper 95%, and the star note (* p<0.1, ** p<0.05, *** p<0.01). [Excel Section 3 Regression L16:Q22]
+Table 9: "Regression of Max RS Rank on five predictors (n 426, R-squared 2.4%)" with coefficient, SE or t, p-value, Lower 95%, Upper 95%, the rows "R-squared" (in %) and "# Observations" that the brief's table shows, and the star note (* p<0.1, ** p<0.05, *** p<0.01). [Excel Section 3 Regression L16:Q22]
 
 Results per variable (about 45 words each). Order for every variable: statistical significance, whether the sign matches the prediction, value with t and p, whether the size matters, one reason. Non-significant coefficients get no interpretation as an effect (cohort feedback).
 - Wks on Billboard: b = -0.178, t = -1.74, p = 0.082. The sign matches my prediction. It is significant at 10% and not at 5%. 100 more weeks go with a Max RS Rank 17.8 places better, a small shift on a 500-place scale. [Why, conjecture: long chart runs expose albums to more critics (label as conjecture).]
-- Age: b = 0.887, p = 0.388. The sign matches. I find no detectable relationship, and the interval [Lower, Upper] is wide enough to include zero and large values on both sides.
-- Woman: b = 16.37, p = 0.423. Same reading. The data have only about 100 albums by women, which keeps the interval wide.
+- Age: b = 0.887, p = 0.388. I predicted a positive sign and the coefficient cannot be told apart from zero, so the data do not support the prediction. The interval [Lower, Upper] includes zero and large values on both sides. Why (conjecture): critics judge the album, and the age of the artist enters only through the era.
+- Woman: b = 16.37, p = 0.423. Same reading: the prediction is not supported. The data have only about 100 albums by women, which keeps the interval wide. Why (conjecture): the albums already passed the critics' selection, so a rank gap by gender is small among them, which fits the interval in Section 2.1.
 - Hip-Hop/Rap: b = -15.50, p = 0.486. Same reading. The 2020 list has about three times as many rap albums as the 2003 list [fn2 already carries the source; add the number only after confirming it on the page], and the best-of-three rule may explain the low average rank in Table 7. This is a conjecture.
 - New Wave/Indie Rock: b = 33.35, t about 1.93, p = 0.055. The sign matches. It is significant at 10% and not at 5%. These albums rank about 33 places worse than the reference genres, other things equal. [confirm t from Table 9]
-- Summary sentence: all five signs match my predictions and no coefficient reaches 5%.
+- Summary sentence: all five signs match my predictions, two predictions are supported at 10% (Wks, New Wave/Indie Rock) and none at 5%. Cohort feedback: a prediction without a significant coefficient is reported as not supported, and "the sign matches" is a side remark.
 - Phrases: AN2 "According to Table 9,..."; CO2 "I find no detectable relationship." for the three non-significant coefficients; AN1 "One possible explanation is..." for Wks and Hip-Hop/Rap, labelled conjecture; AN5 "In contrast to Wks, Age..." once; AN6 "As a result, 100 more weeks go with a rank 17.8 places better."
 
 Overall model (about 185 words, including the worked example and next steps). Footnote 7.
@@ -360,6 +369,7 @@ Overall model (about 185 words, including the worked example and next steps). Fo
 - S3: A low p-value would measure how surprising the data are under zero effect and says nothing about size. [fn7] The coefficients here are small relative to a 500-place scale.
 - Worked example: a man (Woman = 0) with a New Wave/Indie Rock album, 100 weeks on the chart, age 30: 217.76 - 0.178 × 100 + 0.887 × 30 + 33.35 = 259.9. The model predicts a rank near 260. [state the reference group; show the arithmetic once]
 - Fit: 97.6% of the variation remains unexplained, so the model predicts rank poorly and I use it to describe the data.
+- Who would care (cohort feedback, about 25 words): a label or a critics' panel that decides which albums to back or reissue gets a weak guide and a short list of variables to add.
 - Next steps: Release Year, Peak Billboard Position, Member Count and Debut are in the raw data and I did not select them. Release Year is the first candidate, because Section 4 gives a reason (decade means of Wks run from 46 to 195).
 - Phrases: AN8 "Taken together, 97.6% of the variation stays unexplained."; CE3 "This view is supported by Wasserstein and Lazar (2016)."; AN6 "As a result, I use the model to describe the data."; AN3 "For example, a man with a New Wave/Indie Rock album..."
 
@@ -392,7 +402,7 @@ Summary (150 words). Lead criterion: Analysis, Critical Evaluation. All four pre
 Data quality and limits (160 words). Lead criterion: Critical Evaluation. All four present (7B). Each limit has a reason and an effect on the conclusions:
 - Selection: all albums are on Rolling Stone lists, so ranks run from 1 to 500 and the results cover ranked albums only.
 - Measurement: Max RS Rank takes the best of three lists built by different panels [fn2], and Wks comes from a US chart that changed its counting in 2014 [fn3]. Albums released in 2010 or later average 195 weeks against 46 to 67 for each earlier decade (Raw Data), which fits the counting change. This is a conjecture because the data hold no direct test.
-- Missing data: 38% of albums leave the regression, and the imputed model changes the p-values, so complete-case conclusions are less reliable for albums with missing weeks.
+- Missing data: 38% of albums leave the regression. Albums with no Wks average a worse Max RS Rank (280.0 against 237.1, intervals do not overlap), so complete cases leave out lower-ranked albums, and the imputed model changes two p-values. Complete-case conclusions describe albums that charted.
 - Omitted variables: Release Year and the three unused variables may drive both rank and weeks.
 - Design: observational data show association and give no cause. Hip-Hop/Rap and Other have 61 and 58 albums.
 - Multiple tests (OPTIONAL, needs permission, about 25 words): I ran about ten tests, so one p-value below 5% can occur by chance. The chi-square result (p=0.033) is the one most exposed to this.
@@ -412,7 +422,7 @@ Data quality and limits (160 words). Lead criterion: Critical Evaluation. All fo
 
 ## 7B. Four-criteria grid (every paragraph carries all four)
 
-Rule (added in version 3, 23 Dec 2026): no paragraph is "only comprehension" or "only critical". Each paragraph has a lead criterion (the one the paragraph is mainly about) and a short move for each of the other three. Moves are written into sentences that already exist, so they cost clauses and not new sentences.
+Rule (added in version 3, 23 Dec 2026): no paragraph is "only comprehension" or "only critical". Each paragraph has a lead criterion (the one the paragraph is mainly about) and a short move for each of the other three. Moves are written into sentences that already exist, so each move costs a clause.
 
 What each move means in a data essay:
 
@@ -429,35 +439,69 @@ Strength rule for CE. Every CE move names a reason and an effect ("because X, so
 
 | Paragraph | Lead | CO move | AN move | CE move | RE move |
 |---|---|---|---|---|---|
-| 1.1 P1 data and rows | CO | Each row is one album. Five variables: two continuous, two categorical, one rank. | The five give every method of the module a variable (links to Sections 2 and 3). | The data are secondary and observational, and the module team altered the file, so they show who is on the lists and not why. | I chose these five (student slot). |
+| 1.1 P1 data and rows | CO | Each row is one album. Five variables: two continuous, two categorical, one rank. | The five give every method of the module a variable (links to Sections 2 and 3). | The data are secondary and observational, and the module team altered the file, so they show who is on the lists and say nothing about why they are there. | I chose these five (student slot). |
 | 1.1 P2 variable bullets | CO | Each bullet: what it measures and its units; 1 is best for Max RS Rank. | Each bullet names the method that uses the variable (Wks in 2.2 and 3; Genre in 2.3; Gender in 2.1). | One limit per bullet, with its effect (band has one Age, so spread is hidden; best-of-three rank looks better than one list). | I cannot rebuild the three single-list ranks, because the file holds only the best. |
 | 1.1 P3 population | CE | Population: albums critics judged among the best. | So results cover listed albums only (scope sentence, thread idea 1). | Selection: every album is already a success; the 2003 and 2020 polls differ. | I do not extend the results to all albums. |
 | 1.2 P1 cleaning | CO | Raw 697, cleaned 686, loss 1.58%; what duplicate and invalid mean here. | Each action has an effect on n (Table 2). | Outliers above the 99th percentile are kept because they are valid values, and they pull means up, so Section 2.2 tests the effect. | What I saw in the raw data (Release Year 1884 to 2063) [student slot]. |
-| 1.2 P2 missing data | CE | A blank is a missing value; each test uses the albums that have the values it needs. | 426 of 686 (62%) enter the regression, which links to Section 3 (thread idea 4). | Missing weeks may follow a pattern, which would bias the model. | I leave blanks as they are in the main model and test imputation in 3.1. |
-| 1.3.1 Wks | CO | Mean above median means right skew; the median is the typical value; central 50% in plain words. | Skew leads to Welch in 2.2 and to a caution about means. | Poisson fits poorly (SD 75 against 8), so any count-model reasoning would mislead. | I check this tail before I trust a mean. |
-| 1.3.1 Age | CO | Mean 29.66, median 27, "roughly symmetric" only if the histogram shows it (symmetric differs from normal). | Typical value and central 50% (24 to 31). | Bands have one Age, so the spread among members is invisible. | I report the median as the typical value. |
+| 1.2 P2 missing data | CE | A blank is a missing value; counts are Wks 114, Age 4, Genre 161, Gender 10, Rank 7; each test uses the albums that have the values it needs. | 426 of 686 (62%) enter the regression, which links to Section 3 (thread idea 4). | Albums with no Wks average a Max RS Rank of 280.0 against 237.1 (CIs do not overlap), so missing weeks follow a pattern and complete cases drop lower-ranked albums. | I leave blanks as they are in the main model and test imputation in 3.1. |
+| 1.3.1 Wks and opening sentence | CO | Wks, Age and Max RS Rank are whole numbers treated as continuous throughout (brief NB). Mean above median means right skew; the median is the typical value; central 50% in plain words. | Skew leads to Welch in 2.2 and to a caution about means. | Poisson fits poorly (SD 75 against 8), so any count-model reasoning would mislead. | I check this tail before I trust a mean. |
+| 1.3.1 Age | CO | Mean 29.66 above median 27 with a long right tail, so the median is the typical value; central 50% is 24 to 31; Poisson-like shape (SD 9.4 against 5.4). | Typical artist is in the mid-twenties at release. | Bands have one Age, so the spread among members is invisible. | I report the median as the typical value. |
 | 1.3.1 Max RS Rank | CO | Roughly flat, like a uniform on 1 to 500; lower is better. | Mean 244 is a slightly better rank than the middle (250.5). | The best-of-three rule shifts ranks towards the top, so a flat shape is partly a product of the rule. | I note this before I read any group average. |
-| 1.3.2 discrete | CO | Counts and shares; mode is the most common category. | Groups under about 20 cause test problems, which 2.3 checks (thread idea 3). | The lists record who got recorded and canonised (women 1 in 7), which is selection and not a taste. | I keep Other and Hip-Hop/Rap as groups even though they are the smallest. |
-| 1.3.3 P1 correlations | AN | r shows direction and strength; r squared is the shared share (1%, 0.4%, 0.6%). | Each r is tied to its figure and to the regression that follows. | Correlation gives no cause, and Pearson r moves with a few long chart runs. | I read r of -0.10 as weak and expect a weak model. |
+| 1.3.2 discrete | CO | Counts and shares; mode is the most common category. | Groups under about 20 cause test problems, which 2.3 checks (thread idea 3). | The lists record who got recorded and canonised (women 1 in 7), which is selection by critics and says little about listeners' taste. | I keep Other and Hip-Hop/Rap as groups even though they are the smallest. |
+| 1.3.3 P1 correlations | AN | r shows direction and strength; r squared is the shared share (1%, 0.4%, 0.6%). | Each r is tied to its figure and to the regression that follows, and each pair gets a reason or a reason for its absence (brief), labelled conjecture. | Correlation gives no cause, and Pearson r moves with a few long chart runs. | I read r of -0.10 as weak and expect a weak model. |
 | 1.3.3 P2 averages | AN | Lower average rank is better; five genre averages and three gender averages. | The genre gap is larger than the gender gap, which sets up 2.1 and 3. | Averages come from groups of 58 to 509 albums and have no intervals yet, so a gap here can be noise. | I saw Table 7 before I wrote hypotheses 4 and 5 (stated in Section 3). |
 | 2.1 P1 | CO | A 95% CI is the range of means that the data support. | Intervals overlap, so the 23.9-rank gap could be sampling error. | The women's interval is wide because n is 100. | I read the overlap first and then test the difference. |
-| 2.1 P2 point-counterpoint | CE | The CI of the difference contains zero, which means no reliable gap. | Point (overlap), counterpoint (overlap is a rough guide), synthesis (use the difference). | Greenland et al. (2016) and Wilke (2019) warn that overlap alone misleads. | I check the difference as well as the overlap. |
+| 2.1 P2 point-counterpoint | CE | The 95%CI of the difference [-7.1, 55.0] contains zero, so the difference is not statistically reliable. | Point (overlap), counterpoint (overlap is a rough guide), synthesis (use the difference). | Greenland et al. (2016) and Wilke (2019) warn that overlap alone misleads. | I check the difference as well as the overlap. |
 | 2.1 Why should you care | AN | Plain reading: no reliable rank gap among listed albums. | Advice follows from the number: no rank-based reason to avoid women artists. | The interval runs from 7 ranks better to 55 worse, so equal treatment is not proven. Schmutz and Faupel (2010) fit the 15% share. | I do not read this as proof of equal treatment. |
-| 2.2 method and P1 | CO | Welch fits unequal spreads (SD 112.3 and 55.9) and two groups of one variable; p of 0.076 is between 0.05 and 0.10. | Result leads to the check in P2. | The 10% line is a convention, and 5% is the module rule. | I report p as it is and do not call it significant at 5%. |
+| 2.2 method and P1 | CO | Welch fits unequal spreads (SD 112.3 and 55.9, n 59 and 115) and two groups of one variable; null in words, two-sided at 5%; p of 0.076 is between 0.05 and 0.10. | Result leads to the check in P2. | The 10% line is a convention, and 5% is the module rule. | I report p as it is and do not call it significant at 5%. |
 | 2.2 P2 point-counterpoint | CE | Bootstrap (1,000 resamples) gives a 95% interval of 0.59 to 61.67 weeks. | Point, evidence, counterpoint, synthesis (CE10 frame). | Two albums above the 99th percentile move the gap from 28 to 11 weeks (p=0.285). | I reran the test without them. |
 | 2.2 Why should you care | AN | A 28-week gap is the headline number. | Advice: check album-level history before signing. | Treat 28 weeks as an upper bound that a few hits drive. | I would not use genre alone to pick an act. |
-| 2.3 | CO | Chi-square fits two categorical variables; df, n and p given; one-sample test says genres are unequal. | Top-half share by genre gives a pattern (Hip-Hop/Rap 63.9%, New Wave 42.9%). | The count rule holds (smallest expected 27.55), and the result gives association with no cause. | I checked the count rule before I trusted the p-value. |
+| 2.3 | CO | Chi-square fits two categorical variables (top half is a derived category: rank 250 or better, my cut-off, information lost); df, n and p given; one-sample test says genres are unequal. | Top-half share by genre gives a pattern (Hip-Hop/Rap 63.9%, New Wave 42.9%). | The count rule holds (smallest expected 27.55), and the result gives association with no cause. | I checked the count rule before I trusted the p-value. |
 | 2.3 Why should you care | AN | Plain reading: critics place Hip-Hop/Rap in the top half more often. | Advice for a curator or label. | The 2020 rebuild may explain part of it (fn 2; conjecture). | I label the rebuild reason as a conjecture. |
 | 3 question and hypotheses | CO | Dependent variable, dummy coding, reference group, meaning of a negative sign. | One reason per hypothesis (thread idea 3). | Hypotheses 4 and 5 use Table 7, so they are partly data-led. | I wrote hypotheses 4 and 5 after I saw Table 7 (REQUIRED statement). |
-| 3.1 per variable | AN | Order per variable: significance, sign against prediction, b with t and p, size on a 500-place scale. | One reason, labelled conjecture where it is one. | A non-significant coefficient shows no detectable relationship, and the interval includes zero. | I do not read non-significant coefficients as effects. |
-| 3.1 overall model | CO | R-squared 2.4% (adjusted 1.3%); F and p; standard error 147.9 ranks; worked example (259.9). | 97.6% unexplained, so the model describes the data and does not predict. | Wasserstein and Lazar (2016): p says nothing about size. Out-of-sample R-squared is -4.3%. | I use the model to describe. Release Year is my next variable. |
+| 3.1 per variable | AN | Order per variable: significance, sign against prediction, b with t and p, size on a 500-place scale. | A prediction without a significant coefficient is reported as not supported. One reason (conjecture) for every variable, including Age and Woman. | A non-significant coefficient shows no detectable relationship, and the interval includes zero. | I do not read non-significant coefficients as effects. |
+| 3.1 overall model | CO | R-squared 2.4% (adjusted 1.3%); F and p; standard error 147.9 ranks; worked example (259.9). | 97.6% unexplained, so the model describes the data and does not predict. Who would care: a label or critics' panel (a weak guide, a list of variables to add). | Wasserstein and Lazar (2016): p says nothing about size. Out-of-sample R-squared is -4.3%. | I use the model to describe. Release Year is my next variable. |
 | 3.1 assumptions | CE | Residuals centre on zero, are not normal, have similar spread; largest predictor correlation -0.23. | Lumley et al. (2002): with 426 albums the p-values should be close to reliable. | Albums by one artist may share traits and make the standard errors too small. | I cannot test the dependence with this data. |
 | 3.1 robustness | CE | Complete cases (426) and imputation (679) answer different questions. | Point-counterpoint: no result at 5% against two results; sample size drives the gap. | Imputation assumes data missing at random (Sterne et al., 2009). | I ran both and report both. |
 | 4 summary | AN | Each sentence carries its number and its section. | Take-away: loose link with longevity and traits; genre has the most signal; advice for a label. | Weak signal everywhere (R-squared 2.4%), so the advice is a weak guide. | What I would do first with more time (add Release Year). |
-| 4 data quality and limits | CE | Each limit named exactly (selection, measurement, missing data, omitted variables, design). | Each limit has its effect on the conclusion. | The 2014 counting change fits the 195-week figure, and it stays a conjecture. | I could not test the counting change directly. |
+| 4 data quality and limits | CE | Each limit named exactly (selection, measurement, missing data with the 280.0 against 237.1 evidence, omitted variables, design). | Each limit has its effect on the conclusion. | The 2014 counting change fits the 195-week figure, and it stays a conjecture. | I could not test the counting change directly. |
 | 5 infographic | AN | One question, 3 graphs, 3 numbers with 95% CIs. | The message follows from the CIs. | Overlap, so no genre is reliably ahead. | OPTIONAL: none (80-word limit). |
 
 Word cost. These moves fit inside existing sentences except where noted. Estimated addition: CE clauses in the comprehension-led paragraphs about 120 words; RE clauses about 90 words. Offsets to keep the plan at or below 2,900 words: shorten the 3.1 next-steps sentence (about 15 words), cut the Table 1 bullet restatements that repeat 1.1 P2 (about 35), merge 1.3.3 P2 sentence 3 into sentence 1 (about 20), cut one of the two Why-should-you-care sentences in 2.2 if it repeats the result (about 20), and use the reserve (225) for the rest. Recount after every block (section 11, step 6).
+
+## 7C. Brief compliance checklist (audit of 23 Dec 2026)
+
+Sources for the audit: assessment brief (pp. 1 to 9), my.wbs marking table (13 Dec 2026 printout), professor's example essay, Week 2 seminar critique template, Week 10 "Writing about data", Cohort Feedback 24-25, and the workbook `IB1500-Music-Section1.xlsx` (numbers recalculated).
+
+| Requirement (source) | Where in this outline | Status |
+|---|---|---|
+| Dataset type: observational or experimental, primary or secondary (brief 1.1) | 1.1 P1 S2 | Covered |
+| Each variable: scale, what it measures; table with Variable, What it measures, Details, Type (brief 1.1) | 1.1 P2 bullets, Table 1 | Covered. Excel Table 1 says "Six groups" for Genre and the data have five: fix in the Excel |
+| Population (brief 1.1); three template questions: measured well, special sample, where results apply (example essay) | 1.1 P2, P3 | Covered |
+| Licence and reference of the data (brief, referencing) | Footnote 1 | Open: V0, confirm title and year |
+| Number of duplicates stated (brief 1.2) | 1.2 P1 S2 | Gap closed: 8 identical, 3 conflicting |
+| Action list, sample size table, missing and outlier table (brief 1.2) | 1.2 P1, Tables 2 and 3 | Covered. Number error fixed: missing counts are 114, 4, 161, 10, 7 |
+| Does missing data follow a pattern, and what does it do to the conclusions (brief, missing data box) | 1.2 P2 S4, Section 4 | Gap closed: albums with no Wks rank worse (280.0 against 237.1) |
+| Decide how to treat discrete numbers and stay consistent (brief 1.3 NB) | 1.3.1 opening sentence | Gap closed |
+| Per continuous variable: skew, mean or median, theoretical distribution, central 50%, typical value (brief 1.3) | 1.3.1 | Gap closed for Age (shape missing); numbers confirmed (n 682, 29.66, 27, 9.36, 24, 31) |
+| Discrete variables: top category, comment, counts with percentages (brief 1.3) | 1.3.2, Table 5 | Covered |
+| Correlation table, scatter plots with trendline, averages by group, bar charts (brief 1.3) | 1.3.3, Tables 6 and 7, Figures 3 and 4 | Covered |
+| For each pair: context, strength, reason for the relationship or its absence (brief 1.3) | 1.3.3 | Gap closed: reasons added |
+| Section 2: Question, "Why should you care?", advice, no formulas, statistic and p-value (brief 2) | 2.1, 2.2, 2.3 | Covered |
+| 2.1: two CIs and a conclusion on whether the difference is reliable (brief 2.1) | 2.1 P1, P2 | Gap closed: CI of the difference is now required in the Excel; value corrected to [-7.1, 55.0] |
+| 2.2: 5% test, comparable means (brief 2.2) | 2.2 | Gap closed: null in words, group sizes 59 and 115 |
+| 2.3: categorical counts, low-count rule (brief 2.3, cohort feedback) | 2.3 | Gap closed: derived variable stated |
+| Regression: question; why each variable and its sign before the run (brief 3) | Section 3 | Covered, with the honest statement that hypotheses 4 and 5 used Table 7 |
+| Per variable: significance, sign, as predicted, coefficient and p, meaningful, why (brief 3) | 3.1 per variable | Gap closed: a conjecture for every variable; unsupported predictions stated as such (cohort feedback) |
+| Sum-up, worked example, next steps with R-squared (brief 3) | 3.1 overall model | Covered; "who would care" added (cohort feedback) |
+| Results table with R-squared in % and # Observations, star note (brief 3) | Table 9 | Covered |
+| Conclusion: one statement from each of four sections, one take-away; data quality and limits (brief 4) | Section 4 | Covered |
+| Infographic: question, 3 to 5 graphs, 3 to 5 numbers with CIs on the graph, 80 words, sources (brief 5, cohort feedback) | Section 5 | Covered |
+| Word count at the start; Harvard footnotes; Excel matches essay numbering; "Computed using ToolPak" (brief) | Header, section 6, section 10 | Covered |
+| Reporting format and table, figure and writing rules (Week 10) | Section 4.1 reporting row, section 10 | Gap closed: class format row added |
+| Critical Evaluation at 94: evaluate and synthesise arguments, debates, original thought (my.wbs) | Sections 7B and 8, thread ideas 1 to 4 | Covered. Original thought: missing weeks follow a pattern, selection, the 2014 counting change, the 2020 rebuild |
+
+Not covered by anything in the folder: the Week 9 "Regression Examples 2026" PDF is damaged, so I could not read the professor's regression commentary. OPTIONAL: re-download it from my.wbs.
 
 ## 8. Debate map (Critical Evaluation)
 
@@ -467,7 +511,8 @@ Word cost. These moves fit inside existing sentences except where noted. Estimat
 | Genre has the most signal for Max RS Rank | Chi-square p=0.033; Table 7 averages 214.8 to 283.5 | Same direction in Tables 7 and 8 | p=0.033 is the result most exposed to multiple tests; New Wave p=0.055 in the regression |
 | Wks and genre explain rank | R-squared 2.4%; Wks p=0.082; New Wave p=0.055; signs match | Predicted signs | Out-of-sample R-squared -4.3%; Section 4 limits |
 | Missing data lowered power | Imputed Wks p=0.028, New Wave p=0.0065 | Uses 679 albums | Assumes missing at random; complete cases drop to 426 |
-| Women's albums rank worse | Mean difference 23.9 (CI -7.2 to 55.0); regression p=0.423 | Sign matches | Interval includes zero |
+| Missing weeks are random | Albums with no Wks average 280.0 against 237.1; CIs do not overlap | Direction is clear and uses the module CI rule | The cause (never charted) is a conjecture; the check is mine and not yet in the Excel |
+| Women's albums rank worse | Mean difference 23.9 (CI -7.1 to 55.0); regression p=0.423 | Sign matches | Interval includes zero |
 | Judgement | The data carry weak signals; genre has the most; the sample is selected | | |
 
 ## 9. Number ledger (every figure in the essay has a cell)
@@ -475,9 +520,10 @@ Word cost. These moves fit inside existing sentences except where noted. Estimat
 | Quantity | Value | Excel location |
 |---|---|---|
 | Observations before and after cleaning | 697, 686, 1.58% | Section 1 Data Cleaning A1:C2 |
-| Missing counts | 114, 4, 164, 11, 7 [map to variables] | Data Cleaning A13:F19 |
+| Duplicates | 8 identical rows removed; 3 conflicting IDs resolved | Data Cleaning E14, A22:A28 |
+| Missing counts after cleaning | Wks 114, Age 4, Genre 161, Gender 10, Max RS Rank 7 | Data Cleaning F14:F19 |
 | Wks: n, mean, median, mode, SD, Q1, Q3, min, max | 572, 64.27, 44.5, 19, 75.14, 20.25, 81, 1, 741 | Descriptive A1:J5 |
-| Age: mean (others [confirm]) | 29.66 | Descriptive A1:J5 |
+| Age: n, mean, median, SD, Q1, Q3, min, max | 682, 29.66, 27, 9.36, 24, 31, 17, 88 (recalculated from Clean Data; confirm against Table 4) | Descriptive A1:J5 |
 | Max RS Rank: n, mean | 679, 244.25 | Descriptive A1:J5 |
 | Genre counts | 176, 144, 86, 61, 58 | Descriptive A9:C24 |
 | Gender counts | 513, 100, 63 | Descriptive A9:C24 |
@@ -485,7 +531,9 @@ Word cost. These moves fit inside existing sentences except where noted. Estimat
 | Average Max RS Rank by genre and gender | 214.8, 226.2, 233.5, 270.0, 283.5; man 239.0, mixed 262.4, woman 262.9 | Descriptive A33:C44 |
 | CI men and women, mean | 239.0 [226.4, 251.6] n 509; 262.9 [234.5, 291.4] n 100 | Section 2 CI |
 | CI men and women, top-half share | 53.8% [49.5, 58.2]; 48.0% [38.2, 57.8] | Section 2 CI |
-| Difference women minus men (OPTIONAL) | 23.92, SE 15.72, df 141.4, CI [-7.2, 55.0], p about 0.13 | add to Section 2 CI |
+| Difference women minus men (REQUIRED Excel add) | 23.92, SE 15.72, df 141.4, CI [-7.1, 55.0], p 0.130 | add to Section 2 CI |
+| Max RS Rank when Wks is missing or present (REQUIRED Excel add) | 280.0 [255.8, 304.1] n 113; 237.1 [225.0, 249.2] n 566; difference 42.9 [15.9, 69.8], p 0.002 | add to Section 1 Data Cleaning or Section 2 CI |
+| Group sizes for the t-test | Hip-Hop/Rap n 59, SD 112.3; New Wave/Indie Rock n 115, SD 55.9 | Section 2 T-test |
 | Welch test | 85.56, 57.60, diff 27.96, t 1.80, df 73.07, p 0.076 | Section 2 T-test |
 | Sensitivity (below 99th percentile 411.44) | t 1.07, df 95.31, p 0.285 | Section 2 T-test or Extras [confirm] |
 | Bootstrap | 0.59 to 61.67; 1.8% below zero | Extra B |
@@ -532,25 +580,25 @@ For each block (order: 1.1 and 1.2, 1.3, 2.1 to 2.3, 3, 4, 5):
 3. Phrase check (section 6A): every paragraph has a signpost for evidence, interpretation and link back, no phrase appears more than twice in the essay, AVOID phrases are absent, and each signpost sits next to a number or a source.
 4. Voice scan (section 4.4): B1 words, "-ing" tails, contrast structures, triplets, copula avoidance, "associated with", Conclusion formulas.
 5. Paragraph self-check (`templates/paragraph-self-check.md`): one point in the first sentence, evidence, evaluation, link.
-6. Four-criteria check (section 7B): each paragraph has a CO, AN, CE and RE move, and each CE move names a reason and an effect.
+6. Four-criteria check (section 7B): each paragraph has a CO, AN, CE and RE move, and each CE move names a reason and an effect. Brief check (section 7C): every requirement of the block is met.
 7. Word count against the budget in section 5.
 
 After all blocks:
-6. Step 5, stress test with `critical-thinking-logical-reasoning` and `argument-rules.md` (generalisations, statistics, sources).
-7. Step 6, `no-ai-slop`, then `humanizer`. Re-check numbers, citations and word count.
-8. Step 7, audit with `templates/criteria-self-check.md`; verify the footnotes (DOI resolves, passage found, source opened; signs under E in `ai-writing-signs.md`).
-9. Step 8, AI use note: skills invoked, the Firecrawl search agent, `ai-writing-signs.md`, the beyond-module extras (validation, bootstrap, imputation) and external sources with the student's permission. The my.wbs page on generative AI decides the wording.
+8. Step 5, stress test with `critical-thinking-logical-reasoning` and `argument-rules.md` (generalisations, statistics, sources).
+9. Step 6, `no-ai-slop`, then `humanizer`. Re-check numbers, citations and word count.
+10. Step 7, audit with `templates/criteria-self-check.md`; verify the footnotes (DOI resolves, passage found, source opened; signs under E in `ai-writing-signs.md`).
+11. Step 8, AI use note: skills invoked, the Firecrawl search agent, `ai-writing-signs.md`, the beyond-module extras (validation, bootstrap, imputation) and external sources with the student's permission. The my.wbs page on generative AI decides the wording.
 
 ## 12. Items that block or change the draft
 
 1. REQUIRED. Upload the final saved Excel (table titles, Age and Rank descriptives, Table 1 and Table 3 numbers, chi-square expected counts, group sizes for the t-test, the five audit label fixes, the Pooling check).
-2. REQUIRED. Rename the tab `Section 4 Infographic` to `Section 5 Infographic`.
+2. REQUIRED. Rename the tab `Section 4 Infographic` to `Section 5 Infographic`. Also fix Table 1 in the Excel: Album Genre says "Six groups" and the data have five.
 3. REQUIRED. Read the my.wbs page on generative AI use and tell me what it allows. The AI use note depends on it.
 4. REQUIRED. Decide on the Week 5 Probability sheet (delete recommended).
 5. REQUIRED. Answer the permission question on multiple tests (yes or no, 25 words in Section 4).
 6. REQUIRED before submission. Open the pages behind footnotes 2, 3, 4 and 7 and confirm the sentence (V4). Confirm the title and year of the dataset for footnote 1.
 7. OPTIONAL. Residual columns and Figures 9a and 9b (the assumption check can run on the numbers alone if the Excel stays as is).
-8. OPTIONAL. Gender-difference CI in Section 2 CI; expected-count table in Section 2 Chi-Square; Release Year by decade table.
+8. REQUIRED Excel adds (the essay sentences rest on them): gender-difference CI in Section 2 CI; Max RS Rank by missing or present Wks (means, CIs). OPTIONAL: expected-count table in Section 2 Chi-Square; Release Year by decade table.
 9. OPTIONAL. Upload the ISLR PDF and re-download the damaged Week 9 "Regression Examples 2026" PDF.
 
 ## 13. Skills and verification

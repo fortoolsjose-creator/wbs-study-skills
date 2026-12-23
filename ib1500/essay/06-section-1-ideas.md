@@ -40,7 +40,7 @@ Una idea por cada S. Ninguna deja un hueco para inventar. Los números se verifi
 - **1.2 P2 S1** [CO]. Los faltantes por variable antes de limpiar (Wks 114, Age 4, Album Genre 164, Artist Gender 11, Max RS Rank 7) y después (114, 4, 161, 10, 7). El ensayo cita los conteos de después porque coinciden con las muestras de los análisis (n 572, 682, 525, 676, 679) (Table 3).
 - **1.2 P2 S2** [CO, AN, RE]. La regla: los valores faltantes quedan en blanco, y cada análisis usa los álbumes que tienen los valores que necesita.
 - **1.2 P2 S3** [AN]. La regresión necesita las seis columnas, así que conserva 426 de 686 álbumes (62%). Enlaza con la Sección 3.
-- **1.2 P2 S4** [CE, AN, RE]. El punto crítico más fuerte de la Sección 1: los álbumes sin Wks tienen un Max RS Rank medio de 280.0 (IC 95% [255.8, 304.1], n 113) y los que tienen Wks, 237.1 ([225.0, 249.2], n 566). Los intervalos no se solapan, así que la diferencia no es error de muestreo y las semanas ausentes siguen un patrón. Posible razón (conjetura, el archivo no lo dice): esos álbumes nunca entraron al Billboard 200. Consecuencia: los casos completos dejan fuera álbumes de peor rank, y la Sección 3 prueba cuánto importa.
+- **1.2 P2 S4** [CE, AN, RE]. El punto crítico más fuerte de la Sección 1: los álbumes sin Wks tienen un Max RS Rank medio de 280.0 (IC 95% [255.8, 304.1], n 113) y los que tienen Wks, 237.1 ([225.0, 249.2], n 566). Los intervalos no se solapan, así que los dos grupos difieren y las semanas ausentes siguen un patrón. Posible razón (conjetura, el archivo no lo dice): esos álbumes nunca entraron al Billboard 200. Consecuencia: los casos completos dejan fuera álbumes de peor rank, y la Sección 3 prueba cuánto cambia los resultados.
 
 ## 1.3.1 Continuous variables (215 palabras)
 

@@ -236,22 +236,106 @@ P3 (about 75 words). Population and special features. Lead criterion: Critical E
 - Trap: write the facts. A phrase such as "a rich picture of the music landscape" is an A1 and B1 sign.
 - Phrases: CE4 "This is consistent with the 2020 rebuild described by Rolling Stone." only if fn2 states it; AN6 "As a result, my results apply to albums on these lists."
 
-#### 1.2 Data cleaning (130 words). Tables 2 and 3.
+#### 1.2 Data cleaning. Tables 2 and 3. Doce pasos, una idea por paso.
 
-P1 (about 55 words). Lead criterion: Comprehension. All four present (7B).
-- S1: The raw file has 697 observations and the cleaned file has 686, a loss of 11 (1.58%) (Table 2). [Excel A1:C2]
-- S2: I found 8 identical duplicate rows and removed them. Three IDs had conflicting values (First Take, Tapestry, That's the Way of the World), and for each I kept the row with more recorded values. [Excel Section 1 Data Cleaning E14 and A22:A28]
-- Bullets (maximum four, one line each; Excel Section 1 Data Cleaning D14:D19): Duplicates: 11 rows removed, the only step that changed the row count. Rank 0: one impossible Max RS Rank (ranks start at 1) set to blank. Spelling: Soul/Blues/Jaz (14 rows) and Mxed (11 rows) corrected to Soul/Blues/Jazz and Mixed. Outliers: 5 Wks and 6 Age values above the 99th percentile kept as valid values (Table 3). Then one sentence: The Wks outliers raise the mean, so Section 2.2 repeats the Welch test without them.
-- [student slot]: what the student saw when checking the raw data, for example the odd Release Year values (earliest 1884, latest 2063, outside Raw Data variables used in the essay).
-- Phrases: AN2 "According to Table 2,..."; AN6 "As a result, each analysis uses the albums that have the values it needs."
+Cómo se usa: lee un paso, mira "Qué decir", "Datos" y "Excel", y escribe tú la frase en inglés con una frase del banco de la guía (tarjeta del mismo número en `section-1-sentence-guide.html`). La frase en inglés de cada paso es un borrador y tú la reescribes. Los corchetes [CO], [AN] y [CE] dicen qué criterio cubre cada parte. RE no se evalúa, así que no hay cláusula RE en esta sección.
 
-P2 (about 75 words). Missing data. Lead criterion: Critical Evaluation. All four present (7B).
-- S1: Table 3 shows the missing values by variable before cleaning (Wks 114, Age 4, Album Genre 164, Artist Gender 11, Max RS Rank 7) and after cleaning (114, 4, 161, 10, 7). The essay quotes the after-cleaning counts, because they match the samples used in the analyses (n 572, 682, 525, 676, 679).
-- S2: I left missing values blank, so each analysis uses the albums that have the values it needs.
-- S3: The regression needs all six columns, so it keeps 426 of 686 albums (62%).
-- S4 (evidence, my check of the workbook): albums with no Wks average a Max RS Rank of 280.0 (95%CI [255.8, 304.1], n 113) and albums with Wks average 237.1 (95%CI [225.0, 249.2], n 566). The intervals do not overlap, so the two groups differ and the missing weeks follow a pattern. A possible reason is that these albums never entered the Billboard 200 (conjecture, the file does not say). So complete cases leave out lower-ranked albums, and Section 3 tests how far this changes the results. [REQUIRED Excel add, built in Section 1 Data Cleaning A41:H45 (B45 check pending); delete the sentence if the Excel does not carry it]
-- Note: S4 is the strongest Critical Evaluation point of Section 1 and the start of the synthesis (thread idea 4).
-- Phrases: AN1 "One possible explanation is that albums with missing weeks differ from the rest, and Section 3 tests this."; AN7 "This builds on Table 3."
+Palabras (REQUIRED): el plan original daba 130 palabras a 1.2. El texto final de 1.2 sin el paso 5 tiene 331 palabras (`07-section-1-2-final.md`), y ese archivo trae la lista de recortes (30 palabras). El paso 5 es OPTIONAL y añade 18.
+
+**Parte A (pasos 1 a 5): qué se limpió**
+
+##### 1.2 Paso 1 de 12 · filas antes y después  (CO, AN)
+- Qué decir: el archivo crudo tenía 697 observaciones, el limpio tiene 686, y se perdieron 11 (1.58%).
+- Datos: 697, 686, 11 y 1.58%.
+- Excel: Section 1 Data Cleaning A1:C2 (es la Table 2).
+- Frase en inglés (borrador, tú la reescribes):
+  - [CO] The raw file has 697 observations and the cleaned file has 686, [AN] a loss of 11 (1.58%) (Table 2).
+
+##### 1.2 Paso 2 de 12 · duplicados  (CO, AN)
+- Qué decir: cuántos duplicados había, qué IDs tenían valores en conflicto y qué fila conservaste y por qué.
+- Datos: 8 filas idénticas eliminadas. 3 IDs en conflicto: First Take, Tapestry y That's the Way of the World. En cada ID las dos filas se diferenciaban en una celda vacía, y conservaste la fila con más valores.
+- Excel: Section 1 Data Cleaning D14 (11 filas en total), E14 y A22:A23. La celda vacía de cada ID se ve en Raw Data.
+- Frase en inglés (borrador, tú la reescribes):
+  - [CO] Following this, 8 identical duplicate rows were found and removed; 3 IDs had conflicting values (First Take, Tapestry, That's the Way of the World).
+  - [AN] In each ID, the two rows differed in one blank cell.
+  - [AN] For this reason, the row with more recorded values was kept.
+
+##### 1.2 Paso 3 de 12 · otras tres acciones  (CO)
+- Qué decir: una frase que presenta la Table 3 y tres viñetas de una línea. Cada viñeta lleva un nombre corto, el dato y la acción.
+- Datos: Rank 0, un álbum con Max RS Rank de 0 (los rankings empiezan en 1), puesto en blanco. Ortografía, Soul/Blues/Jaz en 14 filas y Mxed en 11 filas, corregidos. Outliers, 5 valores de Wks y 6 de Age sobre el percentil 99, conservados porque son valores válidos.
+- Excel: Section 1 Data Cleaning D15 a D19.
+- Frase en inglés (borrador, tú la reescribes):
+  - [CO] Table 3 lists the other issues in the raw data and the action for each:
+  - [CO] • Rank 0: one impossible Max RS Rank (ranks start at 1) set to blank.
+  - [CO] • Spelling: Soul/Blues/Jaz (14 rows) and Mxed (11 rows) corrected to Soul/Blues/Jazz and Mixed.
+  - [CO] • Outliers: 5 Wks and 6 Age values above the 99th percentile kept as valid values.
+
+##### 1.2 Paso 4 de 12 · filas y outliers  (AN, CE)
+- Qué decir: estas tres acciones conservaron las 686 filas. Los outliers de Wks suben la media, así que la Sección 2.2 repite el test de Welch sin ellos.
+- Datos: 686 filas.
+- Excel: Section 2 T-test, la comprobación que quita los valores sobre el percentil 99.
+- Frase en inglés (borrador, tú la reescribes):
+  - [AN] These three actions kept all 686 rows.
+  - [CE] The Wks outliers raise the mean, so Section 2.2 repeats the Welch test without them.
+
+##### 1.2 Paso 5 de 12 · Release Year (OPTIONAL)  (CO, CE)
+- (OPTIONAL) Qué decir: Release Year tiene dos valores imposibles y no entra en ningún análisis.
+- Datos: 1884 (Purple Rain) y 2063 (With the Beatles).
+- Excel: Raw Data, columna Release Year (mínimo y máximo). Puedes borrar este paso sin que falte nada.
+- Frase en inglés (borrador, tú la reescribes):
+  - [CO] I have left out Release Year, [CE] which holds two impossible values (1884 and 2063) and enters no analysis.
+
+**Parte B (pasos 6 a 12): valores en blanco**
+
+##### 1.2 Paso 6 de 12 · valores en blanco  (CO)
+- Qué decir: después de limpiar, cuántos valores en blanco tiene cada variable.
+- Datos: Wks 114, Age 4, Album Genre 161, Artist Gender 10 y Max RS Rank 7. Antes de limpiar, Album Genre tenía 164 y Artist Gender 11.
+- Excel: Section 1 Data Cleaning F15:F19 (después) y B15:B19 (antes).
+- Frase en inglés (borrador, tú la reescribes):
+  - [CO] Table 3 shows the blank values after cleaning: Wks 114, Age 4, Album Genre 161, Artist Gender 10 and Max RS Rank 7.
+
+##### 1.2 Paso 7 de 12 · regla de los blancos  (CO, AN)
+- Qué decir: los valores faltantes se dejaron en blanco, así que cada análisis usa los álbumes que tienen los valores que necesita.
+- Datos: ninguno nuevo.
+- Excel: Section 1 Data Cleaning A26.
+- Frase en inglés (borrador, tú la reescribes):
+  - [CO] Missing values were left blank, [AN] so each analysis uses the albums that have the values it needs.
+
+##### 1.2 Paso 8 de 12 · casos completos  (AN)
+- Qué decir: la regresión necesita un valor en las cinco variables, así que conserva 426 de 686 álbumes (62%).
+- Datos: 426 de 686, que es 62.1%.
+- Excel: Section 3 Regression L8 (Observations).
+- Frase en inglés (borrador, tú la reescribes):
+  - [AN] The regression needs a value in all five variables, so it keeps 426 of 686 albums (62%).
+
+##### 1.2 Paso 9 de 12 · medias con y sin Wks  (CE)
+- Qué decir: el Max RS Rank medio de los álbumes sin Wks y de los álbumes con Wks, cada uno con su intervalo de confianza al 95%.
+- Datos: sin Wks, media 280.0, IC95% [255.8, 304.1], n 113. Con Wks, media 237.1, IC95% [225.0, 249.2], n 566.
+- Excel: Section 1 Data Cleaning A41:H45. (REQUIRED) Esta tabla no está en el archivo que subiste. Si tu versión actual no la tiene, constrúyela antes de escribir los pasos 9 a 12.
+- Frase en inglés (borrador, tú la reescribes):
+  - [CE] Albums with no Wks average a Max RS Rank of 280.0 (95%CI [255.8, 304.1], n 113) and albums with Wks average 237.1 (95%CI [225.0, 249.2], n 566).
+
+##### 1.2 Paso 10 de 12 · intervalos  (AN)
+- Qué decir: el límite superior de un grupo (249.2) queda debajo del límite inferior del otro (255.8), así que los grupos difieren y las semanas ausentes siguen un patrón.
+- Datos: 249.2 y 255.8.
+- Excel: Section 1 Data Cleaning B45 (debe decir No overlap).
+- Frase en inglés (borrador, tú la reescribes):
+  - [AN] The intervals do not overlap, so the two groups differ and the missing weeks follow a pattern.
+
+##### 1.2 Paso 11 de 12 · explicación posible  (CE)
+- Qué decir: una explicación posible es que estos álbumes nunca entraron en el Billboard 200. El archivo no lo dice, así que lo marcas como conjetura.
+- Datos: ninguno nuevo.
+- Excel: ninguno.
+- Frase en inglés (borrador, tú la reescribes):
+  - [CE] A possible reason is that these albums never entered the Billboard 200 (conjecture, the file does not say).
+
+##### 1.2 Paso 12 de 12 · consecuencia  (CE, AN)
+- Qué decir: los casos completos dejan fuera álbumes peor clasificados, y la Sección 3 prueba cuánto cambia esto los resultados.
+- Datos: ninguno nuevo.
+- Excel: ninguno.
+- Frase en inglés (borrador, tú la reescribes):
+  - [CE] So complete cases leave out lower-ranked albums, [AN] and Section 3 tests how far this changes the results.
+
 
 #### 1.3 Descriptive statistics (heading only)
 
@@ -444,8 +528,8 @@ Strength rule for CE. Every CE move names a reason and an effect ("because X, so
 | 1.1 P1 data and rows | CO | Each row is one album. Five variables: two continuous, two categorical, one rank. | The five give every method of the module a variable (links to Sections 2 and 3). | The data are secondary and observational, and the module team altered the file, so they show who is on the lists and say nothing about why they are there. | I chose these five (student slot). |
 | 1.1 P2 variable bullets | CO | Each bullet: what it measures and its units; 1 is best for Max RS Rank. | Each bullet names the method that uses the variable (Wks in 2.2 and 3; Genre in 2.3; Gender in 2.1). | One limit per bullet, with its effect (band has one Age, so spread is hidden; best-of-three rank looks better than one list). | I cannot rebuild the three single-list ranks, because the file holds only the best. |
 | 1.1 P3 population | CE | Population: albums critics judged among the best. | So results cover listed albums only (scope sentence, thread idea 1). | Selection: every album is already a success; the 2003 and 2020 polls differ. | I do not extend the results to all albums. |
-| 1.2 P1 cleaning | CO | Raw 697, cleaned 686, loss 1.58%; what duplicate and invalid mean here. | Duplicates are the only action that changed the row count (Table 2). | Outliers above the 99th percentile are kept because they are valid values, and they pull means up, so Section 2.2 tests the effect. | What I saw in the raw data (Release Year 1884 to 2063) [student slot]. |
-| 1.2 P2 missing data | CE | A blank is a missing value; counts after cleaning are Wks 114, Age 4, Genre 161, Gender 10, Rank 7 (raw 164 and 11 for Genre and Gender); each test uses the albums that have the values it needs. | 426 of 686 (62%) enter the regression, which links to Section 3 (thread idea 4). | Albums with no Wks average a Max RS Rank of 280.0 against 237.1 (CIs do not overlap), so missing weeks follow a pattern and complete cases drop lower-ranked albums. | I leave blanks as they are in the main model and test imputation in 3.1. |
+| 1.2 pasos 1 a 5 cleaning | CO | Raw 697, cleaned 686, loss 1.58%; what duplicate and invalid mean here. | Duplicates are the only action that changed the row count (Table 2). | Outliers above the 99th percentile are kept because they are valid values, and they pull means up, so Section 2.2 tests the effect. | (OPTIONAL, paso 5) I have left out Release Year, which holds two impossible values (1884 and 2063). |
+| 1.2 pasos 6 a 12 missing data | CE | A blank is a missing value; counts after cleaning are Wks 114, Age 4, Genre 161, Gender 10, Rank 7 (raw 164 and 11 for Genre and Gender); each test uses the albums that have the values it needs. | 426 of 686 (62%) enter the regression, which links to Section 3 (thread idea 4). | Albums with no Wks average a Max RS Rank of 280.0 against 237.1 (CIs do not overlap), so missing weeks follow a pattern and complete cases drop lower-ranked albums. | (OPTIONAL) I leave blanks as they are in the main model and test imputation in 3.1. |
 | 1.3.1 Wks and opening sentence | CO | Wks, Age and Max RS Rank are whole numbers treated as continuous throughout (brief NB). Mean above median means right skew; the median is the typical value; central 50% in plain words. | Skew leads to Welch in 2.2 and to a caution about means. | Poisson fits poorly (SD 75 against 8), so any count-model reasoning would mislead. | I check this tail before I trust a mean. |
 | 1.3.1 Age | CO | Mean 29.66 above median 27 with a long right tail, so the median is the typical value; central 50% is 24 to 31; Poisson-like shape (SD 9.4 against 5.4). | Typical artist is in the mid-twenties at release. | Bands have one Age, so the spread among members is invisible. | I report the median as the typical value. |
 | 1.3.1 Max RS Rank | CO | Roughly flat, like a uniform on 1 to 500; lower is better. | Mean 244 is a slightly better rank than the middle (250.5). | The best-of-three rule shifts ranks towards the top, so a flat shape is partly a product of the rule. | I note this before I read any group average. |
@@ -481,9 +565,9 @@ Sources for the audit: assessment brief (pp. 1 to 9), my.wbs marking table (13 D
 | Each variable: scale, what it measures; table with Variable, What it measures, Details, Type (brief 1.1) | 1.1 P2 bullets, Table 1 | Covered. Student's saved Table 1 has no group count, so nothing to fix; OPTIONAL typo fixes in the Max RS Rank row |
 | Population (brief 1.1); three template questions: measured well, special sample, where results apply (example essay) | 1.1 P2, P3 | Covered |
 | Licence and reference of the data (brief, referencing) | Footnote 1 | Open: V0, confirm title and year |
-| Number of duplicates stated (brief 1.2) | 1.2 P1 S2 | Gap closed: 8 identical, 3 conflicting |
-| Action list, sample size table, missing and outlier table (brief 1.2) | 1.2 P1, Tables 2 and 3 | Covered. Fix: Table 3 has a raw column (114, 4, 164, 11, 7) and an after-cleaning column (114, 4, 161, 10, 7); the outline mixed the raw counts with after-cleaning sample sizes, and now names both |
-| Does missing data follow a pattern, and what does it do to the conclusions (brief, missing data box) | 1.2 P2 S4, Section 4 | Gap closed: albums with no Wks rank worse (280.0 against 237.1) |
+| Number of duplicates stated (brief 1.2) | 1.2 paso 2 | Gap closed: 8 identical, 3 conflicting |
+| Action list, sample size table, missing and outlier table (brief 1.2) | 1.2 pasos 1 a 4 y 6, Tables 2 and 3 | Covered. Fix: Table 3 has a raw column (114, 4, 164, 11, 7) and an after-cleaning column (114, 4, 161, 10, 7); the outline mixed the raw counts with after-cleaning sample sizes, and now names both |
+| Does missing data follow a pattern, and what does it do to the conclusions (brief, missing data box) | 1.2 pasos 9 a 12, Section 4 | Gap closed: albums with no Wks rank worse (280.0 against 237.1) |
 | Decide how to treat discrete numbers and stay consistent (brief 1.3 NB) | 1.3.1 opening sentence | Gap closed |
 | Per continuous variable: skew, mean or median, theoretical distribution, central 50%, typical value (brief 1.3) | 1.3.1 | Gap closed for Age (shape missing); numbers confirmed (n 682, 29.66, 27, 9.36, 24, 31) |
 | Discrete variables: top category, comment, counts with percentages (brief 1.3) | 1.3.2, Table 5 | Covered |

@@ -26,26 +26,49 @@ Una idea por cada S. Ninguna deja un hueco para inventar. Los números se verifi
 - **1.1 P3 S3** [AN, CE]. Consecuencia para la variable principal: Max RS Rank combina tres rankings construidos de forma distinta.
 - **1.1 P3 S4** [AN, RE]. Alcance: los resultados se aplican a los álbumes de estas listas. (OPTIONAL) Cláusula en primera persona: no los extiendo a todos los álbumes.
 
-## 1.2 Data cleaning (130 palabras)
+## 1.2 Data cleaning (12 pasos)
 
-### P1 (≈55 palabras, criterio principal CO)
+### Parte A (pasos 1 a 5): qué se limpió
 
-- **1.2 P1 S1** [CO, AN]. Cuánto se perdió al limpiar: 697 observaciones crudas, 686 limpias, 11 menos (1.58%) (Table 2).
-- **1.2 P1 S2** [CO, RE]. Qué se hizo con duplicados y conflictos: 8 filas idénticas eliminadas. Tres IDs tenían valores en conflicto (First Take, Tapestry, That's the Way of the World) y en cada uno se conservó la fila con más valores registrados.
-- **1.2 P1 viñetas** [CO, AN, CE]. Cuatro viñetas de una línea, una por acción de limpieza. Cada dato sale de tu hoja Section 1 Data Cleaning (D14 a D19).
-  1. Duplicados: 11 filas eliminadas. Es el único paso que cambió el número de filas.
-  2. Rank 0: un Max RS Rank de 0 no puede existir porque los rankings empiezan en 1, así que se pone en blanco.
-  3. Ortografía: Soul/Blues/Jaz (14 filas) pasa a Soul/Blues/Jazz y Mxed (11 filas) pasa a Mixed.
-  4. Outliers: 5 valores de Wks y 6 de Age por encima del percentil 99 se conservan porque son valores válidos (Table 3).
-  Después de las viñetas va una frase: los outliers de Wks suben la media, así que la Sección 2.2 repite el test de Welch sin ellos.
-- **1.2 P1 observación del archivo crudo** [CE, CO, RE]. (OPTIONAL) Dato verificado en tu hoja Raw Data: Release Year tiene dos valores imposibles, 1884 (Purple Rain, de Prince) y 2063 (With the Beatles, de The Beatles). Release Year queda fuera de las cinco variables, así que las Secciones 1 a 3 no cambian. Conjetura que puedes rotular como tal: parecen erratas de 1984 y 1963.
+- **1.2 Paso 1 de 12 · filas antes y después** [CO, AN]. Qué decir: el archivo crudo tenía 697 observaciones, el limpio tiene 686, y se perdieron 11 (1.58%).
+  Datos: 697, 686, 11 y 1.58%.
+  Excel: Section 1 Data Cleaning A1:C2 (es la Table 2).
+- **1.2 Paso 2 de 12 · duplicados** [CO, AN]. Qué decir: cuántos duplicados había, qué IDs tenían valores en conflicto y qué fila conservaste y por qué.
+  Datos: 8 filas idénticas eliminadas. 3 IDs en conflicto: First Take, Tapestry y That's the Way of the World. En cada ID las dos filas se diferenciaban en una celda vacía, y conservaste la fila con más valores.
+  Excel: Section 1 Data Cleaning D14 (11 filas en total), E14 y A22:A23. La celda vacía de cada ID se ve en Raw Data.
+- **1.2 Paso 3 de 12 · otras tres acciones** [CO]. Qué decir: una frase que presenta la Table 3 y tres viñetas de una línea. Cada viñeta lleva un nombre corto, el dato y la acción.
+  Datos: Rank 0, un álbum con Max RS Rank de 0 (los rankings empiezan en 1), puesto en blanco. Ortografía, Soul/Blues/Jaz en 14 filas y Mxed en 11 filas, corregidos. Outliers, 5 valores de Wks y 6 de Age sobre el percentil 99, conservados porque son valores válidos.
+  Excel: Section 1 Data Cleaning D15 a D19.
+- **1.2 Paso 4 de 12 · filas y outliers** [AN, CE]. Qué decir: estas tres acciones conservaron las 686 filas. Los outliers de Wks suben la media, así que la Sección 2.2 repite el test de Welch sin ellos.
+  Datos: 686 filas.
+  Excel: Section 2 T-test, la comprobación que quita los valores sobre el percentil 99.
+- **1.2 Paso 5 de 12 · Release Year (OPTIONAL)** [CO, CE]. (OPTIONAL) Qué decir: Release Year tiene dos valores imposibles y no entra en ningún análisis.
+  Datos: 1884 (Purple Rain) y 2063 (With the Beatles).
+  Excel: Raw Data, columna Release Year (mínimo y máximo). Puedes borrar este paso sin que falte nada.
 
-### P2 (≈75 palabras, criterio principal CE)
+### Parte B (pasos 6 a 12): valores en blanco
 
-- **1.2 P2 S1** [CO]. Los faltantes por variable antes de limpiar (Wks 114, Age 4, Album Genre 164, Artist Gender 11, Max RS Rank 7) y después (114, 4, 161, 10, 7). El ensayo cita los conteos de después porque coinciden con las muestras de los análisis (n 572, 682, 525, 676, 679) (Table 3).
-- **1.2 P2 S2** [CO, AN, RE]. La regla: los valores faltantes quedan en blanco, y cada análisis usa los álbumes que tienen los valores que necesita.
-- **1.2 P2 S3** [AN]. La regresión necesita las seis columnas, así que conserva 426 de 686 álbumes (62%). Enlaza con la Sección 3.
-- **1.2 P2 S4** [CE, AN, RE]. El punto crítico más fuerte de la Sección 1: los álbumes sin Wks tienen un Max RS Rank medio de 280.0 (IC 95% [255.8, 304.1], n 113) y los que tienen Wks, 237.1 ([225.0, 249.2], n 566). Los intervalos no se solapan, así que los dos grupos difieren y las semanas ausentes siguen un patrón. Posible razón (conjetura, el archivo no lo dice): esos álbumes nunca entraron al Billboard 200. Consecuencia: los casos completos dejan fuera álbumes de peor rank, y la Sección 3 prueba cuánto cambia los resultados.
+- **1.2 Paso 6 de 12 · valores en blanco** [CO]. Qué decir: después de limpiar, cuántos valores en blanco tiene cada variable.
+  Datos: Wks 114, Age 4, Album Genre 161, Artist Gender 10 y Max RS Rank 7. Antes de limpiar, Album Genre tenía 164 y Artist Gender 11.
+  Excel: Section 1 Data Cleaning F15:F19 (después) y B15:B19 (antes).
+- **1.2 Paso 7 de 12 · regla de los blancos** [CO, AN]. Qué decir: los valores faltantes se dejaron en blanco, así que cada análisis usa los álbumes que tienen los valores que necesita.
+  Datos: ninguno nuevo.
+  Excel: Section 1 Data Cleaning A26.
+- **1.2 Paso 8 de 12 · casos completos** [AN]. Qué decir: la regresión necesita un valor en las cinco variables, así que conserva 426 de 686 álbumes (62%).
+  Datos: 426 de 686, que es 62.1%.
+  Excel: Section 3 Regression L8 (Observations).
+- **1.2 Paso 9 de 12 · medias con y sin Wks** [CE]. Qué decir: el Max RS Rank medio de los álbumes sin Wks y de los álbumes con Wks, cada uno con su intervalo de confianza al 95%.
+  Datos: sin Wks, media 280.0, IC95% [255.8, 304.1], n 113. Con Wks, media 237.1, IC95% [225.0, 249.2], n 566.
+  Excel: Section 1 Data Cleaning A41:H45. (REQUIRED) Esta tabla no está en el archivo que subiste. Si tu versión actual no la tiene, constrúyela antes de escribir los pasos 9 a 12.
+- **1.2 Paso 10 de 12 · intervalos** [AN]. Qué decir: el límite superior de un grupo (249.2) queda debajo del límite inferior del otro (255.8), así que los grupos difieren y las semanas ausentes siguen un patrón.
+  Datos: 249.2 y 255.8.
+  Excel: Section 1 Data Cleaning B45 (debe decir No overlap).
+- **1.2 Paso 11 de 12 · explicación posible** [CE]. Qué decir: una explicación posible es que estos álbumes nunca entraron en el Billboard 200. El archivo no lo dice, así que lo marcas como conjetura.
+  Datos: ninguno nuevo.
+  Excel: ninguno.
+- **1.2 Paso 12 de 12 · consecuencia** [CE, AN]. Qué decir: los casos completos dejan fuera álbumes peor clasificados, y la Sección 3 prueba cuánto cambia esto los resultados.
+  Datos: ninguno nuevo.
+  Excel: ninguno.
 
 ## 1.3.1 Continuous variables (215 palabras)
 

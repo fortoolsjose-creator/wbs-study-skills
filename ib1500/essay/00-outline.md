@@ -244,7 +244,7 @@ P1 (about 55 words). Lead criterion: Comprehension. All four present (7B).
 - Phrases: AN2 "According to Table 2,..."; AN6 "As a result, each analysis uses the albums that have the values it needs."
 
 P2 (about 75 words). Missing data. Lead criterion: Critical Evaluation. All four present (7B).
-- S1: Table 3 shows the missing values by variable: Wks 114, Age 4, Album Genre 161, Artist Gender 10 and Max RS Rank 7.
+- S1: Table 3 shows the missing values by variable before cleaning (Wks 114, Age 4, Album Genre 164, Artist Gender 11, Max RS Rank 7) and after cleaning (114, 4, 161, 10, 7). The essay quotes the after-cleaning counts, because they match the samples used in the analyses (n 572, 682, 525, 676, 679).
 - S2: I left missing values blank, so each analysis uses the albums that have the values it needs.
 - S3: The regression needs all six columns, so it keeps 426 of 686 albums (62%).
 - S4 (evidence, my check of the workbook): albums with no Wks average a Max RS Rank of 280.0 (95%CI [255.8, 304.1], n 113) and albums with Wks average 237.1 (95%CI [225.0, 249.2], n 566). The intervals do not overlap, so the gap is not sampling error, and the missing weeks follow a pattern. Wks and Peak Billboard Position are both blank in 110 albums, which fits albums that never entered the Billboard 200 (conjecture, the file does not say). So complete cases leave out lower-ranked albums, and Section 3 tests how much it matters. [REQUIRED Excel add: two means and CIs by missing or present Wks; delete the sentence if the Excel does not carry it]
@@ -443,7 +443,7 @@ Strength rule for CE. Every CE move names a reason and an effect ("because X, so
 | 1.1 P2 variable bullets | CO | Each bullet: what it measures and its units; 1 is best for Max RS Rank. | Each bullet names the method that uses the variable (Wks in 2.2 and 3; Genre in 2.3; Gender in 2.1). | One limit per bullet, with its effect (band has one Age, so spread is hidden; best-of-three rank looks better than one list). | I cannot rebuild the three single-list ranks, because the file holds only the best. |
 | 1.1 P3 population | CE | Population: albums critics judged among the best. | So results cover listed albums only (scope sentence, thread idea 1). | Selection: every album is already a success; the 2003 and 2020 polls differ. | I do not extend the results to all albums. |
 | 1.2 P1 cleaning | CO | Raw 697, cleaned 686, loss 1.58%; what duplicate and invalid mean here. | Each action has an effect on n (Table 2). | Outliers above the 99th percentile are kept because they are valid values, and they pull means up, so Section 2.2 tests the effect. | What I saw in the raw data (Release Year 1884 to 2063) [student slot]. |
-| 1.2 P2 missing data | CE | A blank is a missing value; counts are Wks 114, Age 4, Genre 161, Gender 10, Rank 7; each test uses the albums that have the values it needs. | 426 of 686 (62%) enter the regression, which links to Section 3 (thread idea 4). | Albums with no Wks average a Max RS Rank of 280.0 against 237.1 (CIs do not overlap), so missing weeks follow a pattern and complete cases drop lower-ranked albums. | I leave blanks as they are in the main model and test imputation in 3.1. |
+| 1.2 P2 missing data | CE | A blank is a missing value; counts after cleaning are Wks 114, Age 4, Genre 161, Gender 10, Rank 7 (raw 164 and 11 for Genre and Gender); each test uses the albums that have the values it needs. | 426 of 686 (62%) enter the regression, which links to Section 3 (thread idea 4). | Albums with no Wks average a Max RS Rank of 280.0 against 237.1 (CIs do not overlap), so missing weeks follow a pattern and complete cases drop lower-ranked albums. | I leave blanks as they are in the main model and test imputation in 3.1. |
 | 1.3.1 Wks and opening sentence | CO | Wks, Age and Max RS Rank are whole numbers treated as continuous throughout (brief NB). Mean above median means right skew; the median is the typical value; central 50% in plain words. | Skew leads to Welch in 2.2 and to a caution about means. | Poisson fits poorly (SD 75 against 8), so any count-model reasoning would mislead. | I check this tail before I trust a mean. |
 | 1.3.1 Age | CO | Mean 29.66 above median 27 with a long right tail, so the median is the typical value; central 50% is 24 to 31; Poisson-like shape (SD 9.4 against 5.4). | Typical artist is in the mid-twenties at release. | Bands have one Age, so the spread among members is invisible. | I report the median as the typical value. |
 | 1.3.1 Max RS Rank | CO | Roughly flat, like a uniform on 1 to 500; lower is better. | Mean 244 is a slightly better rank than the middle (250.5). | The best-of-three rule shifts ranks towards the top, so a flat shape is partly a product of the rule. | I note this before I read any group average. |
@@ -476,11 +476,11 @@ Sources for the audit: assessment brief (pp. 1 to 9), my.wbs marking table (13 D
 | Requirement (source) | Where in this outline | Status |
 |---|---|---|
 | Dataset type: observational or experimental, primary or secondary (brief 1.1) | 1.1 P1 S2 | Covered |
-| Each variable: scale, what it measures; table with Variable, What it measures, Details, Type (brief 1.1) | 1.1 P2 bullets, Table 1 | Covered. Excel Table 1 says "Six groups" for Genre and the data have five: fix in the Excel |
+| Each variable: scale, what it measures; table with Variable, What it measures, Details, Type (brief 1.1) | 1.1 P2 bullets, Table 1 | Covered. Student's saved Table 1 has no group count, so nothing to fix; OPTIONAL typo fixes in the Max RS Rank row |
 | Population (brief 1.1); three template questions: measured well, special sample, where results apply (example essay) | 1.1 P2, P3 | Covered |
 | Licence and reference of the data (brief, referencing) | Footnote 1 | Open: V0, confirm title and year |
 | Number of duplicates stated (brief 1.2) | 1.2 P1 S2 | Gap closed: 8 identical, 3 conflicting |
-| Action list, sample size table, missing and outlier table (brief 1.2) | 1.2 P1, Tables 2 and 3 | Covered. Number error fixed: missing counts are 114, 4, 161, 10, 7 |
+| Action list, sample size table, missing and outlier table (brief 1.2) | 1.2 P1, Tables 2 and 3 | Covered. Fix: Table 3 has a raw column (114, 4, 164, 11, 7) and an after-cleaning column (114, 4, 161, 10, 7); the outline mixed the raw counts with after-cleaning sample sizes, and now names both |
 | Does missing data follow a pattern, and what does it do to the conclusions (brief, missing data box) | 1.2 P2 S4, Section 4 | Gap closed: albums with no Wks rank worse (280.0 against 237.1) |
 | Decide how to treat discrete numbers and stay consistent (brief 1.3 NB) | 1.3.1 opening sentence | Gap closed |
 | Per continuous variable: skew, mean or median, theoretical distribution, central 50%, typical value (brief 1.3) | 1.3.1 | Gap closed for Age (shape missing); numbers confirmed (n 682, 29.66, 27, 9.36, 24, 31) |
@@ -521,7 +521,7 @@ Not covered by anything in the folder: the Week 9 "Regression Examples 2026" PDF
 |---|---|---|
 | Observations before and after cleaning | 697, 686, 1.58% | Section 1 Data Cleaning A1:C2 |
 | Duplicates | 8 identical rows removed; 3 conflicting IDs resolved | Data Cleaning E14, A22:A28 |
-| Missing counts after cleaning | Wks 114, Age 4, Genre 161, Gender 10, Max RS Rank 7 | Data Cleaning F14:F19 |
+| Missing counts before cleaning (column B) and after cleaning (column F) | before: 114, 4, 164, 11, 7; after: 114, 4, 161, 10, 7 (confirmed in the student's saved sheet, 23 Dec 2026) | Data Cleaning B14:B19 and F14:F19 |
 | Wks: n, mean, median, mode, SD, Q1, Q3, min, max | 572, 64.27, 44.5, 19, 75.14, 20.25, 81, 1, 741 | Descriptive A1:J5 |
 | Age: n, mean, median, SD, Q1, Q3, min, max | 682, 29.66, 27, 9.36, 24, 31, 17, 88 (recalculated from Clean Data; confirm against Table 4) | Descriptive A1:J5 |
 | Max RS Rank: n, mean | 679, 244.25 | Descriptive A1:J5 |
@@ -592,7 +592,7 @@ After all blocks:
 ## 12. Items that block or change the draft
 
 1. REQUIRED. Upload the final saved Excel (table titles, Age and Rank descriptives, Table 1 and Table 3 numbers, chi-square expected counts, group sizes for the t-test, the five audit label fixes, the Pooling check).
-2. REQUIRED. Rename the tab `Section 4 Infographic` to `Section 5 Infographic`. Also fix Table 1 in the Excel: Album Genre says "Six groups" and the data have five.
+2. REQUIRED. Rename the tab `Section 4 Infographic` to `Section 5 Infographic`. The repo copy of Table 1 says "Six groups" for Album Genre, and the student's saved sheet says "Genre of album", so no fix is needed there. OPTIONAL in the saved sheet: "Rolling stones" becomes "Rolling Stone" and "three list" becomes "three lists" in the Max RS Rank row.
 3. REQUIRED. Read the my.wbs page on generative AI use and tell me what it allows. The AI use note depends on it.
 4. REQUIRED. Decide on the Week 5 Probability sheet (delete recommended).
 5. REQUIRED. Answer the permission question on multiple tests (yes or no, 25 words in Section 4).

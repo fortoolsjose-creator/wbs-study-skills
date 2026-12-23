@@ -14,6 +14,7 @@ Archivo de trabajo: `ib1500/essay/05-section-1-sentence-guide.md`. La Sección 1
 - Páginas: **M p19** es la página impresa del Manchester Academic Phrasebank (Enhanced Personal 2015), la página del PDF es +1. **F p14** es la página del PDF de Feynman, la impresa es la del PDF menos 13.
 - Límites: cada frase del banco máximo dos veces en todo el ensayo, máximo tres conectores por párrafo, y ninguna estructura de contraste.
 - Muchas frases del Manchester vienen de otros campos (medicina, historia, educación). Úsalas como molde de la construcción y pon tu variable.
+- En cada unidad, "lead" es la etiqueta principal de esa frase. La del párrafo completo aparece en el título de la sección.
 - Los espacios de las frases son los del banco, colapsados a uno. Las filas de tabla del Manchester aparecen como "inicio + final".
 
 ---
@@ -257,7 +258,7 @@ Manchester (OPTIONAL):
 Feynman (OPTIONAL):
 - The corresponding probabilities are (F p166)
 
-### 1.2 P2 S2  ·  lead CO  ·  tags CO, RE
+### 1.2 P2 S2  ·  lead CO  ·  tags CO, AN, RE
 
 Planned: {CO} I left missing values blank, {AN} so each analysis uses the albums that have the values it needs.
 
@@ -438,7 +439,7 @@ Manchester (OPTIONAL):
 - Singapore has the highest proportion of millionaire households. (M p80)
 - East Anglia had the lowest proportion of lone parents at only 14 per cent. (M p80)
 - Less than a third of those who responded (32%) indicated that ... (M p79)
-- The pie chart above shows (M p38)
+- the proportion of different categories of ... (M p38)
 Feynman: sin frase que encaje en esta unidad.
 
 ### 1.3.2 S2  ·  lead CE  ·  tags CE, AN
@@ -518,9 +519,9 @@ Toolkit code (outline 6A): AN5 "In contrast to the genre gap, the gender gap is 
 Manchester (OPTIONAL):
 - Jones (2013) found dramatic differences in the rate of decline of X between Y and Z. (M p72)
 - There are a number of important differences between X and Y. (M p72)
-- In contrast to people in literate cultures organise their lives around (M p73)
-- Compared with clocks and calendars. (M p73)
+- In contrast to earlier findings, however, no evidence of X was detected. (M p72)
 - In the trial, women made fewer errors than men. (M p73)
+- Further, men are more/less accurate in tests of target-directed motor skills. (M p73)
 Feynman: sin frase que encaje en esta unidad.
 
 ### 1.3.3 P2 reason and limit  ·  lead CE  ·  tags CE, AN
@@ -555,6 +556,6 @@ Feynman (OPTIONAL):
 
 ## Verificación y cierre
 
-- Cada frase sale del banco por búsqueda automática (ninguna escrita a mano). Se comprobaron 205 frases (161 Manchester, 44 Feynman) contra el texto de los PDF en la página indicada: 202 por búsqueda de texto y 3 a mano (el PDF parte la tabla en columnas). Ninguna frase usa más de dos veces. Ninguna lleva palabras vetadas ni estructuras de contraste.
+- Cada frase sale del banco por búsqueda automática (ninguna escrita a mano). Se comprobaron 205 frases (161 Manchester, 44 Feynman) contra el texto de los PDF en la página indicada: 203 por búsqueda de texto y 2 a mano (el PDF parte la tabla en columnas). Ninguna frase usa más de dos veces. Ninguna lleva palabras vetadas ni estructuras de contraste.
 - Lo que sigue sin verificar: el uso de la frase en tu frase (lo decides tú), y las cifras del outline, que vienen de tu Excel y se confirman contra tus tablas.
 - Skills invocadas en este turno: ninguna.

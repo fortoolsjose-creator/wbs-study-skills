@@ -15,7 +15,7 @@ Una idea por cada S. Ninguna deja un hueco para inventar. Los números se verifi
 
 - **1.1 P2 Wks bullet** [CO, CE, AN]. Wks on Billboard mide las semanas en el Billboard 200, una lista de ventas de EE. UU. Límite: depende del mercado de EE. UU. y Billboard cambió su método en diciembre de 2014 (nota 3). Se usa en 2.2 y en la Sección 3.
 - **1.1 P2 Age bullet** [CO, CE]. Age mide la edad del artista cuando salió el álbum. Límite: una banda tiene un solo valor, que esconde la diferencia de edad entre sus miembros.
-- **1.1 P2 Album Genre bullet** [CO, CE, AN]. Album Genre es una categoría por álbum, en cinco grupos. Límite: alguien asignó las categorías, así que las fronteras son un juicio. Se usa en 2.3.
+- **1.1 P2 Album Genre bullet** [CO, CE, AN]. Album Genre: cada álbum tiene una sola etiqueta de género, y hay cinco etiquetas posibles (Soul/Blues/Jazz, New Wave/Indie Rock, Country/Rock n' Roll, Hip-Hop/Rap y Other). Límite: alguien asignó las etiquetas, así que las fronteras son un juicio. Se usa en 2.3.
 - **1.1 P2 Artist Gender bullet** [CO, AN]. Artist Gender toma tres valores (man, woman, mixed) y describe al artista acreditado. Se usa en 2.1.
 - **1.1 P2 Max RS Rank bullet** [CO, CE, RE]. Max RS Rank es el mejor puesto que alcanzó el álbum en cualquiera de las tres listas. 1 es el mejor y 500 el último, así que un número menor es un rank mejor. Límite: el álbum tiene tres oportunidades, y el mejor puesto tiende a ser un número menor que el de una sola lista. (OPTIONAL) El archivo guarda solo el mejor puesto, así que los tres puestos por lista no se pueden reconstruir.
 

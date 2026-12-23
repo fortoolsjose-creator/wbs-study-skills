@@ -28,7 +28,7 @@ Word-count rules (brief pp. 2 and 8). Counted: section and subsection names, foo
 
 Structure: the brief wins over the template. Section 4 is the Conclusion and Section 5 is the Infographic. The template has no Conclusion and calls the infographic Section 4. The template labels the relationships subsection "1.2.3", which becomes 1.3.3.
 
-Excel action: rename the tab `Section 4 Infographic` to `Section 5 Infographic` (REQUIRED).
+Excel action: rename the tab `infographic` (its name in the saved workbook) to `Section 5 Infographic` (REQUIRED).
 
 ## 2. Criteria and the 94 target
 
@@ -249,7 +249,7 @@ P2 (about 75 words). Missing data. Lead criterion: Critical Evaluation. All four
 - S1: Table 3 shows the missing values by variable before cleaning (Wks 114, Age 4, Album Genre 164, Artist Gender 11, Max RS Rank 7) and after cleaning (114, 4, 161, 10, 7). The essay quotes the after-cleaning counts, because they match the samples used in the analyses (n 572, 682, 525, 676, 679).
 - S2: I left missing values blank, so each analysis uses the albums that have the values it needs.
 - S3: The regression needs all six columns, so it keeps 426 of 686 albums (62%).
-- S4 (evidence, my check of the workbook): albums with no Wks average a Max RS Rank of 280.0 (95%CI [255.8, 304.1], n 113) and albums with Wks average 237.1 (95%CI [225.0, 249.2], n 566). The intervals do not overlap, so the gap is not sampling error, and the missing weeks follow a pattern. A possible reason is that these albums never entered the Billboard 200 (conjecture, the file does not say). So complete cases leave out lower-ranked albums, and Section 3 tests how much it matters. [REQUIRED Excel add: two means and CIs by missing or present Wks; delete the sentence if the Excel does not carry it]
+- S4 (evidence, my check of the workbook): albums with no Wks average a Max RS Rank of 280.0 (95%CI [255.8, 304.1], n 113) and albums with Wks average 237.1 (95%CI [225.0, 249.2], n 566). The intervals do not overlap, so the gap is not sampling error, and the missing weeks follow a pattern. A possible reason is that these albums never entered the Billboard 200 (conjecture, the file does not say). So complete cases leave out lower-ranked albums, and Section 3 tests how much it matters. [REQUIRED Excel add, built in Section 1 Data Cleaning A41:H45 (B45 check pending); delete the sentence if the Excel does not carry it]
 - Note: S4 is the strongest Critical Evaluation point of Section 1 and the start of the synthesis (thread idea 4).
 - Phrases: AN1 "One possible explanation is that albums with missing weeks differ from the rest, and Section 3 tests this."; AN7 "This builds on Table 3."
 
@@ -454,7 +454,7 @@ Strength rule for CE. Every CE move names a reason and an effect ("because X, so
 | 1.3.3 P2 averages | AN | Lower average rank is better; five genre averages and three gender averages. | The genre gap is larger than the gender gap, which sets up 2.1 and 3. | Averages come from groups of 58 to 509 albums and have no intervals yet, so a gap here can be noise. | I saw Table 7 before I wrote hypotheses 4 and 5 (stated in Section 3). |
 | 2.1 P1 | CO | A 95% CI is the range of means that the data support. | Intervals overlap, so the 23.9-rank gap could be sampling error. | The women's interval is wide because n is 100. | I used the class overlap rule first. |
 | 2.1 P2 point-counterpoint | CE | Overlapping 95% intervals mean the data cannot separate the two means, so the difference is not statistically reliable. | Point (overlap), counterpoint (overlap is a rough guide), synthesis (the regression agrees, p 0.423). | Greenland et al. (2016) and Wilke (2019) warn that overlap alone misleads; the women's interval spans 57 ranks. | I checked the overlap against the regression. |
-| 2.1 Why should you care | AN | Plain reading: no reliable rank gap among listed albums. | Advice follows from the number: no rank-based reason to avoid women artists. | The interval runs from 7 ranks better to 55 worse, so equal treatment is not proven. Schmutz and Faupel (2010) fit the 15% share. | I do not read this as proof of equal treatment. |
+| 2.1 Why should you care | AN | Plain reading: no reliable rank gap among listed albums. | Advice follows from the number: no rank-based reason to avoid women artists. | The women's interval runs from 234.5 to 291.4, so equal treatment is not proven. Schmutz and Faupel (2010) fit the 15% share. | I do not read this as proof of equal treatment. |
 | 2.2 method and P1 | CO | Welch fits unequal spreads (SD 112.3 and 55.9, n 59 and 115) and two groups of one variable; null in words, two-sided at 5%; p of 0.076 is between 0.05 and 0.10. | Result leads to the check in P2. | The 10% line is a convention, and 5% is the module rule. | I report p as it is and do not call it significant at 5%. |
 | 2.2 P2 point-counterpoint | CE | Bootstrap (1,000 resamples) gives a 95% interval of 0.59 to 61.67 weeks. | Point, evidence, counterpoint, synthesis (CE10 frame). | Two albums above the 99th percentile move the gap from 28 to 11 weeks (p=0.285). | I reran the test without them. |
 | 2.2 Why should you care | AN | A 28-week gap is the headline number. | Advice: check album-level history before signing. | Treat 28 weeks as an upper bound that a few hits drive. | I would not use genre alone to pick an act. |
@@ -469,7 +469,7 @@ Strength rule for CE. Every CE move names a reason and an effect ("because X, so
 | 4 data quality and limits | CE | Each limit named exactly (selection, measurement, missing data with the 280.0 against 237.1 evidence, omitted variables, design). | Each limit has its effect on the conclusion. | The 2014 counting change fits the 195-week figure, and it stays a conjecture. | I could not test the counting change directly. |
 | 5 infographic | AN | One question, 3 graphs, 3 numbers with 95% CIs. | The message follows from the CIs. | Overlap, so no genre is reliably ahead. | OPTIONAL: none (80-word limit). |
 
-Word cost. These moves fit inside existing sentences except where noted. Estimated addition: CE clauses in the comprehension-led paragraphs about 120 words; RE clauses about 90 words. Offsets to keep the plan at or below 2,900 words: shorten the 3.1 next-steps sentence (about 15 words), cut the Table 1 bullet restatements that repeat 1.1 P2 (about 35), merge 1.3.3 P2 sentence 3 into sentence 1 (about 20), cut one of the two Why-should-you-care sentences in 2.2 if it repeats the result (about 20), and use the reserve (225) for the rest. Recount after every block (section 11, step 6).
+Word cost. These moves fit inside existing sentences, so each costs a clause. The final figures are in section 5 (2,940 words planned, 60 below the limit). Recount after every block (section 11, step 6).
 
 ## 7C. Brief compliance checklist (audit of 23 Dec 2026)
 
@@ -513,7 +513,7 @@ Not covered by anything in the folder: the Week 9 "Regression Examples 2026" PDF
 | Genre has the most signal for Max RS Rank | Chi-square p=0.033; Table 7 averages 214.8 to 283.5 | Same direction in Tables 7 and 8 | p=0.033 is the result most exposed to multiple tests; New Wave p=0.055 in the regression |
 | Wks and genre explain rank | R-squared 2.4%; Wks p=0.082; New Wave p=0.055; signs match | Predicted signs | Out-of-sample R-squared -4.3%; Section 4 limits |
 | Missing data lowered power | Imputed Wks p=0.028, New Wave p=0.0065 | Uses 679 albums | Assumes missing at random; complete cases drop to 426 |
-| Missing weeks are random | Albums with no Wks average 280.0 against 237.1; CIs do not overlap | Direction is clear and uses the module CI rule | The cause (never charted) is a conjecture; the check is mine and not yet in the Excel |
+| Missing weeks are random | Albums with no Wks average 280.0 against 237.1; CIs do not overlap | Direction is clear and uses the module CI rule | The cause (never charted) is a conjecture; the check is in Section 1 Data Cleaning A41:H45 (B45 pending) |
 | Women's albums rank worse | Mean difference 23.9 with overlapping 95% CIs; regression Woman coefficient 16.4, p=0.423 | Sign and size agree | Intervals overlap and the regression p-value is far above 0.10 |
 | Judgement | The data carry weak signals; genre has the most; the sample is selected | | |
 
@@ -533,7 +533,7 @@ Not covered by anything in the folder: the Week 9 "Regression Examples 2026" PDF
 | Average Max RS Rank by genre and gender | 214.8, 226.2, 233.5, 270.0, 283.5; man 239.0, mixed 262.4, woman 262.9 | Descriptive A33:C44 |
 | CI men and women, mean | 239.0 [226.4, 251.6] n 509; 262.9 [234.5, 291.4] n 100 | Section 2 CI |
 | CI men and women, top-half share | 53.8% [49.5, 58.2]; 48.0% [38.2, 57.8] | Section 2 CI |
-| Max RS Rank when Wks is missing or present (REQUIRED Excel add) | 280.0 [255.8, 304.1] n 113; 237.1 [225.0, 249.2] n 566; difference 42.9 [15.9, 69.8], p 0.002 | Section 1 Data Cleaning A41:H45 (helper columns Clean Data M:N) |
+| Max RS Rank when Wks is missing or present (REQUIRED Excel add) | 280.0 [255.8, 304.1] n 113; 237.1 [225.0, 249.2] n 566 | Section 1 Data Cleaning A41:H45 (helper columns Clean Data M:N) |
 | Group sizes for the t-test | Hip-Hop/Rap n 59, SD 112.3; New Wave/Indie Rock n 115, SD 55.9 | Section 2 T-test |
 | Welch test | 85.56, 57.60, diff 27.96, t 1.80, df 73.07, p 0.076 | Section 2 T-test |
 | Sensitivity (below 99th percentile 411.44) | t 1.07, df 95.31, p 0.285 | Section 2 T-test or Extras [confirm] |

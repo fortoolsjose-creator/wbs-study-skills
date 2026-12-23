@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IB1500 sección 1, guía por frase</title>
+<meta name="claude:search" content="A working page for rewriting Section 1 of a data analysis essay one sentence at a time. Each sentence card shows the planned sentence with its comprehension, analysis, critical evaluation and reflection parts colour-coded, plus phrases from two phrase banks that can be copied and counted. Two-column reference layout with a section index. Also called a phrase bank checklist or sentence-by-sentence writing guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* layout idea: sticky section index on the left, one card per essay sentence on the right, planned sentence on top, phrases below in two columns */
+:root{
+  --bg:#f3f5f8; --surface:#ffffff; --ink:#17212c; --muted:#566574; --line:#d8dfe7; --accent:#24507c;
+  --co:#1b5da6; --co-bg:#e1ecf9;
+  --an:#17714b; --an-bg:#ddf1e6;
+  --ce:#a8501a; --ce-bg:#fbe7d6;
+  --re:#6840ad; --re-bg:#eae2f7;
+  --warn:#a3261f; --warn-bg:#fbe3e0;
+  --font-ui:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-essay:'Source Serif 4',Georgia,'Times New Roman',serif;
+  --font-code:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#10161d; --surface:#18212b; --ink:#e5ebf2; --muted:#9aa8b7; --line:#2a3541; --accent:#8db8e6;
+    --co:#86b9f2; --co-bg:#1b3350;
+    --an:#72d6a3; --an-bg:#163a2a;
+    --ce:#f1a671; --ce-bg:#4a2c16;
+    --re:#bda5f0; --re-bg:#2d2350;
+    --warn:#f08c85; --warn-bg:#4a1f1c;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10161d; --surface:#18212b; --ink:#e5ebf2; --muted:#9aa8b7; --line:#2a3541; --accent:#8db8e6;
+  --co:#86b9f2; --co-bg:#1b3350;
+  --an:#72d6a3; --an-bg:#163a2a;
+  --ce:#f1a671; --ce-bg:#4a2c16;
+  --re:#bda5f0; --re-bg:#2d2350;
+  --warn:#f08c85; --warn-bg:#4a1f1c;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--font-ui)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{padding:28px 20px 8px;max-width:1180px;margin:0 auto}
+h1{font:600 26px/1.2 var(--font-ui);margin:0 0 6px;text-wrap:balance}
+.sub{margin:0;color:var(--muted);max-width:70ch}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}
+.tg{display:flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 12px;border-radius:8px;font:500 13px/1.3 var(--font-ui);cursor:pointer;text-align:left}
+.tg b{font:500 12px var(--font-code);padding:2px 6px;border-radius:4px}
+.tg[aria-pressed="false"]{opacity:.5}
+.tg[aria-pressed="false"] b{background:transparent!important;color:var(--muted)!important;box-shadow:inset 0 0 0 1px var(--line)}
+.b-CO{background:var(--co-bg);color:var(--co)}
+.b-AN{background:var(--an-bg);color:var(--an)}
+.b-CE{background:var(--ce-bg);color:var(--ce)}
+.b-RE{background:var(--re-bg);color:var(--re)}
+.rules{margin:10px 0 0;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;color:var(--muted);font-size:13.5px}
+.rules ul{margin:6px 0 0;padding-left:18px}
+.rules li{margin:2px 0}
+.wrap{display:grid;grid-template-columns:230px minmax(0,1fr);gap:24px;max-width:1180px;margin:0 auto;padding:12px 20px 60px;align-items:start}
+nav.idx{position:sticky;top:12px;display:flex;flex-direction:column;gap:4px}
+nav.idx a{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:6px;text-decoration:none;color:var(--ink);border:1px solid transparent;font-size:14px}
+nav.idx a:hover{background:var(--surface);border-color:var(--line)}
+nav.idx a span{color:var(--muted);font:500 12px var(--font-code)}
+main{min-width:0}
+h2{font:600 20px/1.25 var(--font-ui);margin:34px 0 4px;padding-top:6px;border-top:2px solid var(--line);text-wrap:balance}
+h2:first-child{margin-top:0}
+.band{margin:18px 0 8px;padding:6px 10px;background:var(--surface);border-left:3px solid var(--accent);color:var(--muted);font-size:13px;border-radius:0 6px 6px 0}
+article{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:10px 0}
+article header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:10px}
+h3{font:600 15px/1.3 var(--font-ui);margin:0}
+.chips{display:flex;gap:5px}
+.chips b{font:500 11.5px var(--font-code);padding:2px 6px;border-radius:4px}
+.req{font:600 11px var(--font-ui);letter-spacing:.04em;padding:2px 7px;border-radius:4px;background:var(--warn-bg);color:var(--warn)}
+.planned{font:400 17px/1.7 var(--font-essay);margin:0 0 8px}
+.seg{padding:1px 0;border-bottom:2px solid transparent;border-radius:2px}
+.seg i{font:500 10.5px var(--font-code);font-style:normal;padding:1px 4px;border-radius:3px;margin-right:4px;vertical-align:2px}
+.seg-CO{background:var(--co-bg);border-bottom-color:var(--co)}.seg-CO i{background:var(--co);color:var(--surface)}
+.seg-AN{background:var(--an-bg);border-bottom-color:var(--an)}.seg-AN i{background:var(--an);color:var(--surface)}
+.seg-CE{background:var(--ce-bg);border-bottom-color:var(--ce)}.seg-CE i{background:var(--ce);color:var(--surface)}
+.seg-RE{background:var(--re-bg);border-bottom-color:var(--re)}.seg-RE i{background:var(--re);color:var(--surface)}
+body[data-off~="CO"] .seg-CO,body[data-off~="AN"] .seg-AN,body[data-off~="CE"] .seg-CE,body[data-off~="RE"] .seg-RE{background:none;border-bottom-color:transparent}
+body[data-off~="CO"] .seg-CO i,body[data-off~="AN"] .seg-AN i,body[data-off~="CE"] .seg-CE i,body[data-off~="RE"] .seg-RE i{display:none}
+.meta{margin:3px 0;color:var(--muted);font-size:13.5px}
+.meta strong{color:var(--ink);font-weight:500}
+.phr{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:18px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.phr h4{margin:0 0 6px;font:600 12px var(--font-ui);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.phr h4 small{font-weight:500;letter-spacing:0;text-transform:none;margin-left:4px}
+ul.pl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+ul.pl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;align-items:start;padding:7px 9px;border:1px solid var(--line);border-radius:7px}
+.pt{grid-column:1;overflow-wrap:anywhere;user-select:text}
+.pg{font:500 11px var(--font-code);color:var(--muted);margin-left:4px;white-space:nowrap}
+.acts{grid-column:2;grid-row:1;display:flex;gap:5px}
+.acts button{font:500 12px var(--font-ui);padding:3px 8px;border-radius:5px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.acts button:hover{border-color:var(--accent)}
+.acts .use[data-n="1"]{background:var(--an-bg);color:var(--an);border-color:var(--an)}
+.acts .use[data-n="2"]{background:var(--warn-bg);color:var(--warn);border-color:var(--warn)}
+li.max{border-color:var(--warn)}
+.none{color:var(--muted);font-size:13.5px;margin:0}
+.foot{margin-top:40px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:8px;color:var(--muted);font-size:13.5px}
+.foot p{margin:4px 0}
+@media (max-width:820px){
+  .wrap{grid-template-columns:minmax(0,1fr);padding:8px 16px 50px}
+  nav.idx{position:sticky;top:0;z-index:2;flex-direction:row;overflow-x:auto;background:var(--bg);padding:8px 0;margin:0 -16px;padding-inline:16px;border-bottom:1px solid var(--line)}
+  nav.idx a{flex:0 0 auto;white-space:nowrap}
+  .top{padding:20px 16px 4px}
+  .phr{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>IB1500 sección 1, guía por frase</h1>
+  <p class="sub">Outline v3.2. La Sección 1 abre el ensayo y no hay introducción. Cada tarjeta es una frase del outline con sus partes de criterio marcadas y las frases de los dos bancos que le sirven. 40 unidades, 161 frases del Manchester y 44 de Feynman.</p>
+  <div class="legend" id="legend">
+    <button class="tg" data-tag="CO" aria-pressed="true"><b class="b-CO">CO</b>Comprehension</button>
+    <button class="tg" data-tag="AN" aria-pressed="true"><b class="b-AN">AN</b>Analysis</button>
+    <button class="tg" data-tag="CE" aria-pressed="true"><b class="b-CE">CE</b>Critical evaluation</button>
+    <button class="tg" data-tag="RE" aria-pressed="true"><b class="b-RE">RE</b>Reflection (OPTIONAL)</button>
+  </div>
+  <div class="rules">
+    Todo es OPTIONAL salvo las tarjetas marcadas REQUIRED (tus palabras).
+    <ul>
+      <li>CO: el término exacto, el número en palabras simples y por qué el método encaja con el dato. AN: afirmación, número, razón y enlace. CE: una fortaleza o debilidad con su efecto. RE: una cláusula tuya, verdadera, de 8 palabras o menos.</li>
+      <li>Toca un interruptor de arriba para ver u ocultar el color de ese criterio. Toca <b>Copiar</b> para llevar la frase al portapapeles. El botón <b>usada</b> cuenta cuántas veces la usas en el ensayo (máximo 2).</li>
+      <li>X, Y en una frase del banco son tu variable. En Feynman cambia "we" por "I". Páginas: M es la página impresa del Manchester (la del PDF es +1) y F es la página del PDF de Feynman (la impresa es esa menos 13).</li>
+    </ul>
+  </div>
+</div>
+<div class="wrap">
+  <nav class="idx" id="idx" aria-label="Secciones"></nav>
+  <main id="main"></main>
+</div>
+<div class="wrap" style="padding-top:0">
+  <div></div>
+  <div class="foot">
+    <p><strong>Verificación.</strong> Cada frase salió del banco por búsqueda automática y ninguna está escrita a mano. Se comprobaron 205 frases contra el texto de los dos PDF en la página indicada: 203 por búsqueda de texto y 2 a mano, porque el PDF parte las filas de tabla en columnas. Ninguna frase se usa más de dos veces en la guía.</p>
+    <p>Sin verificar: las cifras de las frases planeadas vienen del outline v3.2 y de tu Excel. Confírmalas contra tus tablas finales.</p>
+    <p>Skills invocadas para esta página: ninguna.</p>
+    <p>Esta página incluye frases del Manchester Academic Phrasebank para tu uso personal. No compartas el enlace.</p>
+  </div>
+</div>
+<script>
+const DATA={"groups": [["1.1", "1.1 Data description"], ["1.2", "1.2 Data cleaning"], ["1.3.1", "1.3.1 Continuous variables"], ["1.3.2", "1.3.2 Discrete variables"], ["1.3.3", "1.3.3 Relationships between variables"]], "units": [{"id": "1.1 P1 S1", "g": "1.1", "head": "1.1 Data description. P1 (about 70 words). Lead criterion: CO", "tags": ["CO"], "planned": "{CO} The data cover the albums on Rolling Stone's lists of the 500 greatest albums from 2003, 2012 and 2020. [fn1]", "toolkit": "CO2 (adapted)", "extra": "", "req": false, "M": [{"t": "This paper uses archival data from X to study …", "p": 19}, {"t": "The research data in this thesis is drawn from four main sources: ...", "p": 19}, {"t": "Of the initial cohort of 123 students, 66 were female and 57 male.", "p": 33}], "F": [{"t": "Accordingly, we begin with a review of", "p": 14}, {"t": "First, we consider in detail", "p": 14}]}, {"id": "1.1 P1 S2", "g": "1.1", "head": null, "tags": ["CO", "CE"], "planned": "{CO} Dalla Riva and Daniels compiled the dataset and the module team altered it, {CE} so the data are secondary and observational.", "toolkit": "", "extra": "Cláusula CE OPTIONAL si hay palabras: los datos muestran quién está en las listas y no dicen por qué están ahí.", "req": false, "M": [{"t": "According to Smith (2002), ...", "p": 65}, {"t": "In observational studies, there is a potential for bias from …", "p": 37}, {"t": "might be biased because of …", "p": 66}, {"t": "this method does involve potential measurement error.", "p": 59}], "F": []}, {"id": "1.1 P1 S3", "g": "1.1", "head": null, "tags": ["CO"], "planned": "{CO} Each row is one album, and I use five variables (Table 1).", "toolkit": "CO2 \"In this dataset, each row is one album.\"", "extra": "", "req": false, "M": [{"t": "There are two main types of X: Xi and Xii.", "p": 69}, {"t": "X can be categorised into Xi, Xii and Xiii.", "p": 69}, {"t": "This topic can best be treated under three headings: X, Y and Z.", "p": 71}, {"t": "It can be seen from the data in Table 1 that", "p": 39}, {"t": "Table 1 compares the summary statistics for ...", "p": 38}], "F": []}, {"id": "1.1 P1 S4 (student slot, REQUIRED in your own words)", "g": "1.1", "head": null, "tags": ["RE", "AN"], "planned": "{RE} I chose them because they give two continuous variables, two categorical variables and one rank to explain, {AN} which lets me use every method of the module.", "toolkit": "", "extra": "Es solo un borrador. Escribe tu propia razón, verdadera.", "req": true, "M": [{"t": "The semi-structured approach was chosen because ...", "p": 32}, {"t": "It was decided that the best method to adopt for this investigation was to ...", "p": 32}, {"t": "A quantitative approach was employed since ...", "p": 32}, {"t": "For the purpose of analysis, two segments were extracted from each ...", "p": 35}], "F": [{"t": "We try to make as restrictive hypotheses as possible; in that way we make the maximum of predictions", "p": 71}, {"t": "For this reason we shall also", "p": 171}]}, {"id": "1.1 P2 Wks bullet", "g": "1.1", "head": null, "tags": ["CO", "CE", "AN"], "planned": "{CO} Wks on Billboard: weeks on the Billboard 200, a US sales chart. {CE} The count depends on the US market, and Billboard changed its method in December 2014. [fn3] {AN} (used in Sections 2.2 and 3)", "toolkit": "", "extra": "Viñetas del párrafo P2, una por variable. Cada una dice qué mide, si lo mide bien y un límite.", "req": false, "M": [{"t": "The term X refers to ...", "p": 76}, {"t": "are only valid for …", "p": 66}, {"t": "are limited to …", "p": 66}, {"t": "this method does involve potential measurement error.", "p": 59}], "F": [{"t": "There is just one complication, however", "p": 101}]}, {"id": "1.1 P2 Age bullet", "g": "1.1", "head": null, "tags": ["CO", "CE"], "planned": "{CO} Age: the artist's age when the album came out. {CE} Bands have one value that hides the age spread between members.", "toolkit": "AN3 \"For example, Age gives one value to a whole band.\" and AN5 \"In contrast to Wks, Age has one value per band.\"", "extra": "", "req": false, "M": [{"t": "are not a true representation of …", "p": 66}, {"t": "do not represent the …", "p": 66}, {"t": "This is evident in the case of ...", "p": 85}, {"t": "X illustrates this point clearly.", "p": 85}], "F": [{"t": "Consider, for instance, the scattering of", "p": 160}, {"t": "As an example, consider", "p": 84}]}, {"id": "1.1 P2 Album Genre bullet", "g": "1.1", "head": null, "tags": ["CO", "CE", "AN"], "planned": "{CO} Album Genre: one category per album, five groups. {CE} The categories were assigned by someone, so boundaries are a judgement. {AN} (used in Section 2.3)", "toolkit": "", "extra": "", "req": false, "M": [{"t": "X can be classified into Xi and Xii.", "p": 69}, {"t": "It has become commonplace to distinguish ‘Xi’ from ‘Xii’ forms of X.", "p": 69}, {"t": "This system of classification + is somewhat arbitrary.", "p": 71}, {"t": "This system of classification + can be problematic.", "p": 71}], "F": []}, {"id": "1.1 P2 Artist Gender bullet", "g": "1.1", "head": null, "tags": ["CO", "AN"], "planned": "{CO} Artist Gender: man, woman or mixed. It describes the credited artist. {AN} (used in Section 2.1)", "toolkit": "", "extra": "", "req": false, "M": [{"t": "The term X will be used solely when referring to ...", "p": 76}, {"t": "In this essay, the term X will be used in its broadest sense to refer to all ...", "p": 76}, {"t": "In this article, the abbreviation XYZ will be used to refer to ...", "p": 21}, {"t": "The term X has come to be used to refer to ...", "p": 76}], "F": []}, {"id": "1.1 P2 Max RS Rank bullet", "g": "1.1", "head": null, "tags": ["CO", "CE", "RE"], "planned": "{CO} Max RS Rank: the best rank the album reached on any of the three lists; 1 is best and 500 is last. {CE} An album gets three chances, so the best rank tends to be a better number than a typical single-list rank. {RE} (OPTIONAL) I cannot rebuild the three single-list ranks, because the file holds only the best.", "toolkit": "CO1 \"In other words, a lower Max RS Rank number is a better rank.\"", "extra": "", "req": false, "M": [{"t": "Roman slaves probably had a lower than average life expectancy.", "p": 79}, {"t": "A note of caution is due here since …", "p": 46}, {"t": "are an artefact of our experimental design.", "p": 66}, {"t": "merely reflect a selection effect.", "p": 66}], "F": [{"t": "because of our inability to analyze", "p": 71}, {"t": "We are unable to calculate the moment and thus cannot use the beautifully precise measurement as a test of our theories", "p": 54}]}, {"id": "1.1 P3 S1", "g": "1.1", "head": "1.1 P3 (about 75 words). Population and special features. Lead criterion: CE", "tags": ["CE", "CO"], "planned": "{CO} The population is albums that critics judged to be among the best, {CE} so every album is already a success in one sense.", "toolkit": "", "extra": "", "req": false, "M": [{"t": "The subjects were selected on the basis of a degree of homogeneity of their ...", "p": 34}, {"t": "The area of study was chosen for its relatively small ...", "p": 34}, {"t": "Only children aged between 10 and 15 years were included in the study.", "p": 33}, {"t": "Selection bias is another potential concern because ...", "p": 59}], "F": [{"t": "The only difficulty is that", "p": 171}]}, {"id": "1.1 P3 S2", "g": "1.1", "head": null, "tags": ["CO", "CE"], "planned": "{CO} Each list used different voters, and the 2020 list was rebuilt from more than 300 ballots. [fn2] {CE} (the 2003 and 2020 polls differ)", "toolkit": "CE4 \"This is consistent with the 2020 rebuild described by Rolling Stone.\" only if fn2 states it", "extra": "", "req": false, "M": [{"t": "X differs from Y in a number of important ways.", "p": 72}, {"t": "Jones (2013) found dramatic differences in the rate of decline of X between Y and Z.", "p": 72}, {"t": "This interpretation differs from that of Smith and Jones (2004) who argue that ...", "p": 73}, {"t": "Primary inclusion criteria for the X participants were …", "p": 34}], "F": [{"t": "The next proposal was made by", "p": 170}]}, {"id": "1.1 P3 S3", "g": "1.1", "head": null, "tags": ["AN", "CE"], "planned": "{AN} So Max RS Rank combines three differently built rankings.", "toolkit": "", "extra": "", "req": false, "M": [{"t": "In general, therefore, it seems that ...", "p": 46}, {"t": "It can thus be suggested that ...", "p": 46}, {"t": "It can therefore be assumed that the ...", "p": 47}, {"t": "There are a number of important differences between X and Y.", "p": 72}], "F": [{"t": "Consequently it represents", "p": 131}]}, {"id": "1.1 P3 S4", "g": "1.1", "head": null, "tags": ["AN", "RE"], "planned": "{AN} My results apply to albums on these lists, {RE} and I do not extend them to all albums.", "toolkit": "AN6 \"As a result, my results apply to albums on these lists.\"", "extra": "", "req": false, "M": [{"t": "These findings cannot be extrapolated to all patients.", "p": 46}, {"t": "might not be applicable to other groups …", "p": 66}, {"t": "It is beyond the scope of this study to examine the ...", "p": 20}, {"t": "A full discussion of X lies beyond the scope of this study.", "p": 20}], "F": [{"t": "We shall concentrate on the ideas themselves", "p": 42}, {"t": "Furthermore, we can only describe how things seem at present", "p": 42}]}, {"id": "1.2 P1 S1", "g": "1.2", "head": "1.2 Data cleaning. P1 (about 55 words). Lead criterion: CO. Tables 2 and 3", "tags": ["CO", "AN"], "planned": "{CO} The raw file has 697 observations and the cleaned file has 686, a loss of 11 (1.58%) (Table 2). [Excel A1:C2]", "toolkit": "AN2 \"According to Table 2,...\"", "extra": "", "req": false, "M": [{"t": "The initial sample consisted of 200 students, 75 of whom belonged to minority groups.", "p": 33}, {"t": "Five individuals were excluded from the study on the basis of ...", "p": 34}, {"t": "The response rate was 60% at six months and 56% at 12 months.", "p": 79}, {"t": "It can be seen from the data in Table 1 that", "p": 39}], "F": [{"t": "We obtain the results given in Table", "p": 34}, {"t": "We find there are", "p": 38}]}, {"id": "1.2 P1 S2", "g": "1.2", "head": null, "tags": ["CO", "RE"], "planned": "{CO} I found 8 identical duplicate rows and removed them. Three IDs had conflicting values (First Take, Tapestry, That's the Way of the World), and for each {RE} I kept the row with more recorded values. [Excel Section 1 Data Cleaning E14 and A22:A28]", "toolkit": "", "extra": "Las dos decisiones en primera persona (\"I found ... removed\", \"I kept\") ya son el movimiento RE. No hace falta otra cláusula.", "req": false, "M": [{"t": "To control for bias, measurements were carried out by another person.", "p": 35}, {"t": "To rule out the possibility that X, the participants were ...", "p": 35}, {"t": "Publications were only included in the analysis if .…", "p": 34}, {"t": "Injection solutions were coded by a colleague to reduce experimenter bias.", "p": 34}], "F": [{"t": "For this reason we shall also", "p": 171}, {"t": "Let us suppose that", "p": 58}]}, {"id": "1.2 P1 bullets (maximum four, one line each)", "g": "1.2", "head": null, "tags": ["CO", "AN", "CE"], "planned": "{AN} duplicates removed (effect on n); the impossible Max RS Rank of 0 set to blank; two misspelt categories recoded (Soul/Blues/Jaz, Mxed); {CE} outliers above the 99th percentile kept because they are valid values, they pull means up, so Section 2.2 tests the effect (Table 3).", "toolkit": "AN6 \"As a result, each analysis uses the albums that have the values it needs.\"", "extra": "", "req": false, "M": [{"t": "The data were normalised using ...", "p": 34}, {"t": "Descriptive data were generated for all variables.", "p": 34}, {"t": "could be a statistical anomaly", "p": 66}, {"t": "To see if the two methods gave the same measurement, the data was plotted and ...", "p": 35}], "F": []}, {"id": "1.2 P1 student slot (REQUIRED, your own words, true facts only)", "g": "1.2", "head": null, "tags": ["RE", "CE"], "planned": "{RE} What I saw when I checked the raw data, for example the odd Release Year values (earliest 1884, latest 2063; Release Year is outside the variables used in the essay).", "toolkit": "", "extra": "Escribe una frase verdadera de lo que viste. Bórrala si no lo viste.", "req": true, "M": [{"t": "What is surprising is that ...", "p": 44}, {"t": "One unanticipated finding was that ...", "p": 44}, {"t": "The most surprising aspect of the data is in the ...", "p": 40}], "F": [{"t": "However, we have left out", "p": 158}]}, {"id": "1.2 P2 S1", "g": "1.2", "head": "1.2 P2 Missing data (about 75 words). Lead criterion: CE", "tags": ["CO"], "planned": "{CO} Table 3 shows the missing values by variable before cleaning (Wks 114, Age 4, Album Genre 164, Artist Gender 11, Max RS Rank 7) and after cleaning (114, 4, 161, 10, 7). The essay quotes the after-cleaning counts, because they match the samples used in the analyses (n 572, 682, 525, 676, 679).", "toolkit": "AN7 \"This builds on Table 3.\"", "extra": "", "req": false, "M": [{"t": "It is apparent from this table that very few ...", "p": 39}, {"t": "From the data in Figure 9, it is apparent that the length of time left between ...", "p": 39}, {"t": "Less than a third of those who responded (32%) indicated that ...", "p": 79}, {"t": "As shown in Figure 1,", "p": 39}], "F": [{"t": "The corresponding probabilities are", "p": 166}]}, {"id": "1.2 P2 S2", "g": "1.2", "head": null, "tags": ["CO", "AN", "RE"], "planned": "{CO} I left missing values blank, {AN} so each analysis uses the albums that have the values it needs.", "toolkit": "", "extra": "", "req": false, "M": [{"t": "For the purpose of analysis, two segments were extracted from each ...", "p": 35}, {"t": "The small size of the dataset meant that it was not possible to ...", "p": 37}, {"t": "Many of the distributions were not normal so non-parametric signed rank tests were run.", "p": 32}], "F": [{"t": "Since V,Av = 0, it follows that", "p": 106}]}, {"id": "1.2 P2 S3", "g": "1.2", "head": null, "tags": ["AN"], "planned": "{AN} The regression needs all six columns, so it keeps 426 of 686 albums (62%). (links to Section 3, thread idea 4)", "toolkit": "", "extra": "", "req": false, "M": [{"t": "Of the 148 patients who completed the questionnaire, just over half indicated that ...", "p": 79}, {"t": "Regression analysis was used to predict the ...", "p": 38}, {"t": "Nearly half of the respondents (48%) agreed that ...", "p": 79}], "F": [{"t": "We discuss this further in the next lecture", "p": 17}, {"t": "Later we shall find rules for calculating", "p": 14}]}, {"id": "1.2 P2 S4 (strongest CE point of Section 1)", "g": "1.2", "head": null, "tags": ["CE", "AN", "RE"], "planned": "{CE} Albums with no Wks average a Max RS Rank of 280.0 (95%CI [255.8, 304.1], n 113) and albums with Wks average 237.1 (95%CI [225.0, 249.2], n 566). {AN} The intervals do not overlap, so the gap is not sampling error, and the missing weeks follow a pattern. {CE} A possible reason is that these albums never entered the Billboard 200 (conjecture, the file does not say). So complete cases leave out lower-ranked albums, {AN} and Section 3 tests how much it matters. [Excel Section 1 Data Cleaning A41:H45, B45 pending]", "toolkit": "AN1 \"One possible explanation is that albums with missing weeks differ from the rest, and Section 3 tests this.\"", "extra": "Es el punto CE más fuerte de la Sección 1. Borra la frase si el Excel no la sostiene.", "req": false, "M": [{"t": "A possible explanation for this might be that ...", "p": 45}, {"t": "It is difficult to explain this result, but it might be related to ...", "p": 45}, {"t": "The possible interference of X cannot be ruled out ...", "p": 66}, {"t": "may have been skewed by …", "p": 66}, {"t": "Another source of uncertainty is …", "p": 46}, {"t": "The present study raises the possibility that ...", "p": 47}], "F": [{"t": "but we cannot be sure, for we cannot really calculate these processes", "p": 75}, {"t": "We must wait for more precise data to see if this is true", "p": 74}]}, {"id": "1.3.1 opening sentence (brief NB on whole numbers)", "g": "1.3.1", "head": "1.3.1 Continuous variables (215 words). Table 4, Figures 1a to 1c. Lead criterion: CO", "tags": ["CO", "CE", "RE"], "planned": "{CO} Wks (a count of weeks), Age (whole years) and Max RS Rank (a rank) are whole numbers, and {RE} I treat all three as continuous in every table, test and the regression. {AN} Treating them as categories would give hundreds of groups. {CE} The cost is that each is bounded (Wks starts at 1, Max RS Rank runs from 1 to 500).", "toolkit": "", "extra": "", "req": false, "M": [{"t": "One advantage of the X analysis is that it avoids the problem of ...", "p": 32}, {"t": "A major advantage of X is that …", "p": 32}, {"t": "Perhaps the most serious disadvantage of this method is that ...", "p": 59}, {"t": "One major drawback of this approach is that ...", "p": 59}], "F": [{"t": "we assume that we have", "p": 24}, {"t": "The only difficulty is that", "p": 171}]}, {"id": "1.3.1 Wks S1", "g": "1.3.1", "head": null, "tags": ["CO", "AN"], "planned": "{CO} The mean (64.27) is above the median (44.5), {AN} so the distribution is skewed to the right (Figure 1a).", "toolkit": "AN2 \"According to Table 4,...\"", "extra": "Datos: Wks (n 572; mean 64.27, median 44.5, mode 19, SD 75.14, Q1 20.25, Q3 81, min 1, max 741).", "req": false, "M": [{"t": "The mean score for X was ...", "p": 39}, {"t": "The mean age of Xs with coronary atherosclerosis was 48.3 ± 6.3 years.", "p": 79}, {"t": "As shown in Figure 1,", "p": 39}, {"t": "In Fig.10 there is a clear trend of decreasing ...", "p": 39}], "F": [{"t": "Physically, this means that", "p": 151}]}, {"id": "1.3.1 Wks S2", "g": "1.3.1", "head": null, "tags": ["CO", "AN"], "planned": "{CO} The median is the better typical value, and half of the albums spent between 20 and 81 weeks on the chart.", "toolkit": "CO1 \"In other words, half of the albums fall between 20 and 81 weeks.\"", "extra": "", "req": false, "M": [{"t": "Approximately half of those surveyed did not comment on ...", "p": 79}, {"t": "The respondents had practised for an average of 15 years (range 6 to 35 years).", "p": 80}, {"t": "The participants were aged 19 to 25 and were from both rural and urban backgrounds.", "p": 80}, {"t": "70% of those who were interviewed indicated that ...", "p": 79}], "F": [{"t": "In other words, all the theories ... would give equivalent results", "p": 66}]}, {"id": "1.3.1 Wks S3", "g": "1.3.1", "head": null, "tags": ["CO", "CE"], "planned": "{CO} The shape resembles a Poisson distribution, {CE} but the SD of 75 is far above the 8 weeks that a Poisson with mean 64 gives, so the data are more spread out.", "toolkit": "", "extra": "", "req": false, "M": [{"t": "The effects of X on human health are similar to those of Y.", "p": 72}, {"t": "A descriptive case study differs from an exploratory study in that it uses …", "p": 72}, {"t": "Women tend to have greater/less verbal fluency than men.", "p": 73}, {"t": "do not represent the …", "p": 66}], "F": [{"t": "Because 1/137 is a small number we say", "p": 44}]}, {"id": "1.3.1 Wks S4", "g": "1.3.1", "head": null, "tags": ["AN", "RE"], "planned": "{AN} A few albums stay for years (maximum 741 weeks). {RE} (OPTIONAL) I check this tail before I trust a mean.", "toolkit": "AN3 \"For example, ...\"", "extra": "", "req": false, "M": [{"t": "Most estimates of X range from 200.000 to 700.000 and, in some cases, up to a million or more.", "p": 80}, {"t": "The peak age for committing a crime is 18.", "p": 78}, {"t": "This is evident in the case of ...", "p": 85}, {"t": "X is a good illustration of ...", "p": 85}], "F": [{"t": "Consider, for instance, the scattering of", "p": 160}, {"t": "To take an example of the kind of problem involved, consider", "p": 53}]}, {"id": "1.3.1 Age S1", "g": "1.3.1", "head": null, "tags": ["CO", "AN", "RE"], "planned": "{CO} The mean (29.66) is above the median (27), and the histogram has a long right tail up to 88, {AN} so the median is the better typical value (Figure 1b). {RE} (OPTIONAL) I report the median as the typical value.", "toolkit": "", "extra": "Datos: Age (n 682; mean 29.66, median 27, SD 9.36, Q1 24, Q3 31, min 17, max 88; confirma contra la Tabla 4).", "req": false, "M": [{"t": "The mean age of Xs with coronary atherosclerosis was 48.3 ± 6.3 years.", "p": 79}, {"t": "Mean estimated age at death was 38.1 ± 12.0 years (ranging from 10 to 60+ years)", "p": 79}, {"t": "The peak age for committing a crime is 18.", "p": 78}, {"t": "From the chart, it can be seen that by far the greatest demand is for ...", "p": 39}], "F": []}, {"id": "1.3.1 Age S2", "g": "1.3.1", "head": null, "tags": ["CO", "AN", "CE"], "planned": "{CO} The central 50% lies between 24 and 31 years, {AN} so a typical artist is in their mid-twenties at release. {CO} The shape resembles a Poisson distribution with a long tail (SD 9.4 against 5.4 for a Poisson with mean 29.66). {CE} Blues and country artists make the tail (conjecture from the 99th percentile check). {CE} (7B: bands have one Age, so the spread among members is invisible).", "toolkit": "", "extra": "", "req": false, "M": [{"t": "The participants were aged 19 to 25 and were from both rural and urban backgrounds.", "p": 80}, {"t": "A possible explanation", "p": 66}, {"t": "Another possible explanation for this is that ...", "p": 45}, {"t": "It may be", "p": 65}], "F": [{"t": "This is as far as we have been able to proceed", "p": 74}]}, {"id": "1.3.1 Max RS Rank S1", "g": "1.3.1", "head": null, "tags": ["CO"], "planned": "{CO} The histogram is roughly flat, as a uniform distribution on 1 to 500 would be (expected mean 250.5) (Figure 1c).", "toolkit": "AN5 \"In contrast to Wks, Max RS Rank is roughly flat.\"", "extra": "Cláusulas 7B OPTIONAL. CE: the best-of-three rule shifts ranks towards the top, so a flat shape is partly a product of the rule. RE: I note this before I read any group average. Datos: Max RS Rank (n 679; mean 244.25).", "req": false, "M": [{"t": "These results are similar to those reported by (Smith et al. 1999).", "p": 72}, {"t": "There was no observed difference in the number of …", "p": 40}, {"t": "No difference greater than X was observed.", "p": 40}], "F": [{"t": "The measurements agree with the spectrum corresponding to", "p": 179}, {"t": "the present results are just consistent with it", "p": 74}]}, {"id": "1.3.1 Max RS Rank S2", "g": "1.3.1", "head": null, "tags": ["CO", "AN"], "planned": "{CO} Lower numbers are better ranks, {AN} so the mean of 244 is a slightly better rank than the middle of the scale.", "toolkit": "", "extra": "", "req": false, "M": [{"t": "Roman slaves probably had a much lower than average life expectancy.", "p": 80}, {"t": "Women tend to perform better/worse than men on tests of perceptual speed.", "p": 73}, {"t": "In the trial, women made fewer errors than men.", "p": 73}], "F": []}, {"id": "1.3.1 Max RS Rank S3 (link sentence)", "g": "1.3.1", "head": null, "tags": ["AN", "RE"], "planned": "{AN} Only Wks has a long tail, so Section 2 checks it before trusting a mean.", "toolkit": "", "extra": "", "req": false, "M": [{"t": "Before proceeding to examine X, it will be necessary to ...", "p": 87}, {"t": "In the section that follows, it will be argued that ...", "p": 88}, {"t": "These analytical procedures and the results obtained from them are described in the next chapter.", "p": 88}, {"t": "The problem of X is discussed in the following section.", "p": 88}], "F": [{"t": "Before we proceed further with this discussion we must consider", "p": 108}, {"t": "Now we must consider", "p": 15}]}, {"id": "1.3.2 S1", "g": "1.3.2", "head": "1.3.2 Discrete variables (130 words). Table 5, Figures 2a and 2b. Lead criterion: CO", "tags": ["CO", "AN"], "planned": "{CO} Soul/Blues/Jazz is the largest group, and Hip-Hop/Rap and Other are the smallest.", "toolkit": "AN2 \"According to Table 5,...\"", "extra": "Datos: Genre (525 albums con género, confirma el total): Soul/Blues/Jazz 176 (33.5%), New Wave/Indie Rock 144 (27.4%), Country/Rock n' Roll 86 (16.4%), Hip-Hop/Rap 61 (11.6%), Other 58 (11.0%). Confirma orden y porcentajes contra la Tabla 5.", "req": false, "M": [{"t": "Singapore has the highest proportion of millionaire households.", "p": 80}, {"t": "East Anglia had the lowest proportion of lone parents at only 14 per cent.", "p": 80}, {"t": "Less than a third of those who responded (32%) indicated that ...", "p": 79}, {"t": "the proportion of different categories of ...", "p": 38}], "F": []}, {"id": "1.3.2 S2", "g": "1.3.2", "head": null, "tags": ["CE", "AN"], "planned": "{CE} The two smallest groups are small for later tests, {AN} which Section 2.3 checks. (thread idea 3)", "toolkit": "AN6 \"As a result, tests on these groups need counts of about 20 or more.\"", "extra": "", "req": false, "M": [{"t": "The small size of the dataset meant that it was not possible to ...", "p": 37}, {"t": "However, with a small sample size, caution must be applied, as the findings might not be …", "p": 46}, {"t": "The problem of X is discussed in the following section.", "p": 88}, {"t": "This raises questions about X which will be discussed in the next chapter.", "p": 88}], "F": [{"t": "We discuss now the analogue of this problem in", "p": 153}]}, {"id": "1.3.2 S3", "g": "1.3.2", "head": null, "tags": ["CO", "CE", "AN"], "planned": "{CO} Women are one album in seven. {CE} The lists show who got recorded and canonised, {AN} which Section 2.1 uses.", "toolkit": "", "extra": "Datos: Gender (676 albums con género): man 513 (75.9%), woman 100 (14.8%), mixed 63 (9.3%). Movimiento CE de 7B: es selección hecha por los críticos y dice poco del gusto de los oyentes. RE OPTIONAL: I keep Other and Hip-Hop/Rap as groups even though they are the smallest.", "req": false, "M": [{"t": "The proportion of live births outside marriage reached one in ten in 1945.", "p": 80}, {"t": "are not a true representation of …", "p": 66}, {"t": "Selection bias is another potential concern because ...", "p": 59}], "F": [{"t": "This is uncomfortable because", "p": 75}]}, {"id": "1.3.2 mode sentence", "g": "1.3.2", "head": null, "tags": ["CO"], "planned": "{CO} The mode is the most common category (Soul/Blues/Jazz for genre; man for gender).", "toolkit": "", "extra": "", "req": false, "M": [{"t": "In this paper, the term that will be used to describe this phenomenon is X.", "p": 76}, {"t": "Throughout this paper, the term X will refer to ...", "p": 21}, {"t": "The term X is generally understood to mean ...", "p": 76}], "F": []}, {"id": "1.3.3 P1 each correlation (three sentences, Figures 3a to 3c)", "g": "1.3.3", "head": "1.3.3 Relationships between variables (175 words). Tables 6 and 7, Figures 3a to 3c and 4a and 4b. P1 correlations (about 80 words). Lead criterion: AN", "tags": ["AN", "CO"], "planned": "{CO} Albums with more weeks on the chart have slightly better ranks (r = -0.10), which shares about 1% of the variation (Figure 3a). {AN} Reason (label as conjecture): albums that stay on the chart for years meet more critics. Same shape for Rank and Age (r=0.06, shares 0.4%, Figure 3b) and Wks and Age (r=-0.08, shares 0.6%, Figure 3c).", "toolkit": "AN2 \"According to Table 6,...\" and AN5 \"Similarly, Age has a negligible link with Max RS Rank (r = 0.06).\"", "extra": "Razón Age y Rank (conjecture): los críticos juzgan el álbum, así que la edad del artista al lanzarlo no tiene una vía directa al rank. Razón Wks y Age (conjecture): artistas mayores sacaron álbumes antes de 2014, cuando las listas contaban menos semanas (fn3, misma conjecture que la Sección 4).", "req": false, "M": [{"t": "A positive correlation was found between X and Y.", "p": 39}, {"t": "This suggests a weak link may exist between X and Y.", "p": 83}, {"t": "The value of X suggests that a weak link may exist between ...", "p": 46}, {"t": "The correlation between X and Y was tested using …", "p": 38}, {"t": "The results, as shown in Table 1, indicate that ...", "p": 39}], "F": [{"t": "Very roughly,", "p": 160}]}, {"id": "1.3.3 P1 reasons (conjecture labels)", "g": "1.3.3", "head": null, "tags": ["AN", "CE"], "planned": "{AN} Reason for each pair or for its absence, labelled as conjecture. {CE} Correlation gives no cause, and Pearson r moves with a few long chart runs. {RE} (OPTIONAL) I read r of -0.10 as weak and expect a weak model.", "toolkit": "AN1 \"One possible explanation is that a long chart run puts an album in front of more critics.\"", "extra": "", "req": false, "M": [{"t": "One reason why Xs have declined is that ...", "p": 81}, {"t": "X is only one of many factors that help to determine the quality of …", "p": 83}, {"t": "The observed correlation between X and Y might be explained in this way: ...", "p": 45}, {"t": "These factors may explain the relatively good correlation between X and Y.", "p": 45}, {"t": "It is not yet clear whether X is made worse by Y.", "p": 83}, {"t": "These results therefore need to be interpreted with caution.", "p": 46}], "F": [{"t": "but that is far from determining them completely", "p": 64}]}, {"id": "1.3.3 P2 genre and gender averages (Table 7, Figures 4a and 4b)", "g": "1.3.3", "head": "1.3.3 P2 Averages (about 95 words). Lead criterion: AN", "tags": ["AN", "CO"], "planned": "{CO} Genre averages of Max RS Rank (lower is better): Hip-Hop/Rap 214.8, Country/Rock n' Roll 226.2, Soul/Blues/Jazz 233.5, New Wave/Indie Rock 270.0, Other 283.5. Gender: man 239.0, mixed 262.4, woman 262.9. {AN} The genre gap is larger than the gender gap, which sets up Section 2.1 and Section 3.", "toolkit": "AN5 \"In contrast to the genre gap, the gender gap is small.\"", "extra": "", "req": false, "M": [{"t": "Jones (2013) found dramatic differences in the rate of decline of X between Y and Z.", "p": 72}, {"t": "There are a number of important differences between X and Y.", "p": 72}, {"t": "In contrast to earlier findings, however, no evidence of X was detected.", "p": 72}, {"t": "In the trial, women made fewer errors than men.", "p": 73}, {"t": "Further, men are more/less accurate in tests of target-directed motor skills.", "p": 73}], "F": []}, {"id": "1.3.3 P2 reason and limit", "g": "1.3.3", "head": null, "tags": ["CE", "AN"], "planned": "{AN} Reason (conjecture): the best-of-three rule and the 2020 rebuild gave Hip-Hop/Rap more chances (fn2). {CE} These averages come from groups of 58 to 509 albums and carry no intervals yet, so a gap can be noise, {AN} and Section 2.1 tests the gender gap.", "toolkit": "", "extra": "", "req": false, "M": [{"t": "These data must be interpreted with caution because ...", "p": 46}, {"t": "These findings may be somewhat limited by …", "p": 46}, {"t": "It is possible that these results were influenced by the lack of …", "p": 66}, {"t": "These results therefore need to be interpreted with caution.", "p": 68}, {"t": "In the section that follows, it will be argued that ...", "p": 88}], "F": [{"t": "Unfortunately critical tests of this hypothesis have not yet been found", "p": 66}, {"t": "There is trouble, because", "p": 123}]}, {"id": "1.3.3 P2 closing sentence", "g": "1.3.3", "head": null, "tags": ["AN", "RE"], "planned": "{AN} No pair of variables has a strong link, so the regression starts from weak signals. {RE} Table 7 also shows the genre pattern that the later hypotheses use (said again in Section 3: I saw Table 7 before I wrote hypotheses 4 and 5).", "toolkit": "AN8 \"Taken together, these tables give weak signals for the regression.\" (twice at most in the essay)", "extra": "", "req": false, "M": [{"t": "Taken together, these results suggest that there is an association between ...", "p": 42}, {"t": "In summary, these results show that ...", "p": 42}, {"t": "From the previous discussion, it can be seen that ...", "p": 88}, {"t": "As explained earlier, ...", "p": 87}, {"t": "Having defined what is meant by X, I will now move on to discuss ...", "p": 87}], "F": [{"t": "At this point it would be well to summarize", "p": 78}]}]};
+const KEY='ib1500-s1-guide-v1';
+let state={off:[],used:{}};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const keyOf=t=>t.toLowerCase();
+function planned(t){
+  const parts=t.split(/\{(CO|AN|CE|RE)\}/);
+  let out=esc(parts[0]);
+  for(let i=1;i<parts.length;i+=2){
+    out+='<span class="seg seg-'+parts[i]+'"><i>'+parts[i]+'</i>'+esc(parts[i+1]).trim()+' </span>';
+  }
+  return out;
+}
+function phraseList(title,list,src){
+  if(!list.length) return '<section><h4>'+title+'</h4><p class="none">Sin frase que encaje en esta unidad.</p></section>';
+  return '<section><h4>'+title+' <small>OPTIONAL</small></h4><ul class="pl">'+list.map(p=>{
+    const k=keyOf(p.t);
+    return '<li data-k="'+esc(k)+'"><span class="pt">'+esc(p.t)+'<span class="pg">'+src+' p'+p.p+'</span></span><span class="acts"><button class="copy" type="button">Copiar</button><button class="use" type="button" data-n="0">usada 0/2</button></span></li>';
+  }).join('')+'</ul></section>';
+}
+function render(){
+  const nav=document.getElementById('idx'),main=document.getElementById('main');
+  let navh='',h='';
+  DATA.groups.forEach((g,gi)=>{
+    const us=DATA.units.filter(u=>u.g===g[0]);
+    navh+='<a href="#g-'+gi+'" data-go="g-'+gi+'">'+esc(g[1])+'<span>'+us.length+'</span></a>';
+    h+='<h2 id="g-'+gi+'">'+esc(g[1])+'</h2>';
+    us.forEach(u=>{
+      if(u.head && u.head.indexOf(g[1])!==0) h+='<div class="band">'+esc(u.head)+'</div>';
+      else if(u.head) h+='<div class="band">'+esc(u.head)+'</div>';
+      h+='<article><header><h3>'+esc(u.id)+'</h3><span class="chips">'+u.tags.map(t=>'<b class="b-'+t+'">'+t+'</b>').join('')+'</span>'+(u.req?'<span class="req">REQUIRED</span>':'')+'</header>';
+      h+='<p class="planned">'+planned(u.planned)+'</p>';
+      if(u.toolkit) h+='<p class="meta"><strong>Toolkit.</strong> '+esc(u.toolkit)+'</p>';
+      if(u.extra) h+='<p class="meta"><strong>Nota.</strong> '+esc(u.extra)+'</p>';
+      h+='<div class="phr">'+phraseList('Manchester',u.M,'M')+phraseList('Feynman',u.F,'F')+'</div></article>';
+    });
+  });
+  nav.innerHTML=navh;main.innerHTML=h;
+}
+function paint(){
+  document.body.dataset.off=state.off.join(' ');
+  document.querySelectorAll('.tg').forEach(b=>b.setAttribute('aria-pressed',state.off.includes(b.dataset.tag)?'false':'true'));
+  document.querySelectorAll('ul.pl li').forEach(li=>{
+    const n=state.used[li.dataset.k]||0;
+    const b=li.querySelector('.use');
+    b.dataset.n=n;b.textContent='usada '+n+'/2';
+    li.classList.toggle('max',n>=2);
+  });
+}
+function save(){
+  try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}
+}
+function flash(btn,txt){
+  const old=btn.textContent;btn.textContent=txt;setTimeout(()=>{btn.textContent=old},1100);
+}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button,a');if(!t) return;
+  if(t.classList.contains('tg')){
+    const tag=t.dataset.tag;
+    state.off=state.off.includes(tag)?state.off.filter(x=>x!==tag):state.off.concat(tag);
+    save();paint();return;
+  }
+  if(t.classList.contains('copy')){
+    const txt=t.closest('li').querySelector('.pt').childNodes[0].textContent;
+    try{navigator.clipboard.writeText(txt).then(()=>flash(t,'Copiada'),()=>flash(t,'Selecciona el texto'))}catch(err){flash(t,'Selecciona el texto')}
+    return;
+  }
+  if(t.classList.contains('use')){
+    const k=t.closest('li').dataset.k;
+    state.used[k]=((state.used[k]||0)+1)%3;
+    if(!state.used[k]) delete state.used[k];
+    save();paint();return;
+  }
+  if(t.dataset&&t.dataset.go){
+    e.preventDefault();
+    const el=document.getElementById(t.dataset.go);if(el) el.scrollIntoView({block:'start'});
+  }
+});
+function start(d){
+  let s=null;
+  if(d&&Array.isArray(d.off)&&d.used) s=d;
+  else{try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}}
+  if(s&&Array.isArray(s.off)&&s.used) state={off:s.off,used:s.used};
+  render();paint();
+  window.claude?.hot?.snapshot?.(()=>state);
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+</script>
+</body>
+</html>

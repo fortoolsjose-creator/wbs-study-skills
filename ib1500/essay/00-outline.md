@@ -1,4 +1,6 @@
-# IB1500 Individual Assignment: complete outline (version 2, 18 Dec 2026)
+# IB1500 Individual Assignment: complete outline (version 3, 23 Dec 2026)
+
+Version 3 change: every paragraph now carries all four criteria (section 7B grid). The "Criterion:" labels below name the lead criterion only.
 
 Status: plan only. No sentence of the essay is final. This version adds sentence-level skeletons, the footnote ledger, the voice rules taken from `ai-writing-signs.md`, a number ledger and a drafting protocol.
 
@@ -35,6 +37,8 @@ The 94 band is "Exceptional work of the highest quality". No outline can promise
 | Comprehension | exemplary command, beyond expectations for the level | Every method matches its data type. Terms are exact: symmetric differs from normal, overlapping CIs leave sampling error possible, a non-significant coefficient shows no detectable relationship. Every number traces to a visible Excel formula (section 9 ledger). The Excel carries titles that match the essay. |
 | Analysis | completely focused and logical, accurate concepts, wide and varied evidence | Each subsection runs question, method, numbers, meaning, advice. Evidence covers descriptives, two CIs, a t-test, a chi-square, a regression, a residual check and two robustness checks. One thread runs through all sections (section 3). |
 | Critical Evaluation | evaluates and synthesises arguments, debates and interpretations, original thought | Debates are competing readings of the same numbers (section 8). Three point-counterpoint blocks: Welch against bootstrap (2.2), complete cases against imputation (3.1), CI overlap against CI of the difference (2.1). Original thought: selection into the lists, non-random missing data, a model that does not predict out of sample, the 2014 Billboard counting change, the 2020 list rebuild. |
+
+All four in every paragraph (version 3). Comprehension, Analysis and Critical Evaluation are in the my.wbs table; Reflection is the fourth WBS criterion and is added as a light first-person clause (section 7B). The 94 descriptors for critical evaluation ask for evaluating and synthesising arguments and a developed capacity for original thought, so critical moves start in Section 1.1 and not only in Sections 2 and 3.
 
 ## 3. Thread of the argument
 
@@ -101,7 +105,7 @@ Scan for: the B1 words, trailing "-ing" clauses, "not X but Y / rather than", tr
 
 The first version had no room for the assumption check and 8 footnotes. This version recovers 160 words from earlier subsections, so the plan lands at 2,775 words and leaves 225 words of reserve.
 
-| Part | Words | Criterion |
+| Part | Words | Lead criterion (all four present, 7B) |
 |---|---|---|
 | Word-count line | 10 | none |
 | Section and subsection names, "Question" and "Why should you care?" labels | 90 | none |
@@ -201,7 +205,7 @@ Notation: S1, S2 are the planned sentences. [fn] is a footnote. [Excel] is the w
 
 #### 1.1 Data description (255 words). Answers the three template questions: what, how measured, population.
 
-P1 (about 70 words). Criterion: Comprehension.
+P1 (about 70 words). Lead criterion: Comprehension. All four present (7B).
 - S1: The data cover the albums on Rolling Stone's lists of the 500 greatest albums from 2003, 2012 and 2020. [fn1]
 - S2: Dalla Riva and Daniels compiled the dataset and the module team altered it, so the data are secondary and observational.
 - S3: Each row is one album, and I use five variables (Table 1).
@@ -209,7 +213,7 @@ P1 (about 70 words). Criterion: Comprehension.
 - Table 1: "Variables used and how each is measured" (Excel Section 1 Data Cleaning A4:D10).
 - Phrases: CO2 "In this dataset, each row is one album."; CO1 "In other words, a lower Max RS Rank number is a better rank." (in the Max RS Rank bullet).
 
-P2 (about 110 words). Bullets, one per variable. Criterion: Comprehension, Critical Evaluation. Each bullet has what it measures, whether it measures the idea well, and one limit.
+P2 (about 110 words). Bullets, one per variable. Lead criterion: Comprehension, Critical Evaluation. All four present (7B). Each bullet has what it measures, whether it measures the idea well, and one limit.
 - Wks on Billboard: weeks on the Billboard 200, a US sales chart. The count depends on the US market, and Billboard changed its method in December 2014. [fn3]
 - Age: the artist's age when the album came out. Bands have one value that hides the age spread between members.
 - Album Genre: one category per album, five groups. The categories were assigned by someone, so boundaries are a judgement.
@@ -217,7 +221,7 @@ P2 (about 110 words). Bullets, one per variable. Criterion: Comprehension, Criti
 - Max RS Rank: the best rank the album reached on any of the three lists; 1 is best and 500 is last. An album gets three chances, so the best rank tends to be a better number than a typical single-list rank.
 - Phrases for the bullets: AN3 "For example, Age gives one value to a whole band."; AN5 "In contrast to Wks, Age has one value per band."
 
-P3 (about 75 words). Population and special features. Criterion: Critical Evaluation.
+P3 (about 75 words). Population and special features. Lead criterion: Critical Evaluation. All four present (7B).
 - S1: The population is albums that critics judged to be among the best, so every album is already a success in one sense.
 - S2: Each list used different voters, and the 2020 list was rebuilt from more than 300 ballots. [fn2]
 - S3: So Max RS Rank combines three differently built rankings.
@@ -227,14 +231,14 @@ P3 (about 75 words). Population and special features. Criterion: Critical Evalua
 
 #### 1.2 Data cleaning (130 words). Tables 2 and 3.
 
-P1 (about 55 words). Criterion: Comprehension.
+P1 (about 55 words). Lead criterion: Comprehension. All four present (7B).
 - S1: The raw file has 697 observations and the cleaned file has 686, a loss of 11 (1.58%) (Table 2). [Excel A1:C2]
 - S2: State the number of duplicate IDs found and how conflicting records were resolved [confirm count and rule from the Data Cleaning sheet].
 - Bullets (maximum four, one line each): duplicates removed; invalid values set to blank [confirm which]; spelling of categories made consistent; outliers kept and checked (Table 3).
 - [student slot]: what the student saw when checking the raw data, for example the odd Release Year values (earliest 1884, latest 2063, outside Raw Data variables used in the essay).
 - Phrases: AN2 "According to Table 2,..."; AN6 "As a result, each analysis uses the albums that have the values it needs."
 
-P2 (about 75 words). Missing data. Criterion: Critical Evaluation.
+P2 (about 75 words). Missing data. Lead criterion: Critical Evaluation. All four present (7B).
 - S1: Table 3 shows the missing values by variable: 114, 4, 164, 11 and 7 [map each count to its variable from Table 3].
 - S2: I left missing values blank, so each analysis uses the albums that have the values it needs.
 - S3: The regression needs all six columns, so it keeps 426 of 686 albums (62%).
@@ -376,7 +380,7 @@ Robustness (about 70 words, extras with permission, one cuttable block). Footnot
 
 ### Section 4: Conclusion (310 words)
 
-Summary (150 words). Criterion: Analysis, Critical Evaluation. One block of sentences, each with its number:
+Summary (150 words). Lead criterion: Analysis, Critical Evaluation. All four present (7B). One block of sentences, each with its number:
 - S1 Descriptives: Wks has a long right tail (median 44.5 weeks); genres differ in size (33.5% Soul/Blues/Jazz) and women are 15% of albums.
 - S2 CIs: the mean Max RS Rank is 239.0 for men and 262.9 for women, and the intervals overlap.
 - S3 Tests: Hip-Hop/Rap spends 28 more weeks on the chart than New Wave/Indie Rock (p=0.076), and genre differs between the top and bottom half of the ranking (p=0.033).
@@ -385,7 +389,7 @@ Summary (150 words). Criterion: Analysis, Critical Evaluation. One block of sent
 - S6 Advice: for a label, genre gives a weak guide and album history gives more information than any of these five variables.
 - Phrases: AN8 "Taken together,..." once for the take-away; AN6 "As a result, ..." for the advice; AN5 one comparison (men and women or the two genres). No "In conclusion" or "Overall," opener (D3).
 
-Data quality and limits (160 words). Criterion: Critical Evaluation. Each limit has a reason and an effect on the conclusions:
+Data quality and limits (160 words). Lead criterion: Critical Evaluation. All four present (7B). Each limit has a reason and an effect on the conclusions:
 - Selection: all albums are on Rolling Stone lists, so ranks run from 1 to 500 and the results cover ranked albums only.
 - Measurement: Max RS Rank takes the best of three lists built by different panels [fn2], and Wks comes from a US chart that changed its counting in 2014 [fn3]. Albums released in 2010 or later average 195 weeks against 46 to 67 for each earlier decade (Raw Data), which fits the counting change. This is a conjecture because the data hold no direct test.
 - Missing data: 38% of albums leave the regression, and the imputed model changes the p-values, so complete-case conclusions are less reliable for albums with missing weeks.
@@ -405,6 +409,55 @@ Data quality and limits (160 words). Criterion: Critical Evaluation. Each limit 
 - Infographic text at most 80 words, one sources line, CIs drawn on the graphs (cohort feedback), image quality high, one clear message.
 - The student builds the image from the Excel tab.
 - Phrases: AN2 "According to the Section 5 Infographic tab,..." in the source sentence; AN5 one comparison in the caption. Infographic text stays within 80 words.
+
+## 7B. Four-criteria grid (every paragraph carries all four)
+
+Rule (added in version 3, 23 Dec 2026): no paragraph is "only comprehension" or "only critical". Each paragraph has a lead criterion (the one the paragraph is mainly about) and a short move for each of the other three. Moves are written into sentences that already exist, so they cost clauses and not new sentences.
+
+What each move means in a data essay:
+
+| Code | Move | Test in one line |
+|---|---|---|
+| CO | Comprehension: the exact term, what the number means in plain words, and why the method fits the data type | Could a reader who skipped the module say what this number means? |
+| AN | Analysis: claim, then number, then reason, then link to the thread (selection, measurement, weak signal, missing data) | Is there a "so" between the number and the claim, and a link to the next or earlier section? |
+| CE | Critical evaluation: one strength or weakness of the data, the method or the claim, or a competing reading of the same numbers, with its effect on the conclusion | Does one clause say what could be wrong and what that changes? |
+| RE | Reflection: one first-person decision, observation or lesson, tied to a fact that happened (what I chose, kept, saw, could not test, would do next) | Is it a true statement about my own work, in 8 words or fewer? |
+
+Reflection note (REQUIRED to read). The my.wbs table for this module lists Comprehension, Analysis and Critical Evaluation. Reflection is the fourth WBS criterion and the brief does not assess it. I include it as a light touch, so the essay reads as a person who made visible choices, and it never gets its own paragraph. Each RE move is an "I" clause inside an existing sentence. If you want a pure three-criteria essay, delete the RE column and nothing else changes.
+
+Strength rule for CE. Every CE move names a reason and an effect ("because X, so Y changes"). A bare "this is a limitation" scores nothing. Where the data allow it, add the strength side too (what the check supports), so the paragraph weighs both.
+
+| Paragraph | Lead | CO move | AN move | CE move | RE move |
+|---|---|---|---|---|---|
+| 1.1 P1 data and rows | CO | Each row is one album. Five variables: two continuous, two categorical, one rank. | The five give every method of the module a variable (links to Sections 2 and 3). | The data are secondary and observational, and the module team altered the file, so they show who is on the lists and not why. | I chose these five (student slot). |
+| 1.1 P2 variable bullets | CO | Each bullet: what it measures and its units; 1 is best for Max RS Rank. | Each bullet names the method that uses the variable (Wks in 2.2 and 3; Genre in 2.3; Gender in 2.1). | One limit per bullet, with its effect (band has one Age, so spread is hidden; best-of-three rank looks better than one list). | I cannot rebuild the three single-list ranks, because the file holds only the best. |
+| 1.1 P3 population | CE | Population: albums critics judged among the best. | So results cover listed albums only (scope sentence, thread idea 1). | Selection: every album is already a success; the 2003 and 2020 polls differ. | I do not extend the results to all albums. |
+| 1.2 P1 cleaning | CO | Raw 697, cleaned 686, loss 1.58%; what duplicate and invalid mean here. | Each action has an effect on n (Table 2). | Outliers above the 99th percentile are kept because they are valid values, and they pull means up, so Section 2.2 tests the effect. | What I saw in the raw data (Release Year 1884 to 2063) [student slot]. |
+| 1.2 P2 missing data | CE | A blank is a missing value; each test uses the albums that have the values it needs. | 426 of 686 (62%) enter the regression, which links to Section 3 (thread idea 4). | Missing weeks may follow a pattern, which would bias the model. | I leave blanks as they are in the main model and test imputation in 3.1. |
+| 1.3.1 Wks | CO | Mean above median means right skew; the median is the typical value; central 50% in plain words. | Skew leads to Welch in 2.2 and to a caution about means. | Poisson fits poorly (SD 75 against 8), so any count-model reasoning would mislead. | I check this tail before I trust a mean. |
+| 1.3.1 Age | CO | Mean 29.66, median 27, "roughly symmetric" only if the histogram shows it (symmetric differs from normal). | Typical value and central 50% (24 to 31). | Bands have one Age, so the spread among members is invisible. | I report the median as the typical value. |
+| 1.3.1 Max RS Rank | CO | Roughly flat, like a uniform on 1 to 500; lower is better. | Mean 244 is a slightly better rank than the middle (250.5). | The best-of-three rule shifts ranks towards the top, so a flat shape is partly a product of the rule. | I note this before I read any group average. |
+| 1.3.2 discrete | CO | Counts and shares; mode is the most common category. | Groups under about 20 cause test problems, which 2.3 checks (thread idea 3). | The lists record who got recorded and canonised (women 1 in 7), which is selection and not a taste. | I keep Other and Hip-Hop/Rap as groups even though they are the smallest. |
+| 1.3.3 P1 correlations | AN | r shows direction and strength; r squared is the shared share (1%, 0.4%, 0.6%). | Each r is tied to its figure and to the regression that follows. | Correlation gives no cause, and Pearson r moves with a few long chart runs. | I read r of -0.10 as weak and expect a weak model. |
+| 1.3.3 P2 averages | AN | Lower average rank is better; five genre averages and three gender averages. | The genre gap is larger than the gender gap, which sets up 2.1 and 3. | Averages come from groups of 58 to 509 albums and have no intervals yet, so a gap here can be noise. | I saw Table 7 before I wrote hypotheses 4 and 5 (stated in Section 3). |
+| 2.1 P1 | CO | A 95% CI is the range of means that the data support. | Intervals overlap, so the 23.9-rank gap could be sampling error. | The women's interval is wide because n is 100. | I read the overlap first and then test the difference. |
+| 2.1 P2 point-counterpoint | CE | The CI of the difference contains zero, which means no reliable gap. | Point (overlap), counterpoint (overlap is a rough guide), synthesis (use the difference). | Greenland et al. (2016) and Wilke (2019) warn that overlap alone misleads. | I check the difference as well as the overlap. |
+| 2.1 Why should you care | AN | Plain reading: no reliable rank gap among listed albums. | Advice follows from the number: no rank-based reason to avoid women artists. | The interval runs from 7 ranks better to 55 worse, so equal treatment is not proven. Schmutz and Faupel (2010) fit the 15% share. | I do not read this as proof of equal treatment. |
+| 2.2 method and P1 | CO | Welch fits unequal spreads (SD 112.3 and 55.9) and two groups of one variable; p of 0.076 is between 0.05 and 0.10. | Result leads to the check in P2. | The 10% line is a convention, and 5% is the module rule. | I report p as it is and do not call it significant at 5%. |
+| 2.2 P2 point-counterpoint | CE | Bootstrap (1,000 resamples) gives a 95% interval of 0.59 to 61.67 weeks. | Point, evidence, counterpoint, synthesis (CE10 frame). | Two albums above the 99th percentile move the gap from 28 to 11 weeks (p=0.285). | I reran the test without them. |
+| 2.2 Why should you care | AN | A 28-week gap is the headline number. | Advice: check album-level history before signing. | Treat 28 weeks as an upper bound that a few hits drive. | I would not use genre alone to pick an act. |
+| 2.3 | CO | Chi-square fits two categorical variables; df, n and p given; one-sample test says genres are unequal. | Top-half share by genre gives a pattern (Hip-Hop/Rap 63.9%, New Wave 42.9%). | The count rule holds (smallest expected 27.55), and the result gives association with no cause. | I checked the count rule before I trusted the p-value. |
+| 2.3 Why should you care | AN | Plain reading: critics place Hip-Hop/Rap in the top half more often. | Advice for a curator or label. | The 2020 rebuild may explain part of it (fn 2; conjecture). | I label the rebuild reason as a conjecture. |
+| 3 question and hypotheses | CO | Dependent variable, dummy coding, reference group, meaning of a negative sign. | One reason per hypothesis (thread idea 3). | Hypotheses 4 and 5 use Table 7, so they are partly data-led. | I wrote hypotheses 4 and 5 after I saw Table 7 (REQUIRED statement). |
+| 3.1 per variable | AN | Order per variable: significance, sign against prediction, b with t and p, size on a 500-place scale. | One reason, labelled conjecture where it is one. | A non-significant coefficient shows no detectable relationship, and the interval includes zero. | I do not read non-significant coefficients as effects. |
+| 3.1 overall model | CO | R-squared 2.4% (adjusted 1.3%); F and p; standard error 147.9 ranks; worked example (259.9). | 97.6% unexplained, so the model describes the data and does not predict. | Wasserstein and Lazar (2016): p says nothing about size. Out-of-sample R-squared is -4.3%. | I use the model to describe. Release Year is my next variable. |
+| 3.1 assumptions | CE | Residuals centre on zero, are not normal, have similar spread; largest predictor correlation -0.23. | Lumley et al. (2002): with 426 albums the p-values should be close to reliable. | Albums by one artist may share traits and make the standard errors too small. | I cannot test the dependence with this data. |
+| 3.1 robustness | CE | Complete cases (426) and imputation (679) answer different questions. | Point-counterpoint: no result at 5% against two results; sample size drives the gap. | Imputation assumes data missing at random (Sterne et al., 2009). | I ran both and report both. |
+| 4 summary | AN | Each sentence carries its number and its section. | Take-away: loose link with longevity and traits; genre has the most signal; advice for a label. | Weak signal everywhere (R-squared 2.4%), so the advice is a weak guide. | What I would do first with more time (add Release Year). |
+| 4 data quality and limits | CE | Each limit named exactly (selection, measurement, missing data, omitted variables, design). | Each limit has its effect on the conclusion. | The 2014 counting change fits the 195-week figure, and it stays a conjecture. | I could not test the counting change directly. |
+| 5 infographic | AN | One question, 3 graphs, 3 numbers with 95% CIs. | The message follows from the CIs. | Overlap, so no genre is reliably ahead. | OPTIONAL: none (80-word limit). |
+
+Word cost. These moves fit inside existing sentences except where noted. Estimated addition: CE clauses in the comprehension-led paragraphs about 120 words; RE clauses about 90 words. Offsets to keep the plan at or below 2,900 words: shorten the 3.1 next-steps sentence (about 15 words), cut the Table 1 bullet restatements that repeat 1.1 P2 (about 35), merge 1.3.3 P2 sentence 3 into sentence 1 (about 20), cut one of the two Why-should-you-care sentences in 2.2 if it repeats the result (about 20), and use the reserve (225) for the rest. Recount after every block (section 11, step 6).
 
 ## 8. Debate map (Critical Evaluation)
 
@@ -479,7 +532,8 @@ For each block (order: 1.1 and 1.2, 1.3, 2.1 to 2.3, 3, 4, 5):
 3. Phrase check (section 6A): every paragraph has a signpost for evidence, interpretation and link back, no phrase appears more than twice in the essay, AVOID phrases are absent, and each signpost sits next to a number or a source.
 4. Voice scan (section 4.4): B1 words, "-ing" tails, contrast structures, triplets, copula avoidance, "associated with", Conclusion formulas.
 5. Paragraph self-check (`templates/paragraph-self-check.md`): one point in the first sentence, evidence, evaluation, link.
-6. Word count against the budget in section 5.
+6. Four-criteria check (section 7B): each paragraph has a CO, AN, CE and RE move, and each CE move names a reason and an effect.
+7. Word count against the budget in section 5.
 
 After all blocks:
 6. Step 5, stress test with `critical-thinking-logical-reasoning` and `argument-rules.md` (generalisations, statistics, sources).

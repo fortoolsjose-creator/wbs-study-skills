@@ -531,8 +531,8 @@ Not covered by anything in the folder: the Week 9 "Regression Examples 2026" PDF
 | Average Max RS Rank by genre and gender | 214.8, 226.2, 233.5, 270.0, 283.5; man 239.0, mixed 262.4, woman 262.9 | Descriptive A33:C44 |
 | CI men and women, mean | 239.0 [226.4, 251.6] n 509; 262.9 [234.5, 291.4] n 100 | Section 2 CI |
 | CI men and women, top-half share | 53.8% [49.5, 58.2]; 48.0% [38.2, 57.8] | Section 2 CI |
-| Difference women minus men (REQUIRED Excel add) | 23.92, SE 15.72, df 141.4, CI [-7.1, 55.0], p 0.130 | add to Section 2 CI |
-| Max RS Rank when Wks is missing or present (REQUIRED Excel add) | 280.0 [255.8, 304.1] n 113; 237.1 [225.0, 249.2] n 566; difference 42.9 [15.9, 69.8], p 0.002 | add to Section 1 Data Cleaning or Section 2 CI |
+| Difference women minus men (REQUIRED Excel add) | 23.92, SE 15.72, df 141.4, CI [-7.1, 55.0], p 0.130 | Section 2 CI W1:X13 (new block) |
+| Max RS Rank when Wks is missing or present (REQUIRED Excel add) | 280.0 [255.8, 304.1] n 113; 237.1 [225.0, 249.2] n 566; difference 42.9 [15.9, 69.8], p 0.002 | Section 1 Data Cleaning A41:H45 (helper columns Clean Data M:N) |
 | Group sizes for the t-test | Hip-Hop/Rap n 59, SD 112.3; New Wave/Indie Rock n 115, SD 55.9 | Section 2 T-test |
 | Welch test | 85.56, 57.60, diff 27.96, t 1.80, df 73.07, p 0.076 | Section 2 T-test |
 | Sensitivity (below 99th percentile 411.44) | t 1.07, df 95.31, p 0.285 | Section 2 T-test or Extras [confirm] |
@@ -592,7 +592,7 @@ After all blocks:
 ## 12. Items that block or change the draft
 
 1. REQUIRED. Upload the final saved Excel (table titles, Age and Rank descriptives, Table 1 and Table 3 numbers, chi-square expected counts, group sizes for the t-test, the five audit label fixes, the Pooling check).
-2. REQUIRED. Rename the tab `Section 4 Infographic` to `Section 5 Infographic`. The repo copy of Table 1 says "Six groups" for Album Genre, and the student's saved sheet says "Genre of album", so no fix is needed there. OPTIONAL in the saved sheet: "Rolling stones" becomes "Rolling Stone" and "three list" becomes "three lists" in the Max RS Rank row.
+2. REQUIRED. Rename the tab `infographic` (the name in the saved workbook) to `Section 5 Infographic`. The repo copy of Table 1 says "Six groups" for Album Genre, and the student's saved sheet says "Genre of album", so no fix is needed there. OPTIONAL: Table 1 pulls the text from Legend!B8, so fix the typos there ("Rolling stones" becomes "Rolling Stone", "three list" becomes "three lists").
 3. REQUIRED. Read the my.wbs page on generative AI use and tell me what it allows. The AI use note depends on it.
 4. REQUIRED. Decide on the Week 5 Probability sheet (delete recommended).
 5. REQUIRED. Answer the permission question on multiple tests (yes or no, 25 words in Section 4).

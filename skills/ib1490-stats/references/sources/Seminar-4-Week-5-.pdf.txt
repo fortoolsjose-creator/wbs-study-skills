@@ -1,0 +1,78 @@
+                                          Exercises (Week 5)
+
+Q1
+The probability of A is 0.60 and the probability of B is 0.45 and the probability of either is
+0.80. What as the probability of both A and B?
+Q2
+The probability of A is 0.60 and the probability of B is 0.45 and the probability of both is 0.30. What
+is the conditional probability of A given B? Are A and B independent in a probability sense?
+Q3
+A university was concerned about the basic skills of its first year undergraduate students and
+decided to offer them non-compulsory courses in critical appraisal and mathematics. Of the first
+year students, 40% signed up for the critical appraisal course and 50% for the mathematics course.
+Of those signing up for the critical appraisal course, 30% signed up for the mathematics course.
+     a) What is the probability that a randomly selected first year student signed up for both
+        courses?
+     b) What is the probability that a randomly selected first year student who signed up for the
+        mathematics course also signed up for the critical appraisal course?
+     c) What is the probability that a randomly chosen first year student signed up for at least one
+        of these two courses?
+     d) Are the events “Signs up for critical appraisal course” and “Signs up for mathematics course”
+        statistically independent?
+Q4
+In the lectures you were introduced to a scenario in which a company took a random sample of
+1000 households and asked a representative from each household whether they intended to
+purchase a big screen TV in the next 12 months (yes or no). They followed this up 12 months later
+by asking the same individuals whether they actually did purchase a big screen TV in the last 12
+months (yes or no). The company wanted to use the results of this study to estimate probabilities
+and, thus, to assess the risks associated with their sales and marketing strategy for similar products.
+The contingency table representing the results of the study is as follows:
+   Planned to                     Actually Purchased
+    Purchase
+                       Yes (B)          No (Bc)             Total
+
+   Yes:     (A)         200                50                250
+
+   No:      (Ac)        100               650                750
+
+      Total             300               700                1000
+
+Table 1: Big screen TV results for a sample of 1000 households
+
+
+Another useful way of visualising probabilities is to use a probability tree.
+   a) Using the information in Table 1 above and your knowledge of conditional probability rules,
+         complete the missing probabilities in the tree overleaf. What do you think of this kind of
+         diagram?
+Hint: Find the probabilities in the first and third ‘columns’ of the tree overleaf first and then use
+these to deduce the conditional probabilities in the middle column. Perform calculations to check
+that the numbers are correct.
+   b) Now imagine that you need to explain the results of this study to the TV manufacturer.
+         What would be your assessment of the market and the influence of purchase intent on the
+         actual purchase.
+Information:
+Event A: Planned to purchase big-screen TV
+Event Ac: Did not plan to purchase big-screen TV
+Event B: Actually purchased big-screen TV in the last 12 months
+Event Bc: Did not purchase big-screen TV in the last 12 months
+Q5
+A well-known Internet provider wishes to launch a new fibre service in a particular geographical
+area. However, in order to refine its marketing strategy and minimise the risks associated with the
+launch, it undertakes some market research. In particular, the company wants to know whether
+the amount of time spent using the Internet is associated with a customer’s gender.
+The company carries out a questionnaire study and obtains responses from 2000 randomly
+selected individuals in the identified location. Of the study participants, 825 are female. Of the
+female participants, 600 claimed to use the Internet for 30 hours or more per month and the
+remainder stated that they spend less than 30 hours per month online. Of the male participants,
+750 stated that they use the Internet for 30 hours or more per month with the remainder having
+a usage of less than 30 hours per month.
+     a) Specify the two events of interest from the above information and construct a contingency
+        table to present the study data.
+     b) Use the survey data to estimate the probability that a randomly selected person in the
+        location of interest uses the Internet for ≥ 30 hours per month.
+     c) Estimate the probability that a person will use the Internet for ≥ 30 hours per month given
+        that the person is female.
+     d) Estimate the probability that a person will use the Internet for < 30 hours per month given
+        that the person is male.
+                                       END OF QUESTIONS
+

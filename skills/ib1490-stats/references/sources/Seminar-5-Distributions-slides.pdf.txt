@@ -1,0 +1,35 @@
+                                    Remember
+• Watch the videos on my.wbs each week
+• Do the quiz questions after watching the videos each week (Participation 10%: complete the
+  first five weeks' tasks by this Friday 13th Nov. and complete all tasks by Friday 11th Dec.)
+• Solve the exercises before the seminar in the following week
+• Materials are getting harder, it is important that you keep up with the pace
+• This is the time to catch up if you are behind, the first participation monitoring point is this
+  Friday.
+• Individual assignment is due on Monday 23rd Nov., details are available on my.wbs under
+  Assessment -> Overview -> Individual Assignment.
+• You can ask any questions about the module content, assessment and the module
+  administration in the Module Forum on my.wbs.
+
+   The participation (10%) and the individual assignment (10%) are easier marks to get, so
+                                  MAKE SURE YOU GET IT.
+Seminar 5
+   Week 6
+                   Our three distributions
+• Normal distribution
+This distribution (also known as “bell curve”) is a symmetric
+distribution (mean=median=mode). Things like height, weight, and
+blood pressure follow this distribution.
+
+• Binomial distribution
+The distribution of the number of successes (r) in a sequence of n
+independent experiments (or ‘trials’) when the probability of
+success in each experiment is p.
+
+• Poisson distribution
+The distribution of the number of discrete events (k) occurring over
+an interval of time (or space) given the average number of times
+the event occurs (λ).
+E.g. number of guests in a restaurant/hotel per day, mail arriving to
+the post office per week, firing of neurons per second.
+

@@ -1,0 +1,708 @@
+IB1490_A
+
+
+
+
+      UNIVERSITY OF WARWICK
+      Department                                   Warwick Business School
+      Level                                        1
+      Module Code                                  IB1490
+      Module Title                                 Introduction to Statistics
+      Exam Paper Code                              IB1490_A
+      Exam Paper Title                             IB1490_A Introduction to Statistics_Exam
+                                                   Paper [January] 2021-2022
+      Duration                                     2 hours
+      Exam Paper Type                              Fixed time – Open Book
+
+      STUDENT INSTRUCTIONS
+
+      1. Read all instructions carefully. We recommend you read through the entire paper at
+         least once before writing.
+
+      2. There are three questions. All candidates should attempt every question.
+
+      3. You should not submit answers to more than the required number of questions.
+
+      4. The number of marks awarded is indicated per question.
+
+      5. Where handwritten answers are permitted, please ensure you write legibly, preferably
+         in dark blue or black ink. If you use a pencil, please ensure it is not too faint to be
+         captured by scan or photograph. It is your responsibility to ensure your work can be
+         read.
+
+      6. If uploading photographs or scanned copies of your work, please check for legibility
+         before uploading. It is your responsibility to ensure your work can be read.
+
+      7. Add your student number to all uploaded files.
+
+      8. You are permitted to access module materials, notes, resources, references and the
+         internet during the online assessment.
+
+      9. You must not communicate with any other candidate during the assessment period,
+         unless instructed to do so as part of the assessment requirement(s).
+
+      10. By starting this assessment, you are declaring yourself fit to undertake it. You are
+          expected to make a reasonable attempt at the assessment by answering the questions
+          in the paper.
+
+
+
+
+                                                                                     Page 1 of 18
+IB1490_A
+
+
+
+
+      IMPORTANT INFORMATION
+
+      • We strongly recommend you use Google Chrome or Mozilla Firefox to access the
+        Alternative Exams Portal.
+
+      • You must have completed and uploaded the assessment within the period of time
+        provided.
+
+      • You are granted an additional 45 minutes beyond the stated duration (2 hours) of this
+        assessment to allow for downloading/uploading your assessment, your files and any
+        technical delays.
+
+      • Late submissions are not accepted. Once started, you must complete the assessment
+        within 2 hours (+45 minutes upload/download time).
+
+      • If you are unable to submit your assessment, you can record Mitigating Circumstances
+        and the Board of Examiners will consider your case.
+
+      • Students with approved Alternative Exam Arrangements (Reasonable Adjustments) that
+        permit extra time and/or rest breaks will have this time added on to the stated duration.
+
+
+      SUPPORT DURING THE ASSESSMENT
+
+      Operational Support
+
+           •   Use the Alternative Exams Portal to seek advice immediately if during the
+               assessment period:
+                  o you cannot access the online assessment
+                  o you believe you have been given access to the wrong online assessment
+
+               Operational support will be available between 09:00 and 17:00 UK Time for each
+               examination (excluding Sunday)
+
+      Technical Support
+
+           •   If you experience any technical difficulties with the Alternative Exam Portal please
+               contact helpdesk@warwick.ac.uk
+
+           •   If you experience technical difficulties with Moodle please contact
+               moodle@warwick.ac.uk
+
+
+
+
+                                                                                          Page 2 of 18
+IB1490_A
+
+
+
+
+           •   If you experience technical difficulties with Questionmark Perception (QMP) please
+               contact eassessment@warwick.ac.uk
+
+           •   If you experience technical difficulties with myWBS, please contact
+               exams@wbs.ac.uk
+
+           Technical support will be available between 09:00 and 17:00 UK Time for each
+           examination (excluding Sunday)
+
+
+      Academic Support
+
+           •   If you have an academic query, contact the invigilator (using the ‘Contact an
+               Invigilator’ tool in AEP) to raise your issue. Please be aware that two-way
+               communication in AEP is not currently possible
+
+               Academic support will normally be provided for the duration of the examination (i.e.
+               for a 2 hour (+45 min) exam starting at 09:00 UK Time, academic support would
+               normally be provided between 09:00 and 11:45 UK Time). Academic support beyond
+               this time is at the discretion of the department
+
+
+      Other Support
+
+           •   Write to your department immediately if you cannot complete your assessment
+               for the following reasons:
+
+                 o    you lose your internet connection
+                 o    your device fails
+                 o    you become unwell and are unable to continue
+                 o    you are affected by circumstances beyond your control
+
+
+
+     Statistical tables and selected formulae are provided on pages 13 to 18 of this examination
+     paper.
+
+     Your assessment starts below.
+
+
+
+
+                                                                                        Page 3 of 18
+IB1490_A
+
+
+
+
+     Question 1 (20 marks)
+
+     Imagine that you are undertaking a three-month summer internship in the Analytics
+     Department of a large health insurance company in the United States. During your time at
+     the company, you hope to learn more about how data analysis techniques can be applied in
+     a real-world context.
+     After discussing your aims with your company supervisor, you have been given a small test
+     to do in order for your supervisor to assess your skill-level in data analysis and
+     interpretation.
+     You have been given a random sample of data from the company client database. The
+     sample contains 94 individuals, and Table 1.1 shows their age (< 40 years or ≥ 40 years)
+     against their smoking status (yes or no).
+
+     Table 1.1: Age (years) against smoking status (yes or no); n = 94
+                                              Do you smoke?
+                Age                                                                   Total
+                                         No                     Yes
+             < 40 years                  49                      7                      56
+             ≥ 40 years                  27                     11                      38
+                Total                    76                     18                      94
+
+           a) Assuming that the data displayed in Table 1.1 is representative of the age and
+              smoking status of the company clients, estimate the following probabilities using this
+              data:
+                    i. The probability that a client is aged less than 40 years
+                   ii. The probability that a client is a smoker
+                  iii. The probability that a client is aged less than 40 years and is a smoker
+                  iv.  The probability that the client is aged less than 40 years given that they are
+                       a smoker
+
+              Write your answers as decimals to 2 decimal places.
+                                                                                             (7 marks)
+
+
+
+
+                                                          (Question 1 continues on the next page…/)
+
+
+
+
+                                                                                          Page 4 of 18
+IB1490_A
+
+
+
+
+     A two-sided hypothesis test has been undertaken to investigate whether there is evidence
+     that the mean cost of house insurance ($) is different for those aged less than 40 years and
+     those 40 years and over. The test output includes the following details:
+
+                  •   Test statistic: t = -6.435
+                  •   Degrees of freedom = 92
+
+           b) Explain what is meant by a ‘two-sided test’ and state why it is appropriate to use a
+              two-sided test in this situation.
+                                                                                            (3 marks)
+           c) By looking at the test output given above, state which hypothesis test has been
+              undertaken and deduce the P value for this test.
+                                                                                            (7 marks)
+           d) Clearly state the assumptions that need to be satisfied in order to undertake the
+              hypothesis test that has been conducted above.
+                                                                                            (3 marks)
+
+
+
+
+                                                                                      (Continued…/)
+
+
+
+
+                                                                                         Page 5 of 18
+IB1490_A
+
+
+
+
+     Question 2 (40 marks)
+     Dr Simone Garnett teaches Foundations of Data Analytics, a module for first year
+     undergraduate students at a large business school in America. Dr Garnett enjoys using online
+     resources in her teaching and she began using a flipped-classroom approach two years ago
+     to deliver the module. This means that the students receive basic lectures as online videos
+     and class time is devoted to smaller-group activities to practise techniques. Dr Garnett
+     believes that this approach has been well-received by students, but she wants to obtain solid
+     evidence to support her view. She decides to analyse end-of-module feedback data from the
+     past two years.
+     She has data from the academic years 2018-19 and 2019-20, the two years following the
+     introduction of the flipped classroom approach. The data has been combined to give a total
+     sample size of n = 856 and this represents the data from students who gave feedback
+     without any missing responses.
+     Tables 2.1 has been generated from the collected feedback data.
+     Table 2.1: Opinion of the flipped classroom by perceived interest in the module (n = 856)
+
+         Do you like the          Did you find the module interesting?
+                                                                                      Total
+      flipped classroom?                 No                    Yes
+                 No                      29                    111                     140
+                 Yes                    141                    575                     716
+                Total                   170                    686                     856
+
+     Dr Garnett would like to investigate whether there is an association between liking the
+     flipped classroom and finding the module interesting.
+           a) Using the data in Table 2.1, carry out a chi-squared test to investigate whether there
+              is an association between liking the flipped classroom (yes/no) and finding the
+              module interesting (yes/no). Show all steps of your calculations, including any
+              formulas used, and clearly interpret the result. Conduct your test at the 5% level of
+              significance and do not include a continuity correction.
+              (You may want to use a table like the one in the following page to display some of
+              your solution if you wish)
+                                                                                           (18 marks)
+
+
+
+
+                                                         (Question 2 continues on the next page…/)
+
+
+
+
+                                                                                         Page 6 of 18
+IB1490_A
+
+
+
+
+                   Frequencies
+
+           Observed
+
+              29
+
+             111
+
+             141
+
+             575
+
+
+
+
+     After exploring whether the students like the flipped classroom, Dr Garnett decides to
+     undertake some additional analyses in order to investigate overall student performance. She
+     obtains the end of module exam scores (%) for the 856 students who gave feedback and
+     produces the histogram shown in Figure 2.1 below.
+
+
+
+
+     Figure 2.1: End of module exam scores (%) for the combined cohort (2018-19 and 2019-20);
+     n = 856
+                                                      (Question 2 continues on the next page…/)
+
+
+
+                                                                                     Page 7 of 18
+IB1490_A
+
+
+
+
+           b) Dr Garnett makes the assumption that exam score for the module is Normally
+              distributed with a mean of 62% and a standard deviation of 16.4%. With this
+              assumption in mind, if students must gain an exam score of 40% or higher to pass the
+              module, estimate the probability that a student who takes this module will fail.
+              Include an appropriate interpretation of your calculated probability in context. Show
+              all steps of your calculations, including any formulas used.
+                                                                                          (11 marks)
+
+     Finally, Dr Garnett wants to look to see if there is any evidence that average exam
+     performance has changed, either worsened or improved, after switching to the flipped
+     classroom mode of delivery. She looks back at the exam data for the students who took the
+     module in the two years preceding the introduction of the flipped classroom (i.e. 2016-17
+     and 2017-18). With a total sample size of n = 764, the mean exam score was 60% with
+     corresponding 95% confidence interval (58.7, 61.3).
+           c) Calculate a 95% confidence interval for the mean exam score in the flipped classroom
+              cohort (n = 856). Remember, the sample mean for this cohort was 62% with a
+              standard deviation of 16.4%. Show all steps of your calculations, including any
+              formulas used.
+                                                                                            (8 marks)
+
+           d) By comparing the confidence interval you obtained in part c) above with the
+              confidence interval for the mean exam score of those who took the module in the
+              two years preceding the introduction of the flipped classroom, is there any evidence
+              at the 5% level of significance that the mean exam score has changed under the
+              flipped classroom approach? Carefully justify your answer.
+                                                                                           (3 marks)
+
+
+
+
+                                                                                      (Continued…/)
+
+
+
+
+                                                                                         Page 8 of 18
+IB1490_A
+
+
+
+
+     Question 3 (40 marks)
+     Robert Ashford is a senior manager at a global engineering company. He has noticed that
+     there appears to be a general feeling of dissatisfaction and low morale in the company and
+     he would like to investigate this. As well as wanting to establish whether people are
+     dissatisfied at work, he would also like to investigate whether the suspected low morale is
+     affecting productivity.
+     Although not a trained statistician, Robert has taken some courses in data analysis, albeit
+     quite a long time ago, and feels confident that he can carry out his own research to explore
+     the issues. However, as a senior manager he is pressed for time and only manages to ask 12
+     employees from the company to rate their job satisfaction as a percentage, where a higher
+     percentage indicates greater job satisfaction. Prior to doing this, he reviewed the
+     employment records for these employees and assigned a productivity score to each of them.
+     The productivity score is a calculated percentage based on achieved targets. The data Robert
+     collected is shown in Table 3.1.
+
+
+     Table 3.1: Satisfaction score (%) and productivity score (%) for 12 employees
+
+       Employee       Satisfaction (%)      Productivity
+                                               (%)
+            1                37                  41
+            2                29                  37
+            3                44                  29
+            4                56                  60
+            5                61                  47
+            6                83                  85
+            7                37                  29
+            8                52                  29
+            9                26                  20
+           10                67                  62
+           11                46                  60
+           12                63                  80
+
+
+
+
+                                                       (Question 3 continues on the next page…/)
+
+
+
+                                                                                       Page 9 of 18
+IB1490_A
+
+
+
+
+           a) Using the data in Table 3.1:
+
+                  •   Calculate the mean and median satisfaction scores. Clearly state any formulas
+                      used (or use words to describe the steps taken if you prefer).
+
+                  •   By comparing the two values you have calculated, discuss whether there is
+                      any suggestion of skew or outliers in the satisfaction score data Robert has
+                      collected.
+                                                                                            (7 marks)
+
+     Robert continues to explore the data he has collected by producing the scatter plot in Figure
+     3.1:
+
+
+
+
+     Figure 3.1: Productivity (%) against satisfaction (%); n = 12
+
+
+           b) After exploring the scatter plot in Figure 3.1, Robert decides to calculate Pearson’s
+              correlation between satisfaction and productivity. Note down the basic features of
+              this scatter plot and state whether you believe Robert’s decision is sensible, carefully
+              justifying your answer.
+                                                                                             (6 marks)
+
+
+
+
+                                                          (Question 3 continues on the next page…/)
+
+
+
+                                                                                         Page 10 of 18
+IB1490_A
+
+
+
+
+           c) Calculate Pearson’s sample correlation coefficient between the two variables
+              (satisfaction and productivity). Show all steps of your calculations. Deduce the value
+              of the coefficient of determination and carefully interpret it. You should make use of
+              the following information:
+
+                                                                   Standard deviation of X =
+               X = satisfaction (%);
+                                                                   16.83
+                                                                   Standard deviation of Y =
+               Y = productivity (%);
+                                                                   21.14
+                                                                      12
+
+                                                                     ∑(𝑥𝑖 − 𝑥̄ )(𝑦𝑖 − 𝑦̄ )
+               n = 12
+                                                                     𝑖=1
+                                                                                    = 3204.75
+
+                                                                                             (10 marks)
+
+     Robert decides to fit a simple linear regression model to the data he has collected. He does
+     this to more thoroughly investigate the relationship between satisfaction (X) and
+     productivity (Y). He thinks he can remember what to do and uses Excel to produce the
+     output shown in Figure 3.2.
+
+
+
+
+     Figure 3.2: Excel output from the simple linear regression of productivity on satisfaction (n =
+     12)
+
+
+           d) By looking at the output in Figure 3.2, write down the equation of the fitted
+              regression model and carefully interpret it.
+                                                                                              (7 marks)
+
+
+
+
+                                                          (Question 3 continues on the next page…/)
+
+
+
+                                                                                        Page 11 of 18
+IB1490_A
+
+
+
+
+     Robert decides to start writing a report to share with other senior managers and staff
+     members within the organisation. He includes the following discussion of his analysis:
+     “Productivity in this organisation is almost certainly being hindered by overall low
+     satisfaction, as proven in this analysis. The scatter plot in Figure 3.1 clearly shows a direct
+     link between the two. In particular, the fitted regression model output in Figure 3.2
+     displays a P value of 0.001 associated with satisfaction, which is very low.”
+           e) Critically appraise and discuss the above paragraph that Robert has included in his
+              report.
+                                                                                         (10 marks)
+
+
+                                               End of Paper
+
+                  Statistical tables and selected formulae are provided on pages 13 to 18.
+
+
+
+
+                                                                                      (Continued…/)
+
+
+
+
+                                                                                         Page 12 of 18
+IB1490_A
+
+
+
+
+                                 Formulae and Statistical Tables
+      Probability
+      Given two events A and B:
+           •   If A and B are not mutually exclusive, then P(A  B) = P(A) + P(B) − P(A  B)
+           •   If A and B are mutually exclusive, then P(A  B) = P(A) + P(B)
+           •   If A and B are independent, then P(A  B) = P(A)  P(B)
+                                                                         P(A  B) P(A | B)P(B)
+           •   The probability of event B given event A is: P(B | A) =           =
+                                                                           P(A)      P(A)
+
+
+
+
+      Binomial Distribution
+      If X ~ Bin(n,p) then for r = 0, 1, 2, ....
+                                   n!        r
+               P( X = r ) =                 p (1 − p) n − r
+                              r! (n − r ) !  
+
+
+
+      Poisson Distribution
+      If X ~ Pois(λ) then for k = 0, 1, 2, ....
+                          𝑒 −𝜆 𝜆𝑘
+               𝑃(𝑋 = 𝑘) =
+                             𝑘!
+
+
+     Hypothesis testing
+      One sample t test
+      The test statistic for a one sample t test is:
+                         𝑥̅ − 𝜇0
+                  𝑡=        𝑠
+                             𝑛
+
+      Where 𝑥̅ is the sample mean for a sample of size n and s is the sample standard
+      deviation. The quantity 𝜇0 is the hypothesised population mean.
+
+
+                                                                                   (Continued…/)
+
+
+
+
+                                                                                    Page 13 of 18
+IB1490_A
+
+
+
+
+      Two sample t test
+      The test statistic for a two sample t test is:
+                        𝑥̅1 − 𝑥̅2
+                𝑡=
+                      𝑆𝐸(𝑥̅1 − 𝑥̅2 )
+
+      Where:
+
+                                   1  1
+                𝑆𝐸(𝑥̅1 − 𝑥̅2 ) = 𝑠√ +
+                                   𝑛1 𝑛2
+
+      And:
+
+                                           (𝑛1 − 1)𝑠12 + (𝑛2 − 1)𝑠22
+                                       𝑠= √
+                                             (𝑛1 − 1) + (𝑛2 − 1)
+
+
+      In these equations we are working with two samples of data with sample sizes 𝑛1
+      and 𝑛2 respectively. The first sample has mean 𝑥̅1 and standard deviation 𝑠1 . The
+      second sample has mean 𝑥̅2 and standard deviation 𝑠2 .
+
+
+
+
+      Paired t test
+      The test statistic for a paired t test is:
+                       𝑑̅
+               𝑡=𝑠
+                     𝑑
+                          𝑛
+
+      In this case we have two matched samples of data (e.g. before and after scores for a
+      group of people). The sample size is n, 𝑑̅ is the mean of the differences between the
+      values in the two samples of data and 𝑠𝑑 is the standard deviation of the differences.
+
+
+
+
+                                                                               (Continued…/)
+
+
+
+                                                                                Page 14 of 18
+IB1490_A
+
+
+
+
+      z test to compare two proportions (without continuity correction)
+      The test statistic for a z test to compare two proportions is:
+                       𝑝1 − 𝑝2
+               𝑧=
+                    𝑆𝐸(𝑝1 − 𝑝2 )
+
+      Where:
+
+                                             1   1
+               𝑆𝐸(𝑝1 − 𝑝2 ) = √𝑝(1 − 𝑝)        +
+                                             𝑛1 𝑛2
+
+      And:
+                    𝑛1 𝑝1 + 𝑛2 𝑝2
+               𝑝=
+                      𝑛1 + 𝑛2
+
+      In this case we have two samples of data with sample sizes 𝑛1 and 𝑛2 respectively.
+      The sample proportion for the first sample is 𝑝1 and the sample proportion for the
+      second sample is 𝑝2 .
+
+
+
+
+      Chi square test for independence
+      The test statistic for the chi square test for independence is:
+
+                2
+                    (𝑂 − 𝐸)2
+               𝑋 =∑
+                       𝐸
+      Where O are observed frequencies and E are expected frequencies.
+
+
+
+
+                                                                             (Continued…/)
+
+
+
+
+                                                                              Page 15 of 18
+IB1490_A
+
+
+
+
+     Student’s t Distribution
+
+
+
+
+                                (Continued…/)
+
+
+
+                                Page 16 of 18
+IB1490_A
+
+
+
+
+     Chi-Square Distribution
+
+
+
+
+                               (Continued…/)
+
+
+
+                               Page 17 of 18
+IB1490_A
+
+
+
+
+     Normal Distribution
+
+
+
+
+                   END OF FORMULAE AND STATISTICAL TABLES
+
+
+
+
+                                                            Page 18 of 18
+

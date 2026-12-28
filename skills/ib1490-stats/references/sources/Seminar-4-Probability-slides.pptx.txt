@@ -1,0 +1,298 @@
+=== SLIDE 1
+Watch the videos on my.wbs each week
+Do the quiz questions after watching the videos each week (Participation 10%: complete the first five weeks' tasks by Friday 13th Nov. and complete all tasks by Friday 11th Dec.)
+Solve the exercises before the seminar in the following week 
+Materials are getting harder, it is important that you keep up with the pace
+This is the time to catch up if you are behind, there is just over one week until the first participation monitoring point.
+Individual assignment was released last week, which is due on Monday 23 Nov.
+You can ask any questions about the module content, assessment and the module administration in the Module Forum on my.wbs.
+The module leader will be available to answer any questions you may have after the live lecture on Thursday.
+The participation (10%) and the individual assignment (10%) are easier marks to get, so MAKE SURE YOU GET IT.
+
+Remember
+=== SLIDE 2
+Seminar 4
+Week 5
+=== SLIDE 3
+Probability
+=== SLIDE 4
+Q1 The probability of A is 0.60 and the probability of B is 0.45 and the probability of either is 0.80. What is the probability of both A and B?
+=== SLIDE 5
+Q1 The probability of A is 0.60 and the probability of B is 0.45 and the probability of either is 0.80. What is the probability of both A and B?
+0.6
+0.45
+0.8
+?
+=== SLIDE 6
+Q1 The probability of A is 0.60 and the probability of B is 0.45 and the probability of either is 0.80. What as the probability of both A and B?
+0.6
+0.45
+0.8
+?
++
+-
+=
+0.25
+0.6
+0.45
+0.8
+=== SLIDE 7
+Q2 The probability of A is 0.60 and the probability of B is 0.45 and the probability of both is 0.30. What is the conditional probability of A given B? Are A and B independent in a probability sense? 
+=== SLIDE 8
+Q2 The probability of A is 0.60 and the probability of B is 0.45 and the probability of both is 0.30. What is the conditional probability of A given B? Are A and B independent in a probability sense? 
+0.3
+0.45
+=== SLIDE 9
+Q2 The probability of A is 0.60 and the probability of B is 0.45 and the probability of both is 0.30. What is the conditional probability of A given B? 
+Are A and B independent in a probability sense? 
+=== SLIDE 10
+A and B are not independent
+Q2 The probability of A is 0.60 and the probability of B is 0.45 and the probability of both is 0.30. What is the conditional probability of A given B? 
+=== SLIDE 11
+Q3 
+A university was concerned about the basic skills of its first year undergraduate students and decided to offer them non-compulsory courses in critical appraisal and mathematics. Of the first year students, 40% signed up for the critical appraisal course and 50% for the mathematics course. Of those signing up for the critical appraisal course, 30% signed up for the mathematics course.
+
+What is the probability that a randomly selected first year student signed up for both courses?
+
+What is the probability that a randomly selected first year student who signed up for the mathematics course also signed up for the critical appraisal course?
+
+What is the probability that a randomly chosen first year student signed up for at least one of these two courses?
+
+Are the events “Signs up for critical appraisal course” and “Signs up for mathematics course” statistically independent?
+=== SLIDE 12
+Q3 
+A university was concerned about the basic skills of its first year undergraduate students and decided to offer them non-compulsory courses in critical appraisal and mathematics. Of the first year students, 40% signed up for the critical appraisal course and 50% for the mathematics course. Of those signing up for the critical appraisal course, 30% signed up for the mathematics course.
+
+What is the probability that a randomly selected first year student signed up for both courses?
+
+Define: 
+Event C: signed up for the critical appraisal course
+Event M: signed up for the mathematics course
+
+We know: P(C)=0.4; P(M)=0.5; P(M/C)=0.3
+=== SLIDE 13
+Q3 
+A university was concerned about the basic skills of its first year undergraduate students and decided to offer them non-compulsory courses in critical appraisal and mathematics. Of the first year students, 40% signed up for the critical appraisal course and 50% for the mathematics course. Of those signing up for the critical appraisal course, 30% signed up for the mathematics course.
+
+What is the probability that a randomly selected first year student signed up for both courses?
+
+We know: P(C)=0.4; P(M)=0.5; P(M/C)=0.3
+
+=== SLIDE 14
+Q3 
+A university was concerned about the basic skills of its first year undergraduate students and decided to offer them non-compulsory courses in critical appraisal and mathematics. Of the first year students, 40% signed up for the critical appraisal course and 50% for the mathematics course. Of those signing up for the critical appraisal course, 30% signed up for the mathematics course.
+
+What is the probability that a randomly selected first year student who signed up for the mathematics course also signed up for the critical appraisal course?
+=== SLIDE 15
+
+=== SLIDE 16
+Q3 
+A university was concerned about the basic skills of its first year undergraduate students and decided to offer them non-compulsory courses in critical appraisal and mathematics. Of the first year students, 40% signed up for the critical appraisal course and 50% for the mathematics course. Of those signing up for the critical appraisal course, 30% signed up for the mathematics course.
+
+What is the probability that a randomly chosen first year student signed up for at least one of these two courses?
+=== SLIDE 17
+
+=== SLIDE 18
+Q3 
+A university was concerned about the basic skills of its first year undergraduate students and decided to offer them non-compulsory courses in critical appraisal and mathematics. Of the first year students, 40% signed up for the critical appraisal course and 50% for the mathematics course. Of those signing up for the critical appraisal course, 30% signed up for the mathematics course.
+
+Are the events “Signs up for critical appraisal course” and “Signs up for mathematics course” statistically independent?
+=== SLIDE 19
+Q3 
+A university was concerned about the basic skills of its first year undergraduate students and decided to offer them non-compulsory courses in critical appraisal and mathematics. Of the first year students, 40% signed up for the critical appraisal course and 50% for the mathematics course. Of those signing up for the critical appraisal course, 30% signed up for the mathematics course.
+
+Are the events “Signs up for critical appraisal course” and “Signs up for mathematics course” statistically independent?
+=== SLIDE 20
+Q3 
+A university was concerned about the basic skills of its first year undergraduate students and decided to offer them non-compulsory courses in critical appraisal and mathematics. Of the first year students, 40% signed up for the critical appraisal course and 50% for the mathematics course. Of those signing up for the critical appraisal course, 30% signed up for the mathematics course.
+
+Are the events “Signs up for critical appraisal course” and “Signs up for mathematics course” statistically independent?
+0.40 × 0.50 = 0.20 
+0.12 
+Not independent
+=== SLIDE 21
+
+=== SLIDE 22
+Q4
+Using the information in Table 1 above and your knowledge of conditional probability rules, complete the missing probabilities in the tree overleaf. 
+Now imagine that you need to explain the results of this study to the TV manufacturer. What would be your assessment of the market and the influence of purchase intent on the actual purchase. 
+=== SLIDE 23
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== SLIDE 24
+
+
+
+
+
+
+
+
+
+
+
+
+=== SLIDE 25
+
+
+
+
+
+
+
+
+
+
+
+
+=== SLIDE 26
+
+
+
+
+
+
+
+
+
+
+=== SLIDE 27
+
+
+
+
+
+
+
+
+
+
+=== SLIDE 28
+
+
+
+
+
+
+
+
+=== SLIDE 29
+
+
+
+
+
+
+Way 1
+Way 2
+=== SLIDE 30
+
+
+
+
+
+Way 1
+Way 2
+=== SLIDE 31
+
+
+
+
+
+Way 1
+Way 2
+
+=== SLIDE 32
+
+
+Way 1
+Way 2
+
+=== SLIDE 33
+Now imagine that you need to explain the results of this study to the TV manufacturer. What would be your assessment of the market and the influence of purchase intent on the actual purchase. 
+=== SLIDE 34
+Q5 The company carries out a questionnaire study and obtains responses from 2000 randomly selected individuals in the identified location. Of the study participants, 825 are female. Of the female participants, 600 claimed to use the Internet for 30 hours or more per month and the remainder stated that they spend less than 30 hours per month online. Of the male participants, 750 stated that they use the Internet for 30 hours or more per month with the remainder having a usage of less than 30 hours per month.
+
+Specify the two events of interest from the above information and construct a contingency table to present the study data.
+
+Use the survey data to estimate the probability that a randomly selected person in the location of interest uses the Internet for ≥ 30 hours per month.
+
+Estimate the probability that a person will use the Internet for ≥ 30 hours per month given that the person is female.
+
+Estimate the probability that a person will use the Internet for < 30 hours per month given that the person is male.
+=== SLIDE 35
+Q5 The company carries out a questionnaire study and obtains responses from 2000 randomly selected individuals in the identified location. Of the study participants, 825 are female. Of the female participants, 600 claimed to use the Internet for 30 hours or more per month and the remainder stated that they spend less than 30 hours per month online. Of the male participants, 750 stated that they use the Internet for 30 hours or more per month with the remainder having a usage of less than 30 hours per month.
+
+Specify the two events of interest from the above information and construct a contingency table to present the study data.
+=== SLIDE 36
+Q5 The company carries out a questionnaire study and obtains responses from 2000 randomly selected individuals in the identified location. Of the study participants, 825 are female. Of the female participants, 600 claimed to use the Internet for 30 hours or more per month and the remainder stated that they spend less than 30 hours per month online. Of the male participants, 750 stated that they use the Internet for 30 hours or more per month with the remainder having a usage of less than 30 hours per month.
+
+Specify the two events of interest from the above information and construct a contingency table to present the study data.
+Let B be the event 
+“Online usage per month ≥ 30 hours”
+Let A be the event “Respondent is female”
+=== SLIDE 37
+Q5 The company carries out a questionnaire study and obtains responses from 2000 randomly selected individuals in the identified location. Of the study participants, 825 are female. Of the female participants, 600 claimed to use the Internet for 30 hours or more per month and the remainder stated that they spend less than 30 hours per month online. Of the male participants, 750 stated that they use the Internet for 30 hours or more per month with the remainder having a usage of less than 30 hours per month.
+
+Specify the two events of interest from the above information and construct a contingency table to present the study data.
+2000 people in the study (Sample size = 2000)
+825 women responded 2000 – 825 = 1175 men responded
+=== SLIDE 38
+Q5 The company carries out a questionnaire study and obtains responses from 2000 randomly selected individuals in the identified location. Of the study participants, 825 are female. Of the female participants, 600 claimed to use the Internet for 30 hours or more per month and the remainder stated that they spend less than 30 hours per month online. Of the male participants, 750 stated that they use the Internet for 30 hours or more per month with the remainder having a usage of less than 30 hours per month.
+
+Specify the two events of interest from the above information and construct a contingency table to present the study data.
+2000 people in the study (Sample size = 2000)
+825 women responded 2000 – 825 = 1175 men responded
+600 women use the Internet for ≥ 30 hours per month
+825 – 600 = 225 women use the Internet for < 30 hours per month
+=== SLIDE 39
+Q5 The company carries out a questionnaire study and obtains responses from 2000 randomly selected individuals in the identified location. Of the study participants, 825 are female. Of the female participants, 600 claimed to use the Internet for 30 hours or more per month and the remainder stated that they spend less than 30 hours per month online. Of the male participants, 750 stated that they use the Internet for 30 hours or more per month with the remainder having a usage of less than 30 hours per month.
+
+Specify the two events of interest from the above information and construct a contingency table to present the study data.
+2000 people in the study (Sample size = 2000)
+825 women responded 2000 – 825 = 1175 men responded
+600 women use the Internet for ≥ 30 hours per month
+825 – 600 = 225 women use the Internet for < 30 hours per month
+750 men use the Internet for ≥ 30 hours per month
+1175 – 750 = 425 men use the Internet for < 30 hours per month
+=== SLIDE 40
+Q5 The company carries out a questionnaire study and obtains responses from 2000 randomly selected individuals in the identified location. Of the study participants, 825 are female. Of the female participants, 600 claimed to use the Internet for 30 hours or more per month and the remainder stated that they spend less than 30 hours per month online. Of the male participants, 750 stated that they use the Internet for 30 hours or more per month with the remainder having a usage of less than 30 hours per month.
+
+Use the survey data to estimate the probability that a randomly selected person in the location of interest uses the Internet for ≥ 30 hours per month.
+=== SLIDE 41
+Q5 The company carries out a questionnaire study and obtains responses from 2000 randomly selected individuals in the identified location. Of the study participants, 825 are female. Of the female participants, 600 claimed to use the Internet for 30 hours or more per month and the remainder stated that they spend less than 30 hours per month online. Of the male participants, 750 stated that they use the Internet for 30 hours or more per month with the remainder having a usage of less than 30 hours per month.
+
+Use the survey data to estimate the probability that a randomly selected person in the location of interest uses the Internet for ≥ 30 hours per month.
+
+
+=== SLIDE 42
+Q5 The company carries out a questionnaire study and obtains responses from 2000 randomly selected individuals in the identified location. Of the study participants, 825 are female. Of the female participants, 600 claimed to use the Internet for 30 hours or more per month and the remainder stated that they spend less than 30 hours per month online. Of the male participants, 750 stated that they use the Internet for 30 hours or more per month with the remainder having a usage of less than 30 hours per month.
+
+Estimate the probability that a person will use the Internet for ≥ 30 hours per month given that the person is female.
+=== SLIDE 43
+Q5 The company carries out a questionnaire study and obtains responses from 2000 randomly selected individuals in the identified location. Of the study participants, 825 are female. Of the female participants, 600 claimed to use the Internet for 30 hours or more per month and the remainder stated that they spend less than 30 hours per month online. Of the male participants, 750 stated that they use the Internet for 30 hours or more per month with the remainder having a usage of less than 30 hours per month.
+
+Estimate the probability that a person will use the Internet for ≥ 30 hours per month given that the person is female.
+
+
+=== SLIDE 44
+Q5 The company carries out a questionnaire study and obtains responses from 2000 randomly selected individuals in the identified location. Of the study participants, 825 are female. Of the female participants, 600 claimed to use the Internet for 30 hours or more per month and the remainder stated that they spend less than 30 hours per month online. Of the male participants, 750 stated that they use the Internet for 30 hours or more per month with the remainder having a usage of less than 30 hours per month.
+
+Estimate the probability that a person will use the Internet for < 30 hours per month given that the person is male.
+=== SLIDE 45
+Q5 The company carries out a questionnaire study and obtains responses from 2000 randomly selected individuals in the identified location. Of the study participants, 825 are female. Of the female participants, 600 claimed to use the Internet for 30 hours or more per month and the remainder stated that they spend less than 30 hours per month online. Of the male participants, 750 stated that they use the Internet for 30 hours or more per month with the remainder having a usage of less than 30 hours per month.
+
+Estimate the probability that a person will use the Internet for < 30 hours per month given that the person is male.
+

@@ -1,0 +1,273 @@
+                                Seminar 7 (Week 8)
+
+                                        Solutions
+
+Solution Q1: (Adapted from ‘Mathematical Statistics with Applications’, Mendenhall et al)
+
+We are trying to see if there is evidence from the data that the population mean is
+
+different to 800 tons. As such, we will carry out a one sample t test:
+
+Step 1: H0: A mean of 800 tons of chemical is produced each day: (μ = 800)
+
+Step 2: H1: The mean chemical produced each day is not equal to 800 tons: (μ ≠ 800)
+Step 3: Assume that the null hypothesis, H0, is true.
+
+Step 4: Calculate the value of the test statistic for a one sample t test.
+                                         𝑥̅ − 𝜇0   𝑥̅ − 𝜇0
+                                   𝑡
+
+
+
+We already know that n = 5 (i.e. the sample size) and the hypothesised value, 𝜇0, is equal
+
+to 800. We still need the sample mean and the sample standard deviation. They are 795
+
+and 8.3367 respectively. Then
+
+
+
+
+Since we are undertaking a two-tailed test, we must use tables of the t distribution to
+find P(|T|>1.34) on 4 degrees of freedom. We see from tables that:
+
+P(T > 1.34) > P(T > 1.533) = 0.1. Hence, by the symmetry of the distribution we conclude
+
+that p > 0.2.
+
+Step 5: We therefore have no evidence that mean daily chemical production is not equal
+
+to 800 tons.
+
+Solution Q2:
+
+   a) Step 1: H0: The population means are the same in the two groups (i.e. μA = μB)
+       Step 2: H1: The population means are not the same in the two groups (i.e. μA ≠
+       μB)
+
+       Step 3: Assume that H0 is true
+
+       Step 4: Calculate the appropriate value of the test statistic and obtain the
+
+       corresponding p value:
+
+
+
+
+We are undertaking a two tailed test and must therefore find P(|T| > 2.49) on 12 degrees
+
+of freedom (i.e. (7-1)+(7-1)). From tables of the t distribution we see that 2.49 lies between
+
+2.179 and 2.681 which correspond to P values 0.025 and 0.010 respectively. We must
+
+double up the P values to account for the fact that we are undertaking a two tailed test.
+
+We therefore find that 0.02 < P < 0.05.
+
+Step 5: Since P < 0.05, our pre-determined level of significance, we conclude that we have
+
+evidence of a difference between the means of the two groups.
+
+   b) Calculations are the same. See Excel file for the solution.
+
+   c) In this question we are treating the data as paired. We must therefore carry out a
+
+       paired t test which is equivalent to carrying out a one sample t test on the
+
+       differences between the values in set A and Set B:
+                            Set A        Set B    Difference
+
+                                                    (A – B)
+
+                                 3           6        -3
+
+                                 8           14       -6
+
+                                 4           8        -4
+
+                                 6           4        2
+
+                                 9           16       -7
+
+                                 2           7        -5
+
+                              12             19       -7
+
+                                     Mean:           -4.29
+
+
+
+Step 1: H0: The mean difference between the observations in Set A and Set B is zero (i.e.
+μd = 0)
+
+Step 2: H1: The mean difference between the observations in Set A and Set B is not equal
+
+to zero (i.e. μd ≠ 0)
+
+Step 3: Assume that H0 is true
+
+Step 4: Calculate the value of the test statistic for the paired t test and obtain the
+
+corresponding
+
+P value:
+For this test we have 7 – 1 = 6 degrees of freedom and we need to find P(|T| > 3.61). From
+
+tables of the t distribution we find that 3.61 lies between the values 3.143 and 3.707 which
+
+correspond to P values 0.010 and 0.005 respectively. As usual, since we are carrying out a
+
+two tailed test, we will double these p values to give 0.01 < P < 0.02.
+
+
+
+Step 5: Our pre-determined level of significance was 0.05. Since we have obtained P < 0.02,
+
+we have strong evidence that the mean difference between the observations in the two
+
+groups is different to zero. If this question had related to some kind of intervention for
+
+which we took before and after measurements, we would conclude that the intervention
+
+had had an effect.
+
+From the calculations, we see that if we treated the two datasets in part (c) above as
+
+independent and carried out a two sample t test, the obtained t value is smaller and
+
+consequently the P value is larger. This is because a two sample t test makes an assumption
+
+of independence between the two groups. If the two groups are actually related, the
+
+independent samples test over-estimates the variability and is therefore less likely to reject
+
+the null hypothesis.
+
+
+
+Solution Q3:
+
+
+
+
+† t test
+        a) Step 1: Define the null hypothesis. H0: There is no difference in the mean weight
+
+           between the intervention group and the control group
+
+        Step 2: Define the alternative hypothesis. H1: There is a difference in the mean
+
+weight between the intervention group and the control group
+
+        Step 3: Assume that the null hypothesis is true. Let’s suppose that there is no
+
+difference in the mean weights of children in the two groups. We need to find out how
+
+likely it is that we would have obtained the data collected in the study if this really is the
+
+case.
+
+        Step 4: Calculate the test statistic and corresponding p value. In order to calculate
+
+the test statistic, we need to make use of the following information:
+
+   •    Intervention sample mean (𝑥̅1) = 12.98kg
+
+   •    Control sample mean (𝑥̅2) = 13.15kg
+
+   •    (Estimate of) standard error of difference between the means = 0.148
+
+The test statistic for the two sample t-test is as follows:
+                                   𝑥̅1 − 𝑥̅2         12.98 − 13.15
+                            𝑡=                   =                   = −1.149
+                                 𝑆𝐸(𝑥̅1 − 𝑥̅2)
+For this test we have 249+234-2 = 481 degrees of freedom, which is large. For ‘infinite’
+
+degrees of freedom (above 60), t = 1.149 (absolute value of the statistic we found) is less
+
+than 1.282 which corresponds to a probability of 0.100. If we double this (since we are
+
+carrying out a two tailed test) then we conclude that we have P > 0.2. This agrees with the
+
+P value of 0.24 reported. Step 5: Interpret the evidence
+
+With a P value greater than 0.2 (i.e. P = 0.24 in this case), the chance of collecting the data
+
+we have ended up with if the null hypothesis is true is high. As such, we conclude that we
+
+have no evidence to reject the null hypothesis and that we therefore have no evidence of
+
+a difference in the mean weights between the groups.
+       b) The 95% confidence interval for weight is stated as -0.17 (-0.46, 0.11). Since the
+
+          confidence interval contains zero (i.e. it runs from -0.46 all the way up to 0.11),
+
+          then it’s possible that the true difference between these means is zero. We
+
+          therefore have no evidence, at the 5% level, that they are different. In this case,
+
+          because we are subtracting one mean from another, zero is the ‘null value’.
+
+       c) The confidence interval for the difference in mean age (months) is stated as -
+
+          0.02 to 0.20 with a point estimate of -0.09. There is a clear error here as the
+
+          confidence interval does not contain the point estimate.
+
+Solution Q4:
+
+   a) You would need to undertake a paired analysis here (i.e. a paired t test) since the
+
+       twins are related and are therefore not independent. Remember, one of the main
+
+       assumptions of a two-sample t test is independence, so it is not appropriate here.
+
+   b) Since the exam marks of boys and girls are independent we can undertake an
+
+       independent samples t test here.
+
+   c) Both can be appropriate depending on what is measured. If the variable that is
+
+       measured can be viewed as independent in the “before” and “after”, a simple
+
+       twosample test can be used. If, however, the variable “before” correlates with the
+
+       variable “after”, a paired-test should be used. Paired tests are common when the
+
+       same variable is measured over time, in some cases some intervention happens
+
+       between the two measurements.
+
+
+
+Solution Q5:
+
+In order to answer, we will carry out a two sample t test to see if there is evidence from
+
+the data that the mean mark differs between boys and girls.
+
+Let’s run through the five steps of the hypothesis test:
+Step 1: H0: The mean mark is the same for boys and girls (i.e. μ1 = μ2)
+
+Step 2: H1: The mean mark is higher for boys than for girls (i.e. μ1 > μ2)
+
+Step 3: Assume that H0 is true
+
+Step 4: Calculate the value of the test statistic for these data. See Excel file.
+
+Since we are undertaking a one tailed test, we must find P(T > 1.9998) on 1398 degrees of
+
+freedom, i.e. (600 - 1) + (800 - 1). P-value is 0.023.
+
+Step 5: With a P value < 0.05 there is some evidence, that the mean scores are higher for
+
+boys then for girls.
+
+Statistical significance does not necessarily mean practical significance. The difference
+
+between the sample means is 1.1 marks. It is therefore questionable whether a difference
+
+of roughly 1 mark is really a cause for concern. This is a situation where a statistically
+
+significant result is not necessarily meaningful in a real-world context.
+

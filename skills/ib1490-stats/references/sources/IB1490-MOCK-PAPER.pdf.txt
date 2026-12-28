@@ -1,0 +1,334 @@
+UNIVERSITY OF WARWICK
+
+
+Paper Details
+
+Paper Code: IB1490
+
+Paper Title: Introduction to Statistics MOCK EXAM PAPER
+
+
+
+
+Exam Rubric
+
+Time Allowed: 2 hours
+
+Exam Type: Unrestricted Open Book Examination - Permitted Texts: Any
+
+Calculators may be used. One silent calculator, which is not capable of data storage or
+retrieval is permitted. Electronic devices such as, for example, a mobile phone, tablet, smart
+watch, fitbit or similar device are not permitted
+
+Statistical tables and selected formulae are provided at the back of this examination paper.
+
+
+Instructions
+
+You should answer ALL questions. The sum of obtainable marks across all questions is 100.
+Questions are NOT weighted equally.
+
+
+
+
+                                                                                               1
+Question 1 (45 marks)
+
+
+
+
+                                                (1 mark)
+
+
+
+
+                                               (3 marks)
+                        Question 1 continued over page…\
+
+                                                      2
+Question 1 continued…\
+
+
+
+
+                                              (10 marks)
+
+
+
+
+                                                (6 marks)
+
+                         Question 1 continued over page…\
+
+
+                                                       3
+Question 1 continued…\
+
+
+
+
+                                      (7 marks)
+
+
+
+
+                                      (8 marks)
+
+
+
+
+                                     (10 marks)
+
+                         Question 2 over page…\
+
+                                             4
+             (2 marks)
+
+
+
+
+            (12 marks)
+
+
+
+
+             (3 marks)
+
+ above,
+
+
+
+             (8 marks)
+
+
+
+
+Question 3 over page…\
+
+
+
+
+                    5
+Question 3 continued over page…\
+
+                              6
+Question 3 continued…\
+
+
+
+
+                                                                                     (6 marks)
+
+
+
+
+                                                                                     (2 marks)
+
+
+
+
+                                                                                     (2 marks)
+
+
+
+    d) Using your answer to part (c), assume that the well-being scores of different people
+    are independent. If Katja randomly selects 10 people from her population of interest:
+
+      (i)     State a suitable probability distribution for the number who obtain a score
+              lower than 5, giving its parameters.
+                                                                                   (3 marks)
+
+      (ii)    Calculate the probability that exactly two people obtain a score lower than 5.
+                                                                                  (5 marks)
+
+      (iii)   Calculate the probability that at least one person obtains a score lower than 5.
+                                                                                    (4 marks)
+
+
+
+
+                                                                                               7
+                                        Question 3 continued over page…\
+
+
+
+Question 3 continued…\
+
+
+
+
+                                                               (8 marks)
+
+                         End of Paper
+                                            Formula booklet over page…\
+
+
+
+
+                                                                      8
+                          Formulae and Statistical Tables
+
+Probability
+Given two events A and B:
+    •   If A and B are not mutually exclusive, then P(A  B) = P(A) + P(B) − P(A  B)
+    •   If A and B are mutually exclusive, then P(A  B) = P(A) + P(B)
+    •   If A and B are independent, then P(A  B) = P(A)  P(B)
+                                                                  P(A  B) P(A | B)P(B)
+    •   The probability of event B given event A is: P(B | A) =           =
+                                                                    P(A)      P(A)
+
+
+
+
+Binomial Distribution
+If X ~ Bin(n,p) then for r = 0, 1, 2, ....
+                           n!        r
+        P( X = r ) =                p (1 − p) n − r
+                       r!(n − r ) ! 
+
+
+
+Poisson Distribution
+If X ~ Pois(λ) then for k = 0, 1, 2, ....
+                𝑒 −𝜆 𝜆𝑘
+        𝑃 𝑋=𝑘 =
+                   𝑘!
+
+
+Hypothesis testing
+One sample t test
+The test statistic for a one sample t test is:
+                  𝑥̅ − 𝜇0
+           𝑡=        𝑠
+                      𝑛
+
+Where 𝑥̅ is the sample mean for a sample of size n and s is the sample standard
+deviation. The quantity 𝜇0 is the hypothesised population mean.
+
+
+
+
+                                                                             Continued…/
+
+                                                                                        9
+Continued…/
+
+
+ Two sample t test
+ The test statistic for a two sample t test is:
+                   𝑥̅1 − 𝑥̅2
+           𝑡=
+                 𝑆𝐸(𝑥̅1 − 𝑥̅2 )
+
+ Where:
+
+                              1  1
+           𝑆𝐸(𝑥̅1 − 𝑥̅2 ) = 𝑠√ +
+                              𝑛1 𝑛2
+
+ And:
+
+                                        𝑛1 − 1 𝑠12 + 𝑛2 − 1 𝑠22
+                                  𝑠=√
+                                          𝑛1 − 1 + 𝑛2 − 1
+
+
+ In these equations we are working with two samples of data with sample sizes 𝑛1
+ and 𝑛2 respectively. The first sample has mean 𝑥̅1 and standard deviation 𝑠1 . The
+ second sample has mean 𝑥̅2 and standard deviation 𝑠2 .
+
+
+
+
+ Paired t test
+ The test statistic for a paired t test is:
+                  𝑑̅
+          𝑡=𝑠
+                𝑑
+                     𝑛
+
+ In this case we have two matched samples of data (e.g. before and after scores for a
+ group of people). The sample size is n, 𝑑̅ is the mean of the differences between the
+ values in the two samples of data and 𝑠𝑑 is the standard deviation of the differences.
+
+
+
+
+                                                                                      10
+                                                                         Continued…/
+Continued…/
+
+
+ z test to compare two proportions (without continuity correction)
+ The test statistic for a z test to compare two proportions is:
+                  𝑝1 − 𝑝2
+          𝑧=
+               𝑆𝐸(𝑝1 − 𝑝2 )
+
+ Where:
+
+                                        1   1
+          𝑆𝐸(𝑝1 − 𝑝2 ) = √𝑝(1 − 𝑝)        +
+                                        𝑛1 𝑛2
+
+ And:
+                  𝑛1 𝑝1 + 𝑛2 𝑝2
+          𝑝=
+                    𝑛1 + 𝑛2
+
+ In this case we have two samples of data with sample sizes 𝑛1 and 𝑛2 respectively.
+ The sample proportion for the first sample is 𝑝1 and the sample proportion for the
+ second sample is 𝑝2 .
+
+
+
+
+ Chi square test for independence
+ The test statistic for the chi square test for independence is:
+
+              2
+                      (𝑂 − 𝐸)2
+          𝑋 =
+                         𝐸
+ Where O are observed frequencies and E are expected frequencies.
+
+
+
+
+                                                                                 11
+                           Continued…/
+Continued…/
+
+
+Student’s t Distribution
+
+
+
+
+                                   12
+                          Continued…/
+Continued…/
+
+
+Chi-Square Distribution
+
+
+
+
+                                  13
+                                                       Continued…/
+Continued…/
+
+
+Normal Distribution
+
+
+
+
+              END OF FORMULAE AND STATISTICAL TABLES
+
+
+
+
+                                                               14
+

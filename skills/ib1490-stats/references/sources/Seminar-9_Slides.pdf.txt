@@ -1,0 +1,911 @@
+The development of IB1490 based on students’ feedback
+• Weekly quizzes and individual assignment – introduced to help students test their
+  knowledge continuously and identify areas for improvement, reducing reliance on the final
+  exam. The individual assignment also enables students to apply their analytical skills in Excel
+  and develop the ability to write a short report to communicate their findings effectively.
+
+• Expanded Excel content – seminars have been enhanced to include more Excel guidance,
+  directly supporting the skills required for the individual assignment. This alignment helps
+  students apply what they learn in seminars to their own data analysis and reporting tasks.
+
+• Flipped classroom approach – pre-recorded online lectures are used to enhance
+  engagement and allow students to learn at their own pace.
+
+• Face-to-face sessions – provided to maintain personal contact and discussion time with the
+  lecturer and seminar tutors.
+
+• Additional examples and past exam questions – integrated into in-person lectures to
+  reinforce understanding and prepare students more effectively.
+                     Module feedback – open now!
+                    1. Login to my.wbs
+                    2. Select the module you wish to give feedback for
+                       from the ‘Quick Links’ at the top of the screen
+                    3. Click on the ‘Go’ button at the top of the module
+Your opinion           homepage
+matters!            4. Complete your module feedback before
+Each year Student      20th December!
+Voice feedback
+contributes to
+module
+development
+Seminar 9
+  Week 10
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+
+a) Produce a suitable plot of the data
+b) Compute the covariance
+c) Compute Pearson’s correlation coefficient
+d) Compute Spearman’s correlation coefficient
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+
+a) Produce a suitable plot of the data
+
+                      10
+
+                       9
+
+                       8
+
+                       7
+
+                       6
+
+                       5
+
+                       4
+
+                       3
+
+                       2
+
+                       1
+
+                       0
+                           0    1        2      3       4       5        6   7   8
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+
+a) Produce a suitable plot of the data
+b) Compute the covariance
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+
+a) Produce a suitable plot of the data
+b) Compute the covariance
+
+                                                      σ 𝑥 − 𝑥)(𝑦
+                                                             ҧ   − 𝑦ത
+                                         𝑐𝑜𝑣 𝑥, 𝑦 =
+                                                           𝑛−1
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+
+a) Produce a suitable plot of the data
+b) Compute the covariance
+
+                                                      σ 𝑥 − 𝑥)(𝑦
+                                                             ҧ   − 𝑦ത
+                                         𝑐𝑜𝑣 𝑥, 𝑦 =
+                                                           𝑛−1
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+
+a) Produce a suitable plot of the data
+b) Compute the covariance
+
+                                                      σ 𝑥 − 𝑥)(𝑦
+                                                             ҧ   − 𝑦ത
+                                         𝑐𝑜𝑣 𝑥, 𝑦 =
+                                                           𝑛−1
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+
+a) Produce a suitable plot of the data
+b) Compute the covariance
+
+                                                      σ 𝑥 − 𝑥)(𝑦
+                                                             ҧ   − 𝑦ത
+                                         𝑐𝑜𝑣 𝑥, 𝑦 =
+                                                           𝑛−1
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+
+a) Produce a suitable plot of the data
+b) Compute the covariance
+
+                                                      σ 𝑥 − 𝑥)(𝑦
+                                                             ҧ   − 𝑦ത
+                                         𝑐𝑜𝑣 𝑥, 𝑦 =
+                                                           𝑛−1
+
+
+
+
+                                                                         14
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+
+a) Produce a suitable plot of the data
+b) Compute the covariance
+
+                                                      σ 𝑥 − 𝑥)(𝑦
+                                                             ҧ   − 𝑦ത
+                                         𝑐𝑜𝑣 𝑥, 𝑦 =
+                                                           𝑛−1
+
+
+
+
+                                                                         14
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+
+a) Produce a suitable plot of the data                            𝑐𝑜𝑣(𝑥, 𝑦)
+b) Compute the covariance                                   𝑟𝑥𝑦 =
+c) Compute Pearson’s correlation coefficient                        𝑠𝑋 𝑠𝑦
+
+
+
+
+                                                                              14
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+
+a) Produce a suitable plot of the data
+b) Compute the covariance
+c) Compute Pearson’s correlation coefficient
+d) Compute Spearman’s correlation coefficient
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+
+a) Produce a suitable plot of the data
+b) Compute the covariance                                  Spearman correlation is Pearson correlation based on ranks
+c) Compute Pearson’s correlation coefficient
+d) Compute Spearman’s correlation coefficient
+Q2: Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+                                                            Spearman correlation is Pearson correlation based on ranks
+a) Produce a suitable plot of the data
+b) Compute the covariance
+c) Compute Pearson’s correlation coefficient
+d) Compute Spearman’s correlation coefficient
+Q4. Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+a) Use an appropriate plot to explore the relationship between age and length. Clearly describe the nature of any
+   apparent relationship.
+b) Calculate Pearson’s correlation coefficient between age and length. Calculate the coefficient of determination and
+   explain what it means.
+c) Fit a simple linear regression model to investigate the relationship between age and length. Is age a predictor of
+   an infant’s length? Write down the form of the fitted model and a sentence to explain what it means in simple
+   terms.
+d) Provide the 95% confidence interval for the estimate of the slope coefficient. The formula for the residual standard
+                          σ 𝑦−𝑦ො 2
+   deviation is: 𝑠𝑟𝑒𝑠 =     𝑛−2
+e) Test whether the slope coefficient is different from 0.
+f) Use the data analysis package in Excel (ToolPak) to check your results.
+g) Produce three plots: a scatter plot of the predicted values (x-axis) against the model residuals (y-axis), a scatter plot
+   of x values (x-axis) and the residuals, and the histogram of the residuals. Comment on whether the model
+   assumptions appear to be satisfied.
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+a) Use an appropriate plot to explore the relationship between age and length. Clearly describe the nature of any
+   apparent relationship.
+                          110
+
+
+
+
+                          100
+
+
+
+
+                          90
+
+
+
+
+                          80
+            Length (cm)
+
+
+
+
+                          70
+
+
+
+
+                          60
+
+
+
+
+                          50
+
+
+
+
+                          40
+                                0   5   10     15          20         25      30         35        40
+                                                       Age (months)
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+a) Use an appropriate plot to explore the relationship between age and length. Clearly describe the nature of any
+   apparent relationship.
+b) Calculate Pearson’s correlation coefficient between age and length. Calculate the coefficient of determination and
+   explain what it means.
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+a) Use an appropriate plot to explore the relationship between age and length. Clearly describe the nature of any
+   apparent relationship.
+b) Calculate Pearson’s correlation coefficient between age and length. Calculate the coefficient of determination and
+   explain what it means.
+
+
+
+
+                                                  σ𝑛𝑖=1(𝑥𝑖 − 𝑥)(𝑦
+                                                              ҧ 𝑖 − 𝑦)
+                                                                    ത
+                                            𝑟𝑥𝑦 =
+                                                        𝑛 − 1 𝑠𝑋 𝑠𝑦
+                                                           N=190
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+a) Use an appropriate plot to explore the relationship between age and length. Clearly describe the nature of any
+   apparent relationship.
+b) Calculate Pearson’s correlation coefficient between age and length. Calculate the coefficient of determination and
+   explain what it means.
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+a) Use an appropriate plot to explore the relationship between age and length. Clearly describe the nature of any
+   apparent relationship.
+b) Calculate Pearson’s correlation coefficient between age and length. Calculate the coefficient of determination and
+   explain what it means.
+
+
+
+
+                                              R-squared is the coefficient of determination
+
+                                              It is the square of Pearson’s correlation
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+
+Fit a simple linear regression model to investigate the relationship between age and length. Is age a predictor of an
+infant’s length? Write down the form of the fitted model and a sentence to explain what it means in simple terms.
+ Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+ 190 infants.
+
+ Fit a simple linear regression model to investigate the relationship between age and length. Is age a predictor of an
+ infant’s length? Write down the form of the fitted model and a sentence to explain what it means in simple terms.
+
+                                           𝑙𝑒𝑛𝑔𝑡ℎ = 𝑎 + 𝑏 ∗ 𝑎𝑔𝑒 + 𝑒𝑟𝑟𝑜𝑟
+
+
+
+
+                    n  n 
+                     xi   yi 
+                    i =1  i =1 
+         n
+
+           x y
+             i i −
+                          n
+bˆ =   i =1
+                                  2
+                         n
+                              
+                        xi 
+                       i =1 
+             n
+
+           
+           i =1
+                xi
+                  2
+                    −
+                            n
+ Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+ 190 infants.
+
+ Fit a simple linear regression model to investigate the relationship between age and length. Is age a predictor of an
+ infant’s length? Write down the form of the fitted model and a sentence to explain what it means in simple terms.
+
+                                           𝑙𝑒𝑛𝑔𝑡ℎ = 𝑎 + 𝑏 ∗ 𝑎𝑔𝑒 + 𝑒𝑟𝑟𝑜𝑟
+
+
+
+
+                    n  n 
+                     xi   yi 
+                    i =1  i =1 
+         n
+
+           x y
+             i i −
+                          n
+bˆ =   i =1
+                                  2
+                         n
+                              
+                        xi 
+                       i =1 
+             n
+
+           
+           i =1
+                xi
+                  2
+                    −
+                            n
+ Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+ 190 infants.
+
+ Fit a simple linear regression model to investigate the relationship between age and length. Is age a predictor of an
+ infant’s length? Write down the form of the fitted model and a sentence to explain what it means in simple terms.
+
+                                           𝑙𝑒𝑛𝑔𝑡ℎ = 𝑎 + 𝑏 ∗ 𝑎𝑔𝑒 + 𝑒𝑟𝑟𝑜𝑟
+
+
+
+
+                    n  n 
+                     xi   yi 
+                    i =1  i =1 
+         n
+
+           x y
+             i i −
+                          n
+bˆ =   i =1
+                                  2
+                         n
+                              
+                        xi 
+                       i =1 
+             n
+
+           
+           i =1
+                xi
+                  2
+                    −
+                            n
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+
+Fit a simple linear regression model to investigate the relationship between age and length. Is age a predictor of an
+infant’s length? Write down the form of the fitted model and a sentence to explain what it means in simple terms.
+
+                                          𝑙𝑒𝑛𝑔𝑡ℎ = 𝑎 + 𝑏 ∗ 𝑎𝑔𝑒 + 𝑒𝑟𝑟𝑜𝑟
+
+
+
+
+          aˆ = y − bˆx
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+
+Fit a simple linear regression model to investigate the relationship between age and length. Is age a predictor of an
+infant’s length? Write down the form of the fitted model and a sentence to explain what it means in simple terms.
+
+                                          𝑙𝑒𝑛𝑔𝑡ℎ = 𝑎 + 𝑏 ∗ 𝑎𝑔𝑒 + 𝑒𝑟𝑟𝑜𝑟
+
+
+
+
+          aˆ = y − bˆx
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+
+Fit a simple linear regression model to investigate the relationship between age and length. Is age a predictor of an
+infant’s length? Write down the form of the fitted model and a sentence to explain what it means in simple terms.
+
+                                            ෣ = 64.35 + 0.697 ∗ 𝑎𝑔𝑒
+                                          𝑙𝑒𝑛𝑔𝑡ℎ
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Provide the 95% confidence interval for the estimate of the slope coefficient. The formula for the residual standard
+deviation is:
+                                                        σ 𝑦 − 𝑦ො 2
+                                               𝑠𝑟𝑒𝑠 =
+                                                          𝑛−2
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Provide the 95% confidence interval for the estimate of the slope coefficient.
+
+                                             𝑏෠ ± 𝑡𝑛−2,0.025 𝑆𝐸 𝑏෠
+
+                                                           𝑠𝑟𝑒𝑠
+                                                𝑆𝐸 𝑏෠ =
+                                                            𝑆𝑥𝑥
+
+                                                      σ 𝑦 − 𝑦ො 2
+                                            𝑠𝑟𝑒𝑠 =
+                                                        𝑛−2
+                                                𝑆𝑥𝑥 = ෍(𝑥𝑖 −𝑥ҧ )2
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Provide the 95% confidence interval for the estimate of the slope coefficient.
+
+
+                                             𝑏෠ ± 𝑡𝑛−2,0.025 𝑆𝐸 𝑏෠
+
+
+
+
+                                         =T.INV(0.975,J12-2)
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Provide the 95% confidence interval for the estimate of the slope coefficient.
+
+
+                                             𝑏෠ ± 𝑡𝑛−2,0.025 𝑆𝐸 𝑏෠
+                                                                                      ෣ = 64.35 + 0.697 ∗ 𝑎𝑔𝑒
+                                                                                    𝑙𝑒𝑛𝑔𝑡ℎ
+
+
+
+
+                                                        Residual
+
+                                                      σ 𝑦 − 𝑦ො 2
+                                             𝑠𝑟𝑒𝑠 =
+                                                        𝑛−2
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Provide the 95% confidence interval for the estimate of the slope coefficient.
+
+                                             𝑏෠ ± 𝑡𝑛−2,0.025 𝑆𝐸 𝑏෠
+
+
+
+
+                                           𝑆𝑥𝑥 = ෍(𝑥𝑖 −𝑥ҧ )2
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Provide the 95% confidence interval for the estimate of the slope coefficient.
+
+                                             𝑏෠ ± 𝑡𝑛−2,0.025 𝑆𝐸 𝑏෠
+
+
+
+
+                                                      𝑠𝑟𝑒𝑠
+                                            𝑆𝐸 𝑏෠ =
+                                                       𝑆𝑥𝑥
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Provide the 95% confidence interval for the estimate of the slope coefficient.
+
+
+
+
+                                           𝑏෠ ± 𝑡𝑛−2,0.025 𝑆𝐸 𝑏෠
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+
+Test whether the slope coefficient is different from 0.
+
+
+   Step 1. H0: The slope coefficient 𝑏 = 0.
+   Step 2:H1: The slope coefficient 𝑏 ≠ 0
+   Step 3: Assume H0 is true
+   Step 4: Calculate the appropriate value of the test statistic and obtain the p-value. We need to calculate
+   the two-sided t-statistic:
+
+
+                                                            𝑏෠
+                                                    𝑡=
+                                                          𝑆𝐸(𝑏෠ ൯
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+
+Test whether the slope coefficient is different from 0.
+   Step 4: Calculate the appropriate value of the test statistic and obtain the p-value. We need to calculate
+   the two-sided t-statistic:
+
+
+
+
+                                                      𝑏෠
+                                               𝑡=
+                                                    𝑆𝐸(𝑏෠ ൯
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+
+Test whether the slope coefficient is different from 0.
+   Step 4: Calculate the appropriate value of the test statistic and obtain the p-value. We need to calculate
+   the two-sided t-statistic:
+
+
+
+
+                                             =T.DIST.2T(J19,J12-2)
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+
+Test whether the slope coefficient is different from 0.
+   Step 4: Calculate the appropriate value of the test statistic and obtain the p-value. We need to calculate
+   the two-sided t-statistic:
+
+
+
+
+Step 5: ???
+ Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+ 190 infants.
+
+ Test whether the slope coefficient is different from 0.
+     Step 4: Calculate the appropriate value of the test statistic and obtain the p-value. We need to calculate
+     the two-sided t-statistic:
+
+
+
+
+Step 5: P-value is below 0.05 (our chosen significance level), therefore we have evidence to reject the null. This implies
+that there is a strong relationship between age and length of a baby.
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Use the data analysis package in Excel (ToolPak) to check your results.
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Use the data analysis package in Excel (ToolPak) to check your results.
+
+
+
+
+      Find Regression
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Use the data analysis package in Excel (ToolPak) to check your results.
+
+
+
+
+                                                     Length
+                                                        Age
+                                            Include labels
+
+
+                                          Where you want the
+                                          output to appear
+
+
+
+                                         Residuals and plots
+
+                                          Normal probability
+      Find Regression                     plots
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Use the data analysis package in Excel (ToolPak) to check your results.
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Use the data analysis package in Excel (ToolPak) to check your results.
+
+
+
+
+              ( x y −  x  y n)
+                                                       SStotal =  y − ( yi ) n
+                                                2
+                                                                         2                 2
+    SSreg   =      i   i       i           i
+
+                 x − ( x ) n
+                           2           2                                 i
+                           i       i
+
+
+
+
+                                                     SS reg
+                                               R =
+                                                2
+
+                                                     SStotal
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Use the data analysis package in Excel (ToolPak) to check your results.
+
+
+
+
+                                                                        2 =
+                                                                              σ 𝑦 − 𝑦ො 2
+                                                                       𝑠𝑟𝑒𝑠
+                                                                                𝑛−2
+
+                                                              Residual standard deviation squared
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Use the data analysis package in Excel (ToolPak) to check your results.
+
+
+
+
+                                                                          F-statistic and corresponding p-value
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Use the data analysis package in Excel (ToolPak) to check your results.
+Q4 Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and ages (months) of
+190 infants.
+Produce three plots: a scatter plot of the predicted values (x-axis) against the model residuals (y-axis), a scatter plot of
+x values (x-axis) and the residuals, and the histogram of the residuals. Comment on whether the model assumptions
+appear to be satisfied.
+            15
+
+            10
+
+             5
+Residuals
+
+
+
+
+             0
+                  65   70   75                   80        85               90
+             -5
+
+            -10
+
+            -15
+
+            -20
+                                 Fitted values
+                                                                  15
+
+                                                                  10
+
+                                                                   5
+                                                      Residuals
+
+
+
+
+                                                                   0
+                                                                        0   5    10   15    20   25   30   35   40
+                                                                   -5
+
+                                                                  -10
+
+                                                                  -15
+
+                                                                  -20
+                                                                                           Age
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+b) Use the scatter plot function in Excel to plot the three datasets and comment on your results.
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+
+
+
+                                                            Means of the variables
+
+
+
+
+                                      σ𝑛𝑖=1(𝑥𝑖 − 𝑥)(𝑦
+                                                  ҧ 𝑖 − 𝑦)
+                                                        ത
+                                𝑟𝑥𝑦 =
+                                            𝑛 − 1 𝑠𝑋 𝑠𝑦
+
+                                  Sample size
+                                                      Standard deviations of the variables
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+
+
+
+
+              σ𝑛𝑖=1(𝑥𝑖 − 𝑥)(𝑦
+                          ҧ 𝑖 − 𝑦)
+                                ത
+        𝑟𝑥𝑦 =
+                    𝑛 − 1 𝑠𝑋 𝑠𝑦
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+
+
+
+
+              σ𝑛𝑖=1(𝑥𝑖 − 𝑥)(𝑦
+                          ҧ 𝑖 − 𝑦)
+                                ത
+        𝑟𝑥𝑦 =
+                    𝑛 − 1 𝑠𝑋 𝑠𝑦
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+
+
+
+
+              σ𝑛𝑖=1(𝑥𝑖 − 𝑥)(𝑦
+                          ҧ 𝑖 − 𝑦)
+                                ത
+        𝑟𝑥𝑦 =
+                    𝑛 − 1 𝑠𝑋 𝑠𝑦
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+
+
+
+
+              σ𝑛𝑖=1(𝑥𝑖 − 𝑥)(𝑦
+                          ҧ 𝑖 − 𝑦)
+                                ത
+        𝑟𝑥𝑦 =
+                    𝑛 − 1 𝑠𝑋 𝑠𝑦
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+
+
+
+
+              σ𝑛𝑖=1(𝑥𝑖 − 𝑥)(𝑦
+                          ҧ 𝑖 − 𝑦)
+                                ത
+        𝑟𝑥𝑦 =
+                    𝑛 − 1 𝑠𝑋 𝑠𝑦
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+
+
+
+
+              σ𝑛𝑖=1(𝑥𝑖 − 𝑥)(𝑦
+                          ҧ 𝑖 − 𝑦)
+                                ത
+        𝑟𝑥𝑦 =
+                    𝑛 − 1 𝑠𝑋 𝑠𝑦
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+
+
+
+
+                                                                                                             55.01
+                                                                                            𝑟𝑥𝑦 =
+                                                                                                    10 ∗ 3.31662 ∗ 2.03157
+
+
+
+
+              σ𝑛𝑖=1(𝑥𝑖 − 𝑥)(𝑦
+                          ҧ 𝑖 − 𝑦)
+                                ത
+        𝑟𝑥𝑦 =
+                    𝑛 − 1 𝑠𝑋 𝑠𝑦
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+
+
+
+                             When we do the calculations for all three,
+                                         we find that ?
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+
+
+                             When we do the calculations for all three,
+                         we find that they are all the same and equal 0.816
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+b) Use the scatter plot function in Excel to plot the three datasets and comment on your results.
+Q1: Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values for three pairs of
+variables: (x1, y1), (x2, y2) and (x3, y3).
+a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find? Use Excel for your
+    calculations.
+b) Use the scatter plot function in Excel to plot the three datasets and comment on your results.
+    12                                                            10
+                                                                  9
+    10
+                                                                  8
+                                                                  7
+    8
+                                                                  6
+
+    6                                                             5
+                                                                  4
+    4                                                             3
+                                                                  2
+    2
+                                                                  1
+
+    0                                                             0
+         0   2   4   6    8   10            12   14   16               0   2        4   6   8   10   12   14   16
+                                   14
+
+                                   12
+
+                                   10
+
+                                   8
+
+                                   6
+
+                                   4
+
+                                   2
+
+                                   0
+                                        0             5    10     15           20
+Q3: See three data sets in the Excel file under Q3. Use scatter plots to decide what kind of relationship is shown
+by the following pairs of scores. Then state whether Pearson’s correlation or Spearman’s rho would provide the
+more appropriate correlation coefficient and calculate by hand.
+Q3: See three data sets in the Excel file under Q3. Use scatter plots to decide what kind of relationship is shown
+by the following pairs of scores. Then state whether Pearson’s correlation or Spearman’s rho would provide the
+more appropriate correlation coefficient and calculate by hand.
+
+                    Dataset 1                                                                                          Dataset 2
+16                                                                                 16
+
+14                                                                                 14
+
+12                                                                                 12
+
+10                                                                                 10
+
+ 8                                                                                 8
+
+ 6                                                                                 6
+
+ 4                                                                                 4
+
+ 2                                                                                 2
+
+ 0                                                                                 0
+     0     2        4           6            8           10                             0        1        2        3     4     5   6   7   8   9
+
+                                                                  Dataset 3
+                                    16
+
+                                    14
+
+                                    12
+
+                                    10
+
+                                    8
+
+                                    6
+
+                                    4
+
+                                    2
+
+                                    0
+                                         0       2   4        6       8       10            12       14       16
+

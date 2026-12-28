@@ -1,0 +1,299 @@
+WBS Undergraduate Update – Week 4 w/c 26 Oct
+• ACADEMIC SUPPORT: missed a class? You don’t need to email -check
+  the A-Z ‘Attendance Monitoring'’ to find out how to log your absence
+  on my.wbs.
+• OPPORTUNITY: looking for flexible, part-time paid work? View the A-
+  Z 'Part-time Work/ Paid Opportunities'' for the latest vacancies.
+• ACADEMIC SUPPORT: see the A-Z for guidance and tips on
+  groupwork, academic writing, AI and Academic Integrity and
+  Academic Misconduct
+• WELLBEING: act now if you have a long-term health condition,
+  disability or learning difference — you may qualify for Reasonable
+  Adjustments. Book with Disability Services by Mon 4 Nov to get
+  support in place for Dec–Mar assessment.
+• OPPORTUNITY: interested in studying abroad or completing a
+  work placement as part of your degree? If so, check out our
+  dedicated 'Year Away Hub' in the A-Z.
+Undergraduate Programme Team 2026/27                                     my.wbs.ac.uk
+IB149 Introduction to Statistics
+
+Lecture 4
+
+Dr Wenjuan Zhang
+          So far you should have…
+• Found your way around my.wbs….
+
+• Watched the following videos:
+     •   Week 3: Descriptive Statistics 1 & 2
+ •             Probability 1 & 2
+
+     •   Week 4: Normal distribution
+     •           Z - tables
+     •           Binomial distribution
+     •           Poisson distribution
+
+     • This lecture focuses on Probability
+        You should have learnt…
+1. Understanding risk and uncertainty is crucial for
+   decision making.
+
+2. We are working with the ‘frequentist definition’ of
+   probability…
+          Calculating probability
+• In Probability – part 1 we saw the following:
+
+               Frequentist probability
+        • The ‘frequency’ definition of probability
+           – Also known as empirical probability
+
+        • The (true) probability of an event is defined as:
+           “The limit of the relative frequency in a large
+             number of trials under similar conditions”
+          Example
+        • When tossing a fair coin, P(head) = 0.5
+        • Expect the estimates of this probability to be more
+          accurate with more tosses (e.g. 100, 1000, 10000 etc)
+
+                                                                  9
+   You should also have learnt…
+3. There are a number of rules for combining
+   probabilities:
+
+         • P(A  B)     = P(A “and” B)
+
+         • P(A  B)     = P(A “or” B)
+
+         • P(A | B)     = P(A “given” B)
+An example
+The information from the sales rep includes the following details. It is
+based on a sample of 1000 customers entering the store and the true
+shoplifting rate is assumed to be 20/1000 = 0.02 = 2%.
+
+
+
+
+Define:
+Event B: the scanner buzzes
+Event Bc: the scanner does NOT buzz
+Event S: the customer is a shoplifter
+Event Sc: the customer is NOT a shoplifter
+          S
+B
+
+          SC
+BC
+
+               B
+     S
+
+               BC
+     SC
+44-28=16        28             44
+
+             980-28=952
+20 -16 = 4   956-4=952    1000-44=956
+
+  20         1000-            1000
+             20=980
+              S             SC
+                                       PPV
+                                       P(S/B)=16/44
+B
+                                      NPV
+BC                                    P(SC/BC)=952/956
+
+                                     Accuracy
+                                     P(A)=(16+952)/1000
+     Sensitivity  Specificity
+     P(B/S)=16/20 P(BC/SC)=952/980
+Conditional probability: Cancer Screening
+
+  • 90% women WITH cancer will be correctly identified
+    by a mammogram
+
+  • 90% women WITHOUT cancer will be correctly
+    identified by a mammogram
+
+  • 1% of women who do mammograms actually have
+    cancer
+
+  What is the probability that a randomly chosen woman
+  has a positive mammogram?
+
+  What is the probability that a women with a positive
+  mammogram actually has cancer?
+           Conditional probability: Cancer Screening
+                     Use Probability Tree
+          Let’s imagine what happens with 1000 women who did mammograms
+
+                         Have cancer
+
+                             10
+
+
+
+   1000
+                         Doesn’t have
+                         cancer
+1% of women
+who do                      990
+mammogram
+s actually
+have cancer
+         Conditional probability: Cancer Screening
+                   Use Probability Tree
+        Let’s imagine what happens with 1000 women who did mammograms
+
+
+                                                    Positive
+90% women WITH          Have cancer
+cancer will be                                        9
+correctly identified        10
+                                                   Negative
+by a mammogram
+                                                       1
+
+ 1000
+                        Doesn’t have
+                        cancer
+                           990
+         Conditional probability: Cancer Screening
+                   Use Probability Tree
+        Let’s imagine what happens with 1000 women who did mammograms
+
+
+                                                    Positive
+                        Have cancer
+                                                      9
+                            10
+                                                   Negative
+                                                       1
+
+ 1000                                               Positive
+                        Doesn’t have
+                        cancer                         99
+90% women                  990                      Negative
+WITHOUT cancer will
+be correctly                                          891
+identified by a
+mammogram
+           Conditional probability: Cancer Screening
+                     Use Probability Tree
+                 What is the probability that a randomly
+               chosen woman has a positive mammogram?
+
+                                                     Positive
+                        Have cancer
+                                                       9
+                            10
+                                                    Negative
+                                                           1    9 + 99
+                                                                       = 0.108
+                                                                 1000
+    1000                                             Positive
+                        Doesn’t
+                        have cancer                        99
+1% of women
+who do                     990                       Negative
+mammogram
+s actually                                             891
+have cancer
+              Conditional probability: Cancer Screening
+                        Use Probability Tree
+                        What is the probability that a women with a
+                        positive mammogram actually has cancer?
+
+1% of women                                                    Positive
+who do                       Have cancer
+                                                                  9
+mammogram                         10
+s actually                                                    Negative       9
+have cancer                                                       1               = 0.08
+                                                                           9 + 99
+
+     1000                                                      Positive
+                             Doesn’t have
+                             cancer                               99
+                                  990                          Negative
+                                                                 891
+
+                Probability to have cancer is only 8% if you tested positive!
+       Conditional probability: Cancer Screening
+                Use Probability Rule 3
+• 90% women WITH cancer will be correctly identified by a mammogram:
+                          P(P/C)=0.9
+• 90% women WITHOUT cancer will be correctly identified by a
+  mammogram
+                      P (PC/CC)=0.9
+
+• 1% of women who do mammograms actually have cancer
+
+                          P(C)=0.01
+Define:
+Event C: women with cancer
+Event Cc: women without cancer                 Probability calculation: Rule 3
+Event P: mammogram positive
+Event Pc: mammogram negative                     Conditional Probability: The probability of
+                                                 the event B|A is:
+                                                                 P(A  B)
+                                                                   P(A)
+         Conditional probability: Cancer Screening
+                  Use Probability Rule 3
+                What is the probability that a randomly P(P)=?
+              chosen woman has a positive mammogram?
+
+                                                    Positive
+                       Have cancer P(P/C)=0.9
+                                                      9
+                           10
+         P(C)=0.01                                 Negative
+                                   P(PC/C)=0.1         1         9 + 99
+                                                                        = 0.108
+                                                                  1000
+  1000                                              Positive
+                      Doesn’t     P(P/CC)=0.1
+                      have cancer                      99
+         P(CC)=0.99       990                       Negative
+
+                                   P (PC/CC)=0.9      891
+
+
+P(P)=P(P ∩ C)+P(P ∩ CC)=P(P/C)P(C)+P(P/ CC)P(CC)=0.9×0.01+0.1×0.99=0.108
+                          Conditional probability: Cancer Screening
+                                   Use Probability Rule 3
+                                       What is the probability that a women with a
+                                                                                       P(C/P)=?
+                                       positive mammogram actually has cancer?
+
+                                                                            Positive
+                                            Have cancer P(P/C)=0.9
+                                                                               9
+                                                10
+                          P(C)=0.01                                        Negative        9
+                                                         P(PC/C)=0.1           1              = 0.08
+                                                                                          108
+
+               1000                                                         Positive
+                                            Doesn’t     P(P/CC)=0.1
+                                            have cancer                        99
+                          P(CC)=0.99            990                         Negative
+
+                                                         P (PC/CC)=0.9        891
+                      𝑷
+       𝑷(𝑪∩𝑷)   𝑷 𝑪 𝑷(𝑪) 𝟎.𝟗×𝟎.𝟎𝟏 𝟎.𝟎𝟎𝟗
+P(C/P)=       =         = 𝟎.𝟏𝟎𝟖 = 𝟎.𝟏𝟎𝟖 = 𝟏𝟎𝟖
+                                           𝟗
+                                              = 𝟎. 𝟎𝟖, 𝑷 𝑷 𝒊𝒔 𝒄𝒂𝒍𝒄𝒖𝒍𝒂𝒕𝒆𝒅 𝒇𝒓𝒐𝒎 𝒕𝒉𝒆 𝒍𝒂𝒔𝒕 𝒔𝒍𝒊𝒅𝒆
+        𝑷(𝑷)      𝑷(𝑷)
+                                           Remember
+1. Watch the videos on my.wbs each week before coming to the live lecture
+2. Do the quiz questions after watching the videos each week
+3. Solve the exercises before the seminar in the following week (week 5)
+4. Participate in the seminar discussion
+5. Read the module information on my.wbs
+6. Check my.wbs regularly
+
+
+                                 DON’T LEAVE IT UNTIL THE END!
+                       YOU WILL HAVE PROBLEMS PASSING THIS COURSE
+

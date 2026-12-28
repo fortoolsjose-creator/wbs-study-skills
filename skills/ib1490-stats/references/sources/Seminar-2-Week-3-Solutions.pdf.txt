@@ -1,0 +1,253 @@
+                                   Seminar (Week 3)
+
+
+                                         Solutions
+
+Solution Q1
+
+     State whether each of the following variables is categorical or numerical. If
+     categorical, give the level of measurement. If numerical, is it discrete or
+     continuous?
+
+   a. Number of email messages sent daily by a publishing rep
+
+      Answer: This variable is numerical and since it can only take integer values (i.e.
+      whole numbers), it is also discrete.
+
+   b. Actual cost of a student’s textbooks for a given term
+
+      Answer: The ‘actual’ cost can, in theory, be any number so this variable is numerical
+      and continuous. In practice, the cost in dollars (or pounds or any other currency for
+      that matter) is always given to a certain degree of accuracy and is therefore treated
+      as discrete. For the purpose of presenting and analysing such data we treat it as
+      continuous, but describing it as either continuous or discrete would be acceptable.
+
+   c. Your monthly mobile phone bill
+
+      Answer: As in part b above, this is a numerical continuous variable (the same logic
+      applies), but could also be labelled as discrete.
+
+   d. University department ranks (professor, associate professor, assistant professor,
+      instructor)
+
+      Answer: Four groups or ‘categories’ are listed for this variable so it is categorical.
+      However, we can go one step further and deduce that it is ordinal since the
+      categories have a clear order from most to least senior position in the department.
+Solution Q2
+
+Employees were asked to indicate their level of satisfaction with their current medical
+insurance. Responses from a random sample of employees follow:
+
+Very satisfied                              30
+Moderately satisfied                        54
+No opinion                                   6
+Moderately dissatisfied                     22
+Very dissatisfied                            7
+
+    a. Modify this table to also show relative frequency and percentage for the five groups
+
+       Answer: Shown below. Recall that relative frequency (or ‘proportion’) is the
+       frequency divided by the total sample size. Percentage can then be obtained by
+       multiplying the relative frequency by 100.
+
+        Table 1: Employee satisfaction levels in relation to their medical insurance (n = 119)
+      Satisfaction level          Frequency            Relative frequency           Percent (%)
+Very satisfied                        30                      0.252                    25.2
+Moderately satisfied                  54                      0.454                    45.4
+No opinion                             6                      0.050                      5.0
+Moderately dissatisfied               22                      0.185                     18.5
+Very dissatisfied                      7                      0.059                      5.9
+
+    b. Using your knowledge about how to ‘present information well’, improve the
+       appearance of this table ready for presentation
+
+       Answer: See table above. A main title has been added and the sample size is
+       shown in brackets. Column headings have also been included.
+
+
+
+    c. Draw a bar chart to represent this data (note: you can do this by hand, using
+       Excel or any statistical package of your choice)
+
+       Answer: Shown overleaf.
+Frequency
+
+
+
+
+Figure 1: Level of employee satisfaction with their medical insurance (n =
+119)
+
+
+
+Note: It doesn’t matter whether you sketched this by hand or used a software
+package so long as your figure looks like the one above. Don’t forget to always
+include a title too!
+Solution Q3
+
+(Taken from Newbold et al, ‘Statistics for Business and Economics, 6th ed) What percent of
+undergraduate alumni made a donation to their university)? The Institutional Research
+Office at one university reported the following percentages for the period from 2001 to
+2005. Draw a time series plot of the data (by hand, using Excel, or a statistical package of
+your choice). What action could the school take?
+
+
+
+
+Figure 2: Time series plot of percentage of alumni donating to their university by
+year
+
+Overall, the percentages are fairly low with between a quarter and a third of alumni
+donating. There was a dip in 2003 but a notable increase after this point. The school could
+therefore be more aggressive in its attempts to obtain donations to try to keep the
+increasing trend. Perhaps it could contact alumni, include information in a university
+magazine, suggest worthwhile reasons for donating etc.
+Solution Q4
+
+
+
+
+Good points: I have to admit that I’m struggling with this one! There is an attempt at a
+title. That more-or-less covers the positives
+
+Bad points:
+   • No sample size is given...
+   • ....for this reason the title above the pie chart is not very informative
+   • No frequencies or percentages are given for each ‘slice’ of the pie
+   • There are too many groups – the chart is very cluttered and hard to interpret
+   • The 3-D effect distorts the data (...just because you can produce three dimensional
+       charts in Excel does not mean you should!!)
+   • The key at the right-hand-side is not useful – it requires further explanation
+   • The use of colour will lead to confusion. Firstly some of the colours are very similar
+       (such as the ‘MPA & MPA’ and ‘UG Acc & Fin’ categories). Secondly, if you don’t
+       have the luxury of a colour printer at your disposal it becomes nearly impossible
+       to distinguish between the groups.
+   • ...and anything else you can think of!
+Solution Q5:
+Note that the data from this question has been provided in an Excel file on my.wbs so
+that you can have a go at using Excel (or another software package) to produce the
+histogram.
+Video on how to create histograms with unequal widths:
+https://www.youtube.com/watch?v=GYUcZO23jz8&ab_channel=stikpet
+
+
+Step 1
+
+     Respiratory rate group
+      (breaths per minute)            Frequency
+             0–4                          1
+             5–9                          4
+            10 – 14                      19
+            15 – 19                      51
+            20 – 24                      79
+            25 – 29                      23
+            30 – 34                      14
+            35 – 39                       3
+            40 – 44                       5
+            45 – 49                       1
+
+
+Step 2
+IB1210: Week 3                                            Dr Charlotte Price
+
+
+
+
+Step 3
+
+   Respiratory rate group
+    (breaths per minute)    Width   Frequency   Frequency density
+            0 – 10             11       7        7/11 = 0.64
+           11 – 17             7       46        46/7 = 6.57
+           18 – 20             3       60        60/3 = 20.00
+           21 – 24             4       41        41/4 = 10.25
+           25 – 28             4       23        23/4 = 5.75
+           29 – 45            17       23       23/17 = 1.35
+
+
+
+Step 4
+Step 5
+
+
+
+    100
+
+
+     80
+
+
+     60
+
+
+     40
+
+
+     20
+
+
+
+         0
+             0               11          18 21 25 29                                   45
+                     Respiratory rate (breaths per minute)
+
+
+Step 6
+At a glance, we can see that the histograms in steps 2 and 4 have a very similar shape,
+whereas the histogram in step 5 looks quite different. In fact, compared to the other two,
+it looks a bit odd. The histogram in step 5 is incorrect. If we group the data into intervals
+of unequal width, it is no longer sensible to use frequencies. Instead, we must use frequency
+density, or frequency per unit. You will notice from the second table above that multiplying
+the width of the interval by the frequency density gives the frequency. In other words, for
+the histogram in step 4, the areas of the bars represent the number of observations in
+each group. Furthermore, if we add up the areas of all the bars, this will be equal to the
+total number of observations which, in this case, is 200. The important thing to note is that
+for the histograms in steps 2 and 4, we get a feel for the shape of the data.
+Solution Q6
+
+
+
+
+For a question like this, you need to pull out the key requirements and break the
+answer down into steps. These could take the form of a number of questions:
+
+   1. Should I use row or column percentages?
+       In this case you should ideally use row percentages. You are being asked to look
+       ‘within’ the test score groups and to compare their performances. Row
+       percentages are therefore more appropriate. To make this decision, think about
+       what a column percentage would tell you. For example, a column percentage
+       would tell you “Of those who took less than 45 minutes to do the test, 10.5%
+       scored < 70%” (i.e. 31/295). While this gives some insight, it focuses on
+       comparing the two ‘time’ groups (i.e. < 45 mins versus > 45 mins) rather than
+       the score groups as requested.
+   2. Is there a difference in the time taken to complete the test between the two
+      groups? Yes or no?
+      Yes, there appears to be a difference. You are clearly asked in the question to
+      ‘discuss whether there appears to be a difference...’, so you must make a decision
+      about this and state it. Lots of people in the exam talked around the issues
+      without ever really answering the question of whether there was a difference. No
+      opinion = no marks.
+
+   3. What is the justification for your opinion above?
+      This is the part that most people found most difficult in the 2015 exam. Of those
+      who obtained a score less than 70%, 31/60 (52%) took less than 45 minutes to
+      complete the test compared to 264/371 (71%) of those who obtained a mark
+      greater or equal to 70%. As such, there appears to be a difference in the time
+      taken to complete the test between those who scored a mark less than 70%
+      and those who scored a mark greater than 70%.
+
+   4. What is your conclusion?
+      It appears that higher scoring students took less time to complete the test.
+
+In summary, you need to decide on the most appropriate percentages to report, form
+an opinion, justify the opinion and summarise your conclusion.
+
+
+
+Learning point
+When answering a question like this, break it down into steps. If you are asked to state
+an opinion, make sure you state one. Summarising statistical information in words is an
+important skill and one that people have tended to perform badly on in past exams, so
+practise. Start by making bullet points to summarise the main information and then join
+these together into coherent sentences.
+

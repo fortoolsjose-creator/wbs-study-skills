@@ -1,0 +1,247 @@
+                                    Seminar (Week 4)
+
+
+                                          Solutions
+Solution Q1
+A sample of 12 lecturers found the following results for percentage of time during the week
+spent undertaking administrative tasks:
+
+
+15.8               17.3          28.4            18.2                15.0      24.7
+13.1               10.2          29.3            34.7                16.9      25.3
+
+
+   a. Compute the sample median
+         Answer:
+We first need to re-order the data as follows:
+10.2            13.1            15.0             15.8                16.9      17.3
+18.2            24.7            25.3             28.4                29.3      34.7
+
+
+There are 12 observations (an even number), so the median is located at position (12+1)/2 =
+6.5. As such, the median is calculated as the mean of the 6th and 7th values: (17.3+18.2)/2 =
+17.75.
+
+
+   b. Computer the sample mean
+Answer:
+Simply add the values together and divide by 12 (the sample size):
+(15.8 + 17.3+ 28.4 + ... + 34.7 + 16.9 + 25.3)/12 = 20.74 (to 2dp)
+
+
+   c. State the range and compute the interquartile range
+Answer: The range is simply the ‘maximum – minimum’ = 34.7 – 10.2 = 24.5. It is often more
+insightful to simply state the minimum and maximum values as follows:
+Range = (10.2, 34.7).
+   d. To calculate the interquartile range, we must calculate the lower quartile (Q1) and the
+       upper quartile (Q3).
+Answer:
+Position of lower quartile: (12 + 1)x 0.25=3.25
+Position of upper quartile: (12 + 1)x0.75=9.75
+
+
+For the lower quartile, we need to find the value that lies one quarter of the way between the
+3rd and 4th data points. In this case, a quarter of the way between 15.0 and 15.8 is: 15.0 +
+0.25(15.8-15.0) = 15.2.
+
+
+For the upper quartile, we need to find the value that lies three quarters of the way between
+the 9th and 10th data points. In this case, three quarters of the way between 25.3 and 28.4 is:
+25.3 + 0.75(28.4-25.3) = 27.625
+
+
+The interquartile range can be either stated as (15.2, 27.625) or 12.425 (i.e. the difference
+between Q1 and Q3).
+
+
+Solution Q2
+To calculate the variance and standard deviation, we must first calculate the mean of the data:
+                                                         Sample mean = (4 + 1 – 1 + 0 + 6 +
+                                                         11)/6 = 3.5
+                                                         Now use a table to calculate the
+                                                         required components for obtaining
+                                                         the variance and standard deviation.
+
+
+                                                         Variance = 101.5/(6-1) = 20.3
+                                                         Standard deviation = √20.3
+                                                          = 4.5 (to 1dp)
+Solution Q3
+The table below shows the 200 respiratory rates (breaths per minute) that were mentioned in
+Lecture 2 and in Tutorial 1. The data has been provided in an Excel file on my.wbs.
+
+
+a. Using Excel, the summary statistics are as follows:
+Mean: 21.295   Range: 41 (i.e. 4 to 45)
+Median: 20     Interquartile range: 7 (i.e. 17 to 24)
+Mode: 20       Variance: 43.98
+               Standard deviation: 6.63
+b. By looking at the values that you have obtained above, which statistics would you choose to
+describe the location and dispersion of the data in this case and why?
+Answer:
+The mean is slightly higher than the median suggesting that it is being inflated either by positive
+skew in the distribution or by one or two outliers. However, the discrepancy between the mean
+and median is not really enough to cause concern. The range of values contrasted with the
+interquartile range again hints at slight positive skew, but not in a serious way. We would
+therefore choose to report a mean and standard deviation to describe the location and spread
+of this data. Of course, there’s nothing to stop us also reporting additional statistics such as the
+range, but only if they add value to a reader’s understanding.
+
+
+c. Write down a five-number summary for this data set and create a box plot using Excel.
+Comment on the shape of the distribution.
+Answer:
+The five number summary for the respiratory rate data is as follows:
+
+Min               Q1                      Median         Q3               Max
+
+4                 17                      20             24               45
+We can see from the box plot that there is a hint of positive skew with a longer tail at the top
+of the plot. However, as already mentioned above, the distribution of the data does not appear
+to stray too far from being symmetric.
+
+
+Solution Q4
+Below are two separate tables showing the exam results for an end of module exam taken by
+separate cohorts over five years. This university module is core for all students. The material
+taught in the module has essentially remained the same over the five-year period, although
+the method of teaching was updated in 2016. The exam result is measured as a percentage.
+Table 1: Exam results for a large module over five years
+                                                                       Standard
+ Year                  Sample size (n)        Mean
+                                                                       deviation
+ 2014                  469                    62.2                     16.1
+ 2015                  429                    69.2                     15.9
+ 2016                  544                    63.3                     14.3
+ 2017                  581                    59.2                     17.4
+ 2018                  550                    62.0                     14.3
+
+
+Table 2: Exam results for a large module over five years
+ Year                   Min            Q1#           Median       Q3#              Max
+ 2014                   18             54            65           75               94
+ 2015                   4              60            72           81               97
+ 2016                   11             56            66           75               90
+ 2017                   2              44            60           72               94
+ 2018                   14.5           52            64           73               91
+
+
+#Q1 = quartile 1 = lower quartile / Q3 = quartile 3 = upper quartile
+
+
+   a. Looking at Tables 1 and 2 above, which table is most informative and why? Would there
+        be any value in combining the two tables to report all possible information? Discuss the
+        pros and cons of doing this.
+Suggested solution for part a:
+Here are a few points to consider:
+   •   On the face of it, Table 2 is more informative simply because it presents more statistical
+       information. However, Table 2 has a serious omission because it does not state the
+       cohort sizes in each year.
+   •   Important learning point: A table should always show the sample size where possible
+       to allow the reader to judge the reliability of the analyses.
+   •   Looking at the comparison of the means and medians in Tables 1 and 2 respectively, it
+       seems that the shapes of the distributions are generally influencing the measures of
+       average (and therefore the standard deviation too), so the statistics reported in Table 2
+       are preferable. In all cases, the mean is lower than the median which suggests negative
+       skew. From a practical perspective, this shape makes sense as it implies that most people
+       do fairly well but a handful of people each year struggle.
+   •   In terms of combining information from the two tables, you would definitely want to
+       include the sample sizes in the final table no matter which statistical information you
+       chose to report – this should be added to Table 2.
+   •   As a rule, people tend not to report two separate measures of average and spread
+       because it can be confusing for the general reader. However, in this case there might
+       be some value in adding the means to Table 2, just to show the reader how the shapes
+       of the distributions are slightly different each year. For example, although the
+       distribution for 2017 is still slightly negatively skewed, it is more spread out than in
+       previous years and the mean and median values are more or less the same. This allows
+       the reader to gain a little extra insight into the general performances of the cohorts.
+   •   You generally wouldn’t report both a standard deviation and an IQR, just choose one
+       suitable measure of variability. In this case the IQR would be best due to the skew.
+
+
+
+
+   b. Using the information in Table 2, roughly sketch three separate box plots to visualise the
+       exam results for the years 2016, 2017 and 2018.
+   Solution to part b:
+                       Steps to sketching the box plots
+                          1. Draw horizontal lines to mark the median,
+                               the lower quartile and the upper quartile
+                               (found in Table 2)
+
+                           2. Calculate (Q3 – Q1) × 1.5 and add this value
+                              to Q3. In all cases it exceeds the maximum
+                              value so the upper whisker will be positioned
+                              at the maximum.
+
+                           3. Now subtract (Q3 – Q1) × 1.5 from Q1.
+                              Since we don’t have the individual data to
+                              know exactly where to place the lower
+                              whisker, simply place it at the calculated
+                              value. For 2017 it equals the minimum value
+                              so place the lower whisker there.
+
+                           4. Place a circle (or some other symbol) to
+                              indicate the minimum value in each
+                              cohort (except 2017).
+
+
+
+
+A sketch of the three box plots is shown overleaf. Since we don’t have the individual data in
+this question, the box plots are slightly different to the ones you would see if you used statistical
+software with the full datasets. This is because we are unable to know exactly where the lower
+whiskers lie and how many data points lie below them. You will also find that box plots will
+sometimes look slightly different if you use different software packages as they tend to have
+different rules for positioning the whiskers. However, the main aim here is to get a feel for the
+shape of the data, so these sketches are more than adequate.
+
+   c. Imagine that you are presenting your findings to senior members of the department.
+       Write a couple of sentences to summarise the exam performance across the five years.
+Suggested solution to part c:
+Looking at Tables 1 and 2 and the box plots, various observations are possible.
+   •   Clearly each year some people excel with marks in the 90s and others really struggle
+       with very low marks.
+   •   Looking at the interquartile ranges (i.e. the height of the boxes in the box plots),
+       variability looks higher in 2017 compared to 2016 and 2018 – these years are grouped
+       together as they had the same teaching method.
+   •   Students in 2015 performed particularly well with a median score of 72%.
+   •   Performance in 2014, 2016 and 2018 is very similar. The median scores were 65%, 66%
+       and 64% respectively.
+   •   Overall, performance is not too dissimilar year-on-year despite there being some
+       variability.
+
+
+   d. One member of the department suggests that the above results show that the teaching
+       of the course differs slightly from year-to-year. Explain why this is a misguided
+       observation from the information available.
+Suggested solution to part d:
+This is not a sensible statement to make given the available information for the
+following reasons:
+   •   Some variability in exam performance is expected year-on-year even if the teaching
+       remains unchanged simply due to the fact that different groups of people are taking
+       the assessments.
+   •   A whole range of other factors might lead to variability in exam performance. These
+       could include gender mix, ethnic mix, engagement with course materials and
+       attendance at classes, number of people with relevant training prior to taking the
+       module, age, degree programme of study etc. Any differences across the years in these
+       elements could affect performance. For example, if those with prior relevant training
+       are more likely to achieve higher scores, then if one of the cohorts has a larger
+       percentage of people with such training the performance of that cohort might be
+       higher. This is why you have to be extremely careful about making assertions around
+       cause and effect.
+
+Q5 solution
+   a) What type of variable is salary? This is revision from Tutorial 1. The salary variable is continuous
+       because it can be measured to any degree of accuracy we choose. However, since it is generally
+       measured in a discrete way we could regard it as discrete.
+   b) State the correct names of the three components of the box plot. A = Upper quartile. The middle
+       point between the median and the largest observation. It has 25% of the observations above it
+       and 75% of the observations below it. B = Median. The ‘middle’ point of the ranked data. It has
+       50% of observations below it and 50% of observations above it. C = Lower quartile. The middle
+       point between the lowest value and the median. It has 25% of the observations below it and
+       75% of the observations above it.
+   c) Describe the approximate shape of the frequency distribution of salary. The data is roughly
+       symmetric with two outliers – this can be seen best by covering over the two extreme values
+       and looking at the shape of the remaining distribution. There is no evidence of skew.
+

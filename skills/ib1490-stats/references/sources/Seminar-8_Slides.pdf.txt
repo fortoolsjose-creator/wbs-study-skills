@@ -1,0 +1,725 @@
+The development of IB1490 based on students’ feedback
+• Weekly quizzes and individual assignment – introduced to help students test their
+  knowledge continuously and identify areas for improvement, reducing reliance on the final
+  exam. The individual assignment also enables students to apply their analytical skills in Excel
+  and develop the ability to write a short report to communicate their findings effectively.
+
+• Expanded Excel content – seminars have been enhanced to include more Excel guidance,
+  directly supporting the skills required for the individual assignment. This alignment helps
+  students apply what they learn in seminars to their own data analysis and reporting tasks.
+
+• Flipped classroom approach – pre-recorded online lectures are used to enhance
+  engagement and allow students to learn at their own pace.
+
+• Face-to-face sessions – provided to maintain personal contact and discussion time with the
+  lecturer and seminar tutors.
+
+• Additional examples and past exam questions – integrated into in-person lectures to
+  reinforce understanding and prepare students more effectively.
+                     Module feedback – open now!
+                    1. Login to my.wbs
+                    2. Select the module you wish to give feedback for
+                       from the ‘Quick Links’ at the top of the screen
+                    3. Click on the ‘Go’ button at the top of the module
+Your opinion           homepage
+matters!            4. Complete your module feedback before
+Each year Student      20th December!
+Voice feedback
+contributes to
+module
+development
+Seminar 8
+   Week 9
+Hypothesis Testing
+   What are you testing?
+
+                                   Proportions
+
+                 Do the variables have more than 2 levels?
+
+                           No                        Yes
+
+             Is your sample size large?
+      And the proportions are not too extreme?
+
+                 Yes            No             Chi-squared test
+
+
+                Z-test      Chi-squared test
+                                  Z-test
+
+   Can be used to:
+   • Compare sample mean to a hypothesized value
+   • Compare two sample means
+
+   • Compare a proportion to a hypothesized value
+   • Compare two proportions
+
+                                BUT
+              Can only be used with large sample sizes!
+
+It is less commonly used as t-test and chi-squared tests are more common
+                     Chi-squared test
+
+Can be used to:
+• Compare two proportions
+• Determine independence between two variables
+• Assess goodness-of –fit
+
+        Chi-squared tests are for categorical variables
+
+ It is the most common test in analysis of contingency tables
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+a) Fill in the missing totals and percentages in the table
+
+b) Undertake a chi-squared test of independence to formally investigate whether the response appears to be independent of
+   employee classification. Interpret your result. Conduct your test at the 5% level of significance.
+
+
+
+
+                                                    Employee classification
+                        Response                 Managers         Other employees                Total
+                         Better                      23                   185
+                           Same                      37                   336
+                          Worse                      11                   161
+                         Not sure                    15                    87
+                           Total
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Fill in the missing totals and percentages in the table
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Fill in the missing totals and percentages in the table
+
+
+
+                                                            Employee classification
+                             Response                     Managers        Other employees                  Total
+
+                               Better                        23 (26.7%)           185 (24.1%)              208
+                                Same                         37 (43.0%)           336 (43.7%)              373
+                               Worse                         11 (12.8%)           161 (20.9%)              172
+                              Not sure                       15 (17.4%)            87 (11.3%)              102
+                                Total                       86 (100.0%)         769 (100.0%)               855
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Fill in the missing totals and percentages in the table
+
+
+
+                                                            Employee classification
+                             Response                     Managers        Other employees                  Total
+
+                               Better                        23 (11.1%)           185 (88.9%)              208
+                                Same                          37 (9.9%)           336 (90.1%)              373
+                               Worse                          11 (6.4%)           161 (93.6%)              172
+                              Not sure                       15 (14.7%)            87 (85.3%)              102
+                                Total                        86 (10.1%)           769 (89.9%)              855
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Undertake a chi-squared test of independence to formally investigate whether the response appears to be independent of
+employee classification. Interpret your result. Conduct your test at the 5% level of significance.
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Undertake a chi-squared test of independence to formally investigate whether the response appears to be independent of
+employee classification. Interpret your result. Conduct your test at the 5% level of significance.
+
+
+Step 1: H0: Survey response is independent of employee classification.
+
+Step 2: H1: Survey response is not independent of employee classification.
+
+Step 3: Assume that the null hypothesis is true.
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Undertake a chi-squared test of independence to formally investigate whether the response appears to be independent of
+employee classification. Interpret your result. Conduct your test at the 5% level of significance.
+
+
+Step 1: H0: Survey response is independent of employee classification.
+
+Step 2: H1: Survey response is not independent of employee classification.
+
+Step 3: Assume that the null hypothesis is true.
+
+Step 4: Obtain the expected frequencies in each cell of the table and calculate the corresponding test statistic for
+the chi-squared test of independence.
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Undertake a chi-squared test of independence to formally investigate whether the response appears to be independent of
+employee classification. Interpret your result. Conduct your test at the 5% level of significance.
+
+
+Step 4: Obtain the expected frequencies in each cell of the table and calculate the corresponding test statistic for the chi-
+squared test of independence.
+
+                           Employee classification                                       Null implies that the proportion of
+     Response             Managers          Other                        Total           managers should be the same as the
+                                                                                         other employees across responses.
+                                         employees
+       Better               23               185                         208            What is the proportion under the null?
+       Same                 37               336                         373            86
+                                                                                            = 0.100585
+       Worse                11               161                         172            855
+      Not sure              15                87                         102            What is the expected frequencies for
+        Total               86               769                         855            the response?
+
+                                                                                        0.100585 ∗ 208 = 20.92
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Undertake a chi-squared test of independence to formally investigate whether the response appears to be independent of
+employee classification. Interpret your result. Conduct your test at the 5% level of significance.
+
+
+Step 4: Obtain the expected frequencies in each cell of the table and calculate the corresponding test statistic for the chi-
+squared test of independence.
+
+                           Employee classification                                       Null implies that the proportion of
+     Response             Managers          Other                        Total           managers should be the same as the
+                                                                                         other employees across responses.
+                                         employees
+       Better               23               185                         208            What is the proportion under the null?
+       Same                 37               336                         373            769
+                                                                                            = 0.89941
+       Worse                11               161                         172            855
+      Not sure              15                87                         102            What is the expected frequencies for
+        Total               86               769                         855            the response?
+
+                                                                                        0.89941 ∗ 208 = 187.08
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Undertake a chi-squared test of independence to formally investigate whether the response appears to be independent of
+employee classification. Interpret your result. Conduct your test at the 5% level of significance.
+
+
+Step 4: Obtain the expected frequencies in each cell of the table and calculate the corresponding test statistic for the chi-
+squared test of independence.
+
+
+                                                      Employee classification
+                     Response                    Managers               Other employees                     Total
+                       Better                          23 (20.92)               185 (187.08)                208
+                       Same                            37 (37.52)               336 (335.48)                373
+                       Worse                           11 (17.30)               161 (154.70)                172
+                      Not sure                         15 (10.26)                  87 (91.74)               102
+                        Total                                    86                        769              855
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Undertake a chi-squared test of independence to formally investigate whether the response appears to be independent of
+employee classification. Interpret your result. Conduct your test at the 5% level of significance.
+
+
+Step 4: Obtain the expected frequencies in each cell of the table and calculate the corresponding test statistic for the chi-
+squared test of independence.
+
+                        O                     E                    (O – E)              (O – E)2/E
+                       23                   20.92                    2.08                       0.206
+                       37                   37.52                   -0.52                       0.007
+                       11                   17.30                   -6.30                       2.295
+                       15                   10.26                    4.74                       2.190
+                       185                  187.09                  -2.08                       0.023
+                       336                  335.48                   0.52                       0.001
+                       161                  154.70                   6.30                       0.257
+                       87                   91.74                   -4.74                       0.245               Value of the chi-
+                                                                             Sum:               5.224               square test
+                                                                                                                    statistic
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Undertake a chi-squared test of independence to formally investigate whether the response appears to be independent of
+employee classification. Interpret your result. Conduct your test at the 5% level of significance.
+
+
+Step 4: Obtain the expected frequencies in each cell of the table and calculate the corresponding test statistic for the chi-
+squared test of independence.
+
+
+                                                               𝜒 2 = 5.224              Degrees of freedom?
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Undertake a chi-squared test of independence to formally investigate whether the response appears to be independent of
+employee classification. Interpret your result. Conduct your test at the 5% level of significance.
+
+
+Step 4: Obtain the expected frequencies in each cell of the table and calculate the corresponding test statistic for the chi-
+squared test of independence.
+
+
+                                                               𝜒 2 = 5.224              Degrees of freedom?
+
+                                                                                          DF=(4-1)*(2-1)=3
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Undertake a chi-squared test of independence to formally investigate whether the response appears to be independent of
+employee classification. Interpret your result. Conduct your test at the 5% level of significance.
+
+
+ Step 4: Obtain the expected frequencies in each cell of the table and calculate
+ the corresponding test statistic for the chi-squared test of independence.
+                                                               𝜒 2 = 5.224
+DF=(4-1)*(2-1)=3
+
+
+
+
+                      0.584 (𝜒0.900
+                              2
+                                    ) < 5.224 < 6.25(𝜒0.100
+                                                      2
+                                                            ).                               0.1 < 𝑃 = 0.156 < 0.9
+Q1:
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked to respond to the question “Will
+business conditions in this area get better, stay the same or get worse?” produced the data shown below:
+
+Undertake a chi-squared test of independence to formally investigate whether the response appears to be independent of
+employee classification. Interpret your result. Conduct your test at the 5% level of significance.
+
+
+Step 4: Obtain the expected frequencies in each cell of the table and calculate the corresponding test statistic for the chi-
+squared test of independence.
+
+
+                                                 𝜒 2 = 5.224             DF=(4-1)*(2-1)=3
+
+                                             0.584 (𝜒0.900
+                                                     2
+                                                           ) < 5.224 < 6.25(𝜒0.100
+                                                                             2
+                                                                                   ).
+
+                                                    0.1 < 𝑃 = 0.156 < 0.9
+
+ Step 5: With a P value greater than 0.1 (or 10%), we have not found a statistically significant difference according to our
+ pre-determined cut-point of 5%. We conclude that there is no evidence from the data to suggest that survey response
+ is influenced by employee classification and, therefore, that the two variables are independent.
+Q2: Prior to launching a new brand of breakfast cereal, a food manufacturing company undertakes some market
+research to investigate attitudes towards the new product. The company asks a random sample of 100 adults (aged 18
+years and over) to taste the new product and to respond to the question, “Do you like this breakfast cereal?”
+
+After carrying out the study, the market research report includes the following statement: “40/57 women said that they
+like the new breakfast cereal compared to 21/43 men”.
+
+Calculate the sample proportions of women and men who stated that they like the new breakfast cereal. Show your
+calculations and round your answers to two decimal places.
+
+Carry out a z-test to compare the proportion of women and men who like the new breakfast cereal. Show all steps of
+your calculations and clearly interpret the result. Conduct your test at the 5% level of significance and do not include a
+continuity correction. You may make use of the following information in your calculations:
+
+The best estimate of the population proportion of men and women who like the new breakfast cereal is:
+                                                     40 + 21
+                                                𝑝Ƹ =         = 0.61
+                                                     57 + 43
+Q2: Prior to launching a new brand of breakfast cereal, a food manufacturing company undertakes some market
+research to investigate attitudes towards the new product. The company asks a random sample of 100 adults (aged 18
+years and over) to taste the new product and to respond to the question, “Do you like this breakfast cereal?”
+
+After carrying out the study, the market research report includes the following statement: “40/57 women said that they
+like the new breakfast cereal compared to 21/43 men”.
+
+Calculate the sample proportions of women and men who stated that they like the new breakfast cereal. Show your
+calculations and round your answers to two decimal places.
+
+
+
+                                                                         40
+                  Proportion of women who said they like the cereal is      = 0.70
+                                                                         57
+
+
+
+
+                                                                    21
+                  Proportion of men who said they like the cereal is 43 = 0.49
+Q2: Prior to launching a new brand of breakfast cereal, a food manufacturing company undertakes some market
+research to investigate attitudes towards the new product. The company asks a random sample of 100 adults (aged 18
+years and over) to taste the new product and to respond to the question, “Do you like this breakfast cereal?”
+
+Carry out a z-test to compare the proportion of women and men who like the new breakfast cereal. Show all steps of
+your calculations and clearly interpret the result. Conduct your test at the 5% level of significance and do not include a
+continuity correction. You may make use of the following information in your calculations:
+
+The best estimate of the population proportion of men and women who like the new breakfast cereal is:
+
+                                                       40 + 21
+                                                  𝑝Ƹ =         = 0.61
+                                                       57 + 43
+
+Step 1: H0: There is no difference in the proportion of women and men who like the new breakfast cereal
+
+Step 2: H1: There is a difference in the proportion of women and men who like the new breakfast cereal
+
+Step 3: Assume that the null hypothesis is true
+Q2: Prior to launching a new brand of breakfast cereal, a food manufacturing company undertakes some market
+research to investigate attitudes towards the new product. The company asks a random sample of 100 adults (aged 18
+years and over) to taste the new product and to respond to the question, “Do you like this breakfast cereal?”
+
+Carry out a z-test to compare the proportion of women and men who like the new breakfast cereal. Show all steps of
+your calculations and clearly interpret the result. Conduct your test at the 5% level of significance and do not include a
+continuity correction. You may make use of the following information in your calculations:
+
+The best estimate of the population proportion of men and women who like the new breakfast cereal is:
+
+                                                        40 + 21
+                                                   𝑝Ƹ =         = 0.61
+                                                        57 + 43
+Step 4
+The test statistic for the z test to compare two proportions is:
+
+
+                     p1 − p2                                                1 1              n1 p1 + n2 p2
+                z=                           SE ( p1 − p2 ) =   pˆ (1 − pˆ ) +        pˆ =
+                   SE ( p1 − p2 )                                             n1 n2             n1 + n2
+
+                                                                                                 40 + 21 61
+                                                                                          pˆ =          =    = 0.61
+                                                                                                 57 + 43 100
+Q2: Prior to launching a new brand of breakfast cereal, a food manufacturing company undertakes some market
+research to investigate attitudes towards the new product. The company asks a random sample of 100 adults (aged 18
+years and over) to taste the new product and to respond to the question, “Do you like this breakfast cereal?”
+
+Carry out a z-test to compare the proportion of women and men who like the new breakfast cereal. Show all steps of
+your calculations and clearly interpret the result. Conduct your test at the 5% level of significance and do not include a
+continuity correction. You may make use of the following information in your calculations:
+
+The best estimate of the population proportion of men and women who like the new breakfast cereal is:
+
+                                                        40 + 21
+                                                   𝑝Ƹ =         = 0.61
+                                                        57 + 43
+Step 4
+The test statistic for the z test to compare two proportions is:
+
+
+                     p1 − p2                                                1 1              n1 p1 + n2 p2
+                z=                           SE ( p1 − p2 ) =   pˆ (1 − pˆ ) +        pˆ =
+                   SE ( p1 − p2 )                                             n1 n2             n1 + n2
+
+                                                                       1  1
+                                       SE ( p1 − p2 ) = 0.61(1 − 0.61) +  = 0.09852026
+                                                                       57 43 
+Q2: Prior to launching a new brand of breakfast cereal, a food manufacturing company undertakes some market
+research to investigate attitudes towards the new product. The company asks a random sample of 100 adults (aged 18
+years and over) to taste the new product and to respond to the question, “Do you like this breakfast cereal?”
+
+Carry out a z-test to compare the proportion of women and men who like the new breakfast cereal. Show all steps of
+your calculations and clearly interpret the result. Conduct your test at the 5% level of significance and do not include a
+continuity correction. You may make use of the following information in your calculations:
+
+The best estimate of the population proportion of men and women who like the new breakfast cereal is:
+
+                                                        40 + 21
+                                                   𝑝Ƹ =         = 0.61
+                                                        57 + 43
+Step 4
+The test statistic for the z test to compare two proportions is:
+
+
+                     p1 − p2                                                1 1              n1 p1 + n2 p2
+                z=                           SE ( p1 − p2 ) =   pˆ (1 − pˆ ) +        pˆ =
+                   SE ( p1 − p2 )                                             n1 n2             n1 + n2
+
+              40 57 − 21 43                                                          1  1
+                                                     SE ( p1 − p2 ) = 0.61(1 − 0.61) +  = 0.09852026
+           z=               = 2.17
+               0.09852026                                                            57 43 
+Q2: Prior to launching a new brand of breakfast cereal, a food manufacturing company undertakes some market
+research to investigate attitudes towards the new product. The company asks a random sample of 100 adults (aged 18
+years and over) to taste the new product and to respond to the question, “Do you like this breakfast cereal?”
+
+Carry out a z-test to compare the proportion of women and men who like the new breakfast cereal. Show all steps of
+your calculations and clearly interpret the result. Conduct your test at the 5% level of significance and do not include a
+continuity correction. You may make use of the following information in your calculations:
+
+The best estimate of the population proportion of men and women who like the new breakfast cereal is:
+
+                                                        40 + 21
+                                                   𝑝Ƹ =         = 0.61
+                                                        57 + 43
+Step 4
+The test statistic for the z test to compare two proportions is:
+
+                                                                          P−value=0.015 (One-tail)
+                     p1 − p2                40 57 − 21 43
+                z=                       z=               = 2.17
+                   SE ( p1 − p2 )            0.09852026                   P−value=0.03 (Two-tail)
+     Z=2.17
+
+
+
+P−value=1− 0.985=0.015 (One-tail)
+
+
+P−value=2 × 0.015=0.03 (Two-tail)
+Q2: Prior to launching a new brand of breakfast cereal, a food manufacturing company undertakes some market
+research to investigate attitudes towards the new product. The company asks a random sample of 100 adults (aged 18
+years and over) to taste the new product and to respond to the question, “Do you like this breakfast cereal?”
+
+Carry out a z-test to compare the proportion of women and men who like the new breakfast cereal. Show all steps of
+your calculations and clearly interpret the result. Conduct your test at the 5% level of significance and do not include a
+continuity correction. You may make use of the following information in your calculations:
+
+The best estimate of the population proportion of men and women who like the new breakfast cereal is:
+
+                                                       40 + 21
+                                                  𝑝Ƹ =         = 0.61
+                                                       57 + 43
+
+
+Step 5
+With a P value of 0.03, we have evidence that there is a difference in the proportion of women and men who like the
+new breakfast cereal.
+Q3: The following is an extract of a table from a publication which details results of a study looking at
+inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+this in the accompanying Excel file:
+a) Carry out a chi-squared test in Excel to compare the proportion of South Asian and non-Asian women
+who undertook ‘at least one of breast or bowel cancer screening’ between the years 2000 and 2002.
+a) Carry out a chi-squared test in Excel to compare the proportion of South Asian and non-Asian women
+who undertook ‘at least one of breast or bowel cancer screening’ between the years 2000 and 2002.
+
+
+
+
+    We first need to calculate the appropriate observed frequencies.
+
+    If a woman undertook ‘at least one of breast or bowel cancer screening’, this means that she undertook
+    ‘breast and bowel’ OR ‘breast only’ OR ‘bowel only’.
+
+    Subtract the ‘neither’ frequency from the total’
+Q3: The following is an extract of a table from a publication which details results of a study looking at
+inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+this in the accompanying Excel file:
+                                                             Carry out a chi-squared test in Excel to compare the
+                                                             proportion of South Asian and non-Asian women who
+                                                             undertook ‘at least one of breast or bowel cancer
+                                                             screening’ between the years 2000 and 2002.
+
+
+  Step 1: H0: There is no association between screening uptake and ethnicity (Asian versus non-Asian).
+
+  Step 2: H1: There is an association between screening uptake and ethnicity (Asian versus non-Asian).
+
+
+  Step 3: Assume the null hypothesis is true.
+
+  Step 4: We calculate the expected frequencies in the usual way (see Excel):
+  (row total × column total )/grand total.
+Q3: The following is an extract of a table from a publication which details results of a study looking at
+inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+this in the accompanying Excel file:
+
+                                                           Carry out a chi-squared test in Excel to
+           A             B          C          D
+                                                           compare the proportion of South Asian and
+  5                                                        non-Asian women who undertook ‘at least one
+  6                                                   D6   of breast or bowel cancer screening’ between
+  7
+  8                                                   D8   the years 2000 and 2002.
+  9
+  10                      B8
+  11
+  12
+  13
+  14                           ?
+  15
+  16
+ Q3: The following is an extract of a table from a publication which details results of a study looking at
+ inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+ this in the accompanying Excel file:
+
+ a) Carry out a chi-squared test in Excel to compare the proportion of South Asian and non-Asian women
+ who undertook ‘at least one of breast or bowel cancer screening’ between the years 2000 and 2002.
+        A            B           C          D     E        F           G
+
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+Q3: The following is an extract of a table from a publication which details results of a study looking at
+inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+this in the accompanying Excel file:
+                                                     Carry out a chi-squared test in Excel to compare the
+                                                     proportion of South Asian and non-Asian women who
+                                                     undertook ‘at least one of breast or bowel cancer
+                                                     screening’ between the years 2000 and 2002.
+
+                     F           G
+          5
+          6
+          7                                   G7
+          8                                   G8
+          9                                   G9
+          10                                  G10
+          11                                  G11
+          12                                  G12
+          13
+Q3: The following is an extract of a table from a publication which details results of a study looking at
+inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+this in the accompanying Excel file:
+                                                       Carry out a chi-squared test in Excel to compare the
+                                                       proportion of South Asian and non-Asian women who
+                                                       undertook ‘at least one of breast or bowel cancer
+                                                       screening’ between the years 2000 and 2002.
+
+                     F           G                        F           G
+          5                                       5
+          6                                       6
+          7                                       7
+          8                                       8
+          9                                       9
+          10                                      10
+          11                                      11
+          12                                      12
+          13                                      13
+Q3: The following is an extract of a table from a publication which details results of a study looking at
+inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+this in the accompanying Excel file:
+                                                             Carry out a chi-squared test in Excel to compare the
+                                                             proportion of South Asian and non-Asian women who
+                                                             undertook ‘at least one of breast or bowel cancer
+                                                             screening’ between the years 2000 and 2002.
+
+                       F             G                          F            G
+            5                                            5
+            6                                            6
+            7                                            7
+            8                                            8
+            9                                            9
+           10                                           10
+           11                                           11
+           12                                           12
+           13                                           13
+
+Step 5: We have obtained P < 0.001 and therefore conclude that we have very strong evidence of a difference in cancer
+screening uptake between South Asian and non-Asian women.
+Q3: The following is an extract of a table from a publication which details results of a study looking at
+inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+this in the accompanying Excel file:
+a) Carry out a chi-squared test in Excel to compare the proportion of South Asian and non-Asian women
+who undertook ‘at least one of breast or bowel cancer screening’ between the years 2000 and 2002.
+Q3: The following is an extract of a table from a publication which details results of a study looking at
+inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+this in the accompanying Excel file:
+                                                              b) Carry out a z-test in Excel to compare the
+                                                              proportion of South Asian and non-Asian women who
+                                                              undertook ‘at least one of breast or bowel cancer
+                                                              screening’ between the years 2000 and 2002. (Verify
+                                                              that you obtain the same result as obtained in part a)
+  Step 1: H0: There is no difference in the proportion of Asian and non-Asian women who will undertake at least one of
+  breast or bowel screening.
+
+  Step 2: H1: There is a difference in the proportion of Asian and non-Asian women who will undertake at least one of
+  breast or bowel screening.
+
+  Step 3: Assume that the null hypothesis is true.
+  Step 4: Calculate the test statistic and the corresponding p-value
+Q3: The following is an extract of a table from a publication which details results of a study looking at
+inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+this in the accompanying Excel file:
+                                                       Carry out a z-test in Excel to compare the proportion
+                                                       of South Asian and non-Asian women who undertook
+                                                       ‘at least one of breast or bowel cancer screening’
+                                                       between the years 2000 and 2002. (Verify that you
+                                                       obtain the same result as obtained in part a)
+                 I          J      K
+  5
+  6
+  7
+  8
+  9                                                                       1 1
+ 10                                         SE ( p1 − p2 ) =   ˆp(1 − pˆ ) + 
+ 11                                                                         n1 n2 
+ 12
+Q3: The following is an extract of a table from a publication which details results of a study looking at
+inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+this in the accompanying Excel file:
+                                                     b) Carry out a z-test in Excel to compare the
+                                                     proportion of South Asian and non-Asian women who
+                                                     undertook ‘at least one of breast or bowel cancer
+                                                     screening’ between the years 2000 and 2002. (Verify
+                                                     that you obtain the same result as obtained in part a)
+                 I          J      K
+  5
+  6
+  7
+  8
+  9
+ 10
+ 11
+ 12
+Q3: The following is an extract of a table from a publication which details results of a study looking at
+inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+this in the accompanying Excel file:
+                                                     b) Carry out a z-test in Excel to compare the
+                                                     proportion of South Asian and non-Asian women who
+                                                     undertook ‘at least one of breast or bowel cancer
+                                                     screening’ between the years 2000 and 2002. (Verify
+                                                     that you obtain the same result as obtained in part a)
+                 I          J      K
+  5
+  6
+  7
+  8
+  9
+ 10                                                                               Z value squared is the
+ 11                                                                               value of chi-square
+ 12
+Q3: The following is an extract of a table from a publication which details results of a study looking at
+inequalities in cancer screening uptake in England between South Asian and non-Asian women. You can find
+this in the accompanying Excel file:
+                                                           b) Carry out a z-test in Excel to compare the
+                                                           proportion of South Asian and non-Asian women who
+                                                           undertook ‘at least one of breast or bowel cancer
+                                                           screening’ between the years 2000 and 2002. (Verify
+                                                           that you obtain the same)
+                   I           J       K
+  5
+  6
+  7
+  8
+  9
+ 10
+ 11
+ 12
+
+
+  Step 5: We have found very strong evidence that there is a difference in the proportion of women who undertake at
+  least one type of cancer screening in the two ethnic groups.
+

@@ -1,0 +1,397 @@
+                              Remember
+• Watch the videos on my.wbs each week
+• Do the quiz questions after watching the videos each week (Participation 10%:
+  complete the first five weeks' tasks by this Friday 13th Nov. and complete all tasks by
+  Friday 11th Dec.)
+• Solve the exercises before the seminar in the following week
+• Materials are getting harder, it is important that you keep up with the pace
+• This is the time to catch up if you are behind.
+• Individual assignment is due on Monday 23rd Nov., details are available on my.wbs
+  under Assessment -> Overview -> Individual Assignment.
+• You can ask any questions about the module content, assessment and the module
+  administration in the Module Forum on my.wbs.
+• The module leader will be available to answer any questions you may have after the live
+  lecture on Thursday, or in the office hours: 3.30 – 4.30pm Thursday in Room 0.206, WBS
+  Building, on the ground floor, in Zone 2 near the North Entrance.
+ The participation (10%) and the individual assignment (10%) are easier marks to get,
+                              so MAKE SURE YOU GET IT.
+ IB149 Introduction to Statistics
+IB149 Introduction to Statistics
+ Lecture 2:
+Lecture  7 data – part 1
+ Visualising
+
+Dr
+DrWenjuan
+   WenjuanZhang
+           Zhang
+          So far you should have…
+• Got into the habit of checking my.wbs
+  regularly….
+
+• Watched the following videos:
+  • Week 6: Confidence intervals, Hypothesis
+    testing
+  • Week 7: T-test, Comparison of proportions
+        You should have learnt…
+1. When we estimate a statistic, such as the mean or a
+   proportion, we will obtain different estimates from
+   different samples
+                        Today
+
+How sure we can be about our estimates?
+
+     (Confidence Intervals)
+
+A confidence interval is a range of values within which
+we can be reasonably sure the value of the population
+quantity of interest lies
+                  Sampling distribution
+•   CLT: The means of random samples from any distribution (i.e. not just the
+    Normal distribution) will follow an approximately Normal distribution so long as
+    the samples are ‘sufficiently large’.
+
+•   Since a mean is just a sum divided by the sample size, the CLT also applies to
+    sums
+
+•   Sample proportion = Sum of the ‘1s’ divided by sample size.....so the CLT
+    applies!
+
+•   The mean of a sample from a Normal distribution with known variance will follow
+    a Normal distribution even if the sample size is small.
+
+•   The mean of a sample from a Normal distribution with unknown variance will
+    follow a t distribution when the sample size is small.
+                      Confidence Intervals
+• CIs for a mean for a ‘large enough’ sample (n ≥ 30)
+  (1 – α)100% CI is:                                          s 
+                                                    x   z    
+                                                         2     n
+• CIs for a proportion for a ‘large enough’ sample (n ≥ 30),
+  and the proportion is not too close to 0 or 1
+  (1 – α)100% CI is:                                            pˆ (1 − pˆ ) 
+                                                    p   z 
+                                                    ˆ                         
+                                                         2           n       
+
+• CIs for a mean for a not so large sample (n<30)
+ (1 – α)100% CI is:                                                𝑠
+                                                       𝑥ҧ ± [𝑡𝑣,𝛼 × ቉
+                                                                2   𝑛
+                 Defining uncertainty
+ Which party will the British people vote for in the next general election?
+
+      To answer this question, we collected some poll data
+
+  Let’s say we asked 1500 people every week since January 2020
+
+We sampled randomly and accounted for possible sampling biases
+
+                                BUT
+
+       This remains a sample and not the real distribution
+
+ So how sure can we be in our estimates of how people will vote?
+
+                    CONFIDENCE INTERVALS
+Voting Intentions 2020
+
+
+                                  Conservative
+
+
+
+
+                                       Labour
+
+
+
+
+          Data from YouGov: https://yougov.co.uk/topics/politics/explore/issue/Voting_Intention
+Voting Intentions 2020
+
+
+                                  Conservative
+
+
+
+
+                                       Labour
+
+
+
+
+          Data from YouGov: https://yougov.co.uk/topics/politics/explore/issue/Voting_Intention
+Voting Intentions 2020
+
+
+                                  Conservative
+
+
+
+
+                                       Labour
+
+
+
+
+          Data from YouGov: https://yougov.co.uk/topics/politics/explore/issue/Voting_Intention
+    Voting Intentions 2020
+What if an election happened at the end of 2020?
+
+          Can we predict the winner?
+
+    Conservative
+
+
+
+       Labour
+
+
+
+                   Data from YouGov: https://yougov.co.uk/topics/politics/explore/issue/Voting_Intention
+Voting Intentions 2020
+
+                   POLL:
+                   1. Conservative will win
+                   2. Labour will win
+
+Conservative
+
+
+
+  Labour
+
+
+
+               Data from YouGov: https://yougov.co.uk/topics/politics/explore/issue/Voting_Intention
+              Voting Intentions 2020
+  If we go by our current estimates, Labour would win
+
+  But how sure we are that our estimates are correct?
+
+We asked only around 1500 people in a country of over 66
+                       million!
+
+If our sample is representative, our estimate allows us to
+                         estimate
+                  the confidence interval
+         Voting Intentions and 95% CI
+                     The CIs for the proportions overlap
+                   which means it is possible that in reality
+                        more people would vote for
+Conservative                    conservatives
+
+
+
+
+               Labour
+                                                               pˆ (1 − pˆ ) 
+                         pˆ   z                                          
+                               2                                    n       
+                          Data from YouGov: https://yougov.co.uk/topics/politics/explore/issue/Voting_Intention
+    Defining uncertainty
+But what are CONFIDENCE INTERVALS?
+
+            Jelly Bean Competition Data
+
+
+
+
+                  These are guesses of 452 students taking Business Statistics
+Central Limit Theorem: Distribution of the Mean
+
+
+
+
+                    𝜎
+               𝑆𝐸 =    = 58.13
+                     𝑛
+              𝑀𝑒𝑎𝑛 = 𝜇 = 743.5
+Now let’s draw a sample from this distribution:
+
+                                       𝑁 = 250
+
+
+                               𝑋ത
+
+
+
+
+                   𝜇 = 743.5
+Now let’s draw a sample from this distribution:
+
+                                         𝑁 = 250
+
+                               𝑋ത = 696.04
+    Is the sample mean close enough to the
+                  real mean?
+
+   We can look at the range that corresponds
+           to 95% of the distribution
+
+
+
+                   𝜇 = 743.5
+Now let’s draw a sample from this distribution:
+                  95% probability
+                                         𝑁 = 250
+
+
+
+                                    𝑋ത
+
+
+
+
+                   𝜇 = 743.5
+           In reality we don’t know the real mean
+           BUT we can calculate all such means
+for which the estimate lies within this 95% probability range
+                       95% probability
+
+
+
+
+                        𝑆𝐸 = 58.13
+
+
+
+
+                        𝑋ത = 696.04
+        In reality we don’t know the real mean
+        BUT we can calculate all such means
+for which the estimate is in this 95% probability range
+                    95% probability
+
+
+                                                     We are
+                                                  guessing that
+                                                 the real mean
+                                                 lies within this
+                                                      range
+                     𝑆𝐸 = 58.13
+
+
+
+
+                     𝑋ത = 696.04
+        In reality we don’t know the real mean
+        BUT we can calculate all such means
+for which the estimate is in this 95% probability range
+                                Real Mean 𝜇 = 743.5
+
+
+
+
+                      𝑋ത = 696.04
+          Then what happens if we take 50 samples and
+check the number of times the true mean is in this interval (95% CI)?
+
+
+
+   Only in one
+   sample the
+   true mean
+     was out
+
+    Or 98% of
+  time it was in
+          Then what happens if we take 50 samples and
+check the number of times the true mean is in this interval (95% CI)?
+
+
+                                                  If we had 10,000
+                                                     samples the
+                                                   number would
+                                                       be 95%
+
+                                                    This was 95%
+                                                     confidence
+                                                   interval means
+                      Confidence Intervals
+        Tell us the range in which the true value of the parameter lies
+                 (with a certain level of confidence, e.g. 95%)
+
+Generally, it helps us assess how sure we should be about our estimate of the
+                             parameter of interest
+
+                  Especially when we make comparisons
+
+   An important parameter for CI is sample size. As sample size grows, the
+                   precision of our estimate does as well
+
+   This is especially important to remember when you cannot have a large
+                                    sample.
+
+      For example, when you are studying minorities or rare deceases.
+Q1 from 2018/2019 exam paper
+One of the HR representatives suggests giving
+candidates an IQ test as part of an initial selection day
+as she recalls reading that having a higher IQ is
+associated with better job performance in technical
+roles. The company management are willing to
+consider this but want to undertake some in-house
+investigations first. As such, a random sample of 325
+employees who work in technical roles in the
+company were asked to undertake an IQ test and a
+company data analyst produces the histogram in
+Figure 1.1 below.                                           27
+e) A 95% confidence interval for the difference between
+mean performance scores in groups A and B is shown
+in Table 1.2 and is given as (1.9, 9.4). Using this
+information and any other relevant information from
+Table 1.2, derive the standard error used to obtain the
+95% confidence interval. Show all steps of your
+calculations and clearly state any formulas you use.
+(8 marks)
+
+                                                          28
+Table 1.2: Sample statistics relating to performance scores for
+Groups A and B (n = 325).
+                                                        Group A          Group B
+                                                        (n = 166)        (n = 159)
+       Mean:                                         71.48              77.15
+       Median:                                       73                 82
+       (Min, Max):                                   (26, 98)           (19, 100)
+       Test statistic:                               t = 2.984
+       95% confidence interval for                   (1.9, 9.4)
+       difference between means:
+
+*(Pre-recorded lecture: Week 7, L10 – part 2 Two sample t test):
+                                                 CI of the difference of the mean    29
+Solution
+In this case we are working with the ‘difference between
+means’:
+(2 marks) Difference between means = 77.15-71.48 = 5.67
+(2 marks) The formula for a 95% CI for the difference
+between two means is:
+              estimate of difference  t ,/2 SE(estimate of
+difference)
+(Note: even though we end up using the large sample
+multiplier of 1.96, the student must acknowledge the t value in
+the above CI)                                                     30
+Solution cont’d:
+(1 mark) Since we have 323 degrees of freedom….
+(1 mark) The multiplier for the CI will be between 1.96 and 1.98
+(from the tables)
+(Note:….any value in this range is okay)
+(1 mark) Using the upper bound of the CI:
+9.4 = 5.67 + (1.96 × SE)
+(1 mark) Hence: SE = (9.4-5.67)/1.96 = 1.903
+(Note: the lower bound could have been used to answer the
+question and would yield a SE of 1.923…..any answer around 1.9
+is acceptable)                                                 31
+                          Remember
+
+1. Watch the videos on my.wbs each week before coming to the live
+   lecture
+2. Do the quiz questions after watching the videos each week
+3. Solve the exercises before the seminar in the following week (week 8)
+4. Participate in the seminar discussion
+5. Read the module information on my.wbs
+6. Check my.wbs regularly
+
+                 DON’T LEAVE IT UNTIL THE END!
+         YOU WILL HAVE PROBLEMS PASSING THIS COURSE
+

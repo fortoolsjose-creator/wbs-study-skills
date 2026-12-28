@@ -1,0 +1,325 @@
+WBS Undergraduate Update – Week 2 w/c 12 Oct
+  ▪ STUDENT VOICE: Make your voice heard and vote for who
+    you want to represent your course. See 'SSLC' in the A-Z for
+    candidate details before voting closes on Mon 12 Oct
+  ▪ ACADEMIC SUPPORT: check out your formal attendance
+    monitoring plan in the A-Z under 'Attendance Monitoring'.
+    NO CARD = NO ATTENDANCE.
+  ▪ ACADEMIC SUPPORT: arrange a meeting with your Personal
+    Tutor as soon as possible, preferably before the end of week 3.
+  ▪ STUDENT VOICE: share your opinions – join the Student
+    Voice Group (SVG) to develop your leadership skills and share
+    your student voice. Find details on my.wbs in the A-Z.
+  ▪ WELLBEING: Act now, but definitely before Mon 2 Nov to get
+    Reasonable Adjustments in place for classroom learning and
+    winter assessments.
+Undergraduate Programme Team 2026/27                                  my.wbs.ac.uk
+Join the Vevox session
+Go to vevox.app
+
+Enter the session ID: 182-639-856
+
+Or scan the QR code
+IB149 Introduction to Statistics
+
+Lecture 2: Visualisation
+
+Dr Wenjuan Zhang
+       So far you should have…
+• Found your way around my.wbs….
+• Watched the following videos:
+  •   Week 2: Lecture 2.1 – Visualising Data 1
+  •   Week 2: Lecture 2.2 – Visualising Data 2
+
+• Done the online quiz for week 2
+
+• Ready to work on the seminar questions
+  •   Week 3: Seminar Resources
+  •   Should be done before your seminar session on
+      week 3
+        You should have learnt…
+1. There are different variable types in statistics
+
+2. We need to know what types of variables we have
+
+3. We can use frequencies, proportions and
+   percentages to summarise a categorical variable
+
+4. We can produce contingency tables to summarise
+   categorical variables
+Contingency table (cross-tabulation)
+       You should have learnt…
+5. We can use different charts to visualise categorical
+   data:
+        •   Bar charts
+        •   Pie charts (…if you really must…)
+This from the BBC…
+
+
+
+
+     https://www.bbc.co.uk/news/health-38887694 [accessed 11-10-19]
+This from the BBC…
+
+                                                               YUM!
+
+
+
+
+     https://www.bbc.co.uk/news/health-38887694 [accessed 11th October
+     2019]
+   You should also have learnt…
+6. We can visualise a numerical variable using a
+   histogram
+
+7. The histogram shows the frequency distribution of
+   the variable
+
+8. The shape of the frequency distribution is very
+   important…
+     Distribution shapes
+1.                         2.
+
+
+             Symmetric      Uniform
+
+
+
+
+3.                         4.
+
+
+       Positively skewed    Negatively skewed
+Histogram
+   You should also have learnt…
+9. We can look at fluctuations and patterns in a
+   numerical variable over time using a time series plot
+   (…we won’t dwell on TS plots in this
+   module…covered in term 2 Business Analytics)
+
+10. We can look at the relationship between two
+    numerical variables using a scatter plot
+Scatter plot
+         Telling stories with data: Tables
+      Is it harder to get into Cambridge if you are a woman?
+
+
+Table 1. Acceptance rates in 1996 in Cambridge broken down by gender
+
+                    Accepted           Applied            %
+ Women              274                1,184              23%
+ Men                584                2,470              24%
+ Total              858                3,654              23.5%
+
+
+  Acceptance rate for man is higher than for women.
+
+                   Gender discrimination?
+##/##       Join at: vevox.app   ID: XXX-XXX-XXX   Question slide
+
+
+ Gender discrimination?
+ Yes
+                                                    ##.##%
+
+ No
+                                                    ##.##%
+
+ Not sure
+                                                    ##.##%
+##/##        Join at: vevox.app   ID: XXX-XXX-XXX   Results slide
+
+
+ Gender discrimination?
+ Yes
+                                                    ##.##%
+
+ No
+                                                    ##.##%
+
+ Not sure
+                                                    ##.##%
+
+
+
+
+            RESULTS SLIDE
+                 Telling stories with data: Tables
+             To investigate this issue let’s take a loser look at the
+                         acceptance rates by subject
+                         Women                                  Men
+             Accepted Applied %                  Accepted Applied       %
+Computer     7           26         27%          58           228       25%
+Science
+Economics 63             240        26%          112          512       22%
+
+Engineerin   52          164        32%          252          972       26%
+g
+Medicine     99          416        24%          140          578       24%
+Veterinary   53          338        16%          22           180       12%
+Science
+
+    But acceptance rates for women is higher than for man in EVERY subject!
+                   Simpson’s Paradox
+       Phenomenon first described by Edward H. Simpson in 1951
+
+
+
+
+     A certain trend                  Disappears or reverses when
+                                        group data is combined
+
+(The departments actually             (Men were slightly preferred
+    preferred women)                           overall)
+                  Simpson’s Paradox: Explanation
+                        Women (1,182 Applied)
+             Accepted Applied   % Applied       % Accepted
+Computer     7        26        2%              27%
+Science
+                                                               Not so competitive
+Economics    63       240       20%             26%
+                                                             (71% women applied)
+
+Engineering 52        164       14%             32%
+Medicine     99       416       35%             24%
+Veterinary   53       338       29%             16%              Competitive
+Science                                                      (29% women applied)
+
+                        Popular among women
+                                Simpson’s Paradox: Explanation
+                                 Men (2,470 Applied)
+                  Accepted      Applied    % Applied     % Accepted
+Computer          58            228        10%           25%
+Science
+Economics         112           512        21%           22%              Not so competitive
+Engineering       252           972        39%           36%              (93% men applied)
+
+Medicine          140           578        23%           24%
+Veterinary        22            180        7%            12%                 Competitive
+Science                                                                    (7% men applied)
+
+                                          Popular among men
+
+
+
+
+                 Explanation: Men were applying to less competitive programs. Women were
+              applying to more competitive programs. The resulting overall picture ended up more
+                                                 balanced.
+                      Simpson’s Paradox: Explanation
+
+                              Women                                    Men
+                                              %                                       %
+              Applied % Applied Accepted              Applied % Applied Accepted
+                                           Accepted                                Accepted
+Computer
+                26       2%           7      27%       228      10%          58      25%
+ Science
+
+Economics      240      20%       63         26%       512      21%          112     22%
+
+Engineering    164      14%       52         32%       972      39%          252     26%
+
+ Medicine      416      35%       99         24%       578      23%          140     24%
+Veterinary
+               338      29%       53         16%       180       7%          22      12%
+ Science
+  Overall      1182     100%      274        23%       2470     100%         584     24%
+      Telling stories with data: Figures
+
+
+
+
+What is the trend of population growth across the world?
+                                          Population Growth – Linear Scale
+                                      Simple! Let’s plot the population in a time series graph!
+
+
+
+
+                                                                                    World
+
+
+
+                                                                                      Asia
+
+
+
+                                                                                             South America Africa
+                                            North America                          Europe
+
+                                                                                             Oceania
+Data is from United Nations Population Division: World Population Prospects 2017
+                                            Population is clearly growing
+
+
+                                                                                                 A very big
+                                                                                                  number
+                                                                    World
+
+
+
+                                                                         Asia
+
+
+
+                                                                                   South America Africa
+                          North America                         Europe                                         A little
+                                                                                                              squished
+                                                                                                              together
+                                                                                   Oceania
+Data is from United Nations Population Division: World Population Prospects 2017
+                    Another graph?
+
+We can use a logarithmic scale instead of linear.
+This scale:
+
+• Compresses the number line: space between 100 and
+  1,000 is the same as 1,000 and 10,000
+
+• Allows to compare data of different magnitude (when your
+  data has few very large numbers)
+
+• Shows percentage change or how fast does the data
+  changes
+                                          Population Growth – Log Scale
+                                                                      World
+
+
+                                                                                   Asia                     Africa
+                                                     Europe
+
+                                                                                                South America
+
+                                                                            North America
+
+
+
+                                                                                          Oceania
+
+
+
+Data is from United Nations Population Division: World Population Prospects 2017
+                    Population growth
+
+• World population is growing
+
+• But the growth is slowing down!
+
+• In 3 out of 6 regions which represent the majority of world
+  population, the growth is slowing down
+
+• UN projects that by 2100, the population will reach 10.9
+  billions and practically will stop growing
+                                 Remember
+1. Watch the videos on my.wbs each week
+2. Do the quiz questions after watching the videos each week
+3. Solve the exercises before the seminar in week 3
+4. Participate in the seminar discussion
+5. Read the module information on my.wbs
+6. Check my.wbs regularly
+
+
+                         DON’T LEAVE IT UNTIL THE END!
+               YOU WILL HAVE PROBLEMS PASSING THIS COURSE
+

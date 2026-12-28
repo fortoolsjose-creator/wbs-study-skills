@@ -1,0 +1,605 @@
+Seminar 6
+   Week 7
+                    Sampling distribution
+•   CLT: The means of random samples from any distribution (i.e. not just the Normal
+    distribution) will follow an approximately Normal distribution so long as the samples
+    are ‘sufficiently large’.
+
+•   Since a mean is just a sum divided by the sample size, the CLT also applies to sums
+
+•   Sample proportion = Sum of the ‘1s’ divided by sample size.....so the CLT applies!
+
+•   The mean of a sample from a Normal distribution with known variance will follow a
+    Normal distribution even if the sample size is small.
+
+•   The mean of a sample from a Normal distribution with unknown variance will follow
+    a t distribution when the sample size is small.
+                       Confidence Intervals
+• CIs for a mean for a ‘large enough’ sample (n ≥ 30)
+  (1 – α)100% CI is:                                         s 
+                                                   x   z    
+                                                        2     n
+• CIs for a proportion for a ‘large enough’ sample (n ≥ 30),
+  and the proportion is not too close to 0 or 1
+  (1 – α)100% CI is:                                        pˆ (1 − pˆ ) 
+                                                  pˆ   z             
+                                                        2          n    
+
+• CIs for a mean for a not so large sample (n<30)
+ (1 – α)100% CI is:                                                  𝑠
+                                                         𝑥ҧ ± [𝑡𝑣,𝛼 × ቉
+                                                                  2   𝑛
+Q1:
+According to a large-scale survey, 75% of residents in England are unhappy with the amount of council tax they pay. A
+random sample of 100 residents is taken. Note: in this question, a person is either ‘happy’ or ‘unhappy’.
+
+a) What is the mean of the distribution of the sample proportion of residents who are unhappy with the amount of
+   council tax they pay?
+
+b) What is the variance and standard error of the sample proportion?
+
+c) What is the probability that the sample proportion exceeds 0.8?
+Q1:
+According to a large-scale survey, 75% of residents in England are unhappy with the amount of council tax they pay. A
+random sample of 100 residents is taken. Note: in this question, a person is either ‘happy’ or ‘unhappy’.
+
+What is the mean of the distribution of the sample proportion of residents who are unhappy with the amount of council
+tax they pay?
+
+
+
+
+                         n×p=100×0.75=75>5
+
+                         n×(1-p)=100×0.25=25>5
+                                       Mean proportion
+Q1:
+According to a large-scale survey, 75% of residents in England are unhappy with the amount of council tax they pay. A
+random sample of 100 residents is taken. Note: in this question, a person is either ‘happy’ or ‘unhappy’.
+
+What is the mean of the distribution of the sample proportion of residents who are unhappy with the amount of council
+tax they pay?
+Q1:
+According to a large-scale survey, 75% of residents in England are unhappy with the amount of council tax they pay. A
+random sample of 100 residents is taken. Note: in this question, a person is either ‘happy’ or ‘unhappy’.
+
+What is the variance and standard error of the sample proportion?
+Q1:
+According to a large-scale survey, 75% of residents in England are unhappy with the amount of council tax they pay. A
+random sample of 100 residents is taken. Note: in this question, a person is either ‘happy’ or ‘unhappy’.
+
+What is the variance and standard error of the sample proportion?
+
+
+
+
+                                                  𝑝(1 − 𝑝ሻ
+                                         𝑆𝐸𝑃 =
+                                                     𝑛
+
+
+                                          0.75(1 − 0.75ሻ
+                                 𝑆𝐸𝑃 =                   = 0.0433
+                                               100
+Q1:
+According to a large-scale survey, 75% of residents in England are unhappy with the amount of council tax they pay. A
+random sample of 100 residents is taken. Note: in this question, a person is either ‘happy’ or ‘unhappy’.
+
+What is the variance and standard error of the sample proportion?
+
+
+
+
+                                                  𝑝(1 − 𝑝ሻ
+                                         𝑆𝐸𝑃 =
+                                                     𝑛
+
+
+                                          0.75(1 − 0.75ሻ
+                                 𝑆𝐸𝑃 =                   = 0.0433
+                                               100
+
+                                          𝑉𝑎𝑟 = 0.001875
+Q1:
+According to a large-scale survey, 75% of residents in England are unhappy with the amount of council tax they pay. A
+random sample of 100 residents is taken. Note: in this question, a person is either ‘happy’ or ‘unhappy’.
+
+
+What is the probability that the sample proportion exceeds 0.8?
+Q1:
+According to a large-scale survey, 75% of residents in England are unhappy with the amount of council tax they pay. A
+random sample of 100 residents is taken. Note: in this question, a person is either ‘happy’ or ‘unhappy’.
+
+
+What is the probability that the sample proportion exceeds 0.8?
+
+
+
+
+       Normal Distribution
+      𝑃(𝑋 > 0.8ሻ
+Q1:
+According to a large-scale survey, 75% of residents in England are unhappy with the amount of council tax they pay. A
+random sample of 100 residents is taken. Note: in this question, a person is either ‘happy’ or ‘unhappy’.
+
+
+What is the probability that the sample proportion exceeds 0.8?
+
+
+
+
+       Normal Distribution                        0.8 − 0.75
+                                             𝑧=              = 1.15
+                                                    0.0433
+
+
+                                 𝑃 𝑧 > 1.15 = 1 − 𝑃 𝑍 ≤ 1.15 = 1 − 0.8749 = 0.1251
+Q2:
+The admissions team for the MBA programme at a Business School has determined that applicants have
+undergraduate grade point averages that are Normally distributed with standard deviation 0.45. This assumes that
+the undergraduate programmes are graded on a seven-point scale. From a random sample of 25 applications from
+the current year, the sample mean grade point average is 2.90.
+
+a) Find a 95% confidence interval for the population mean.
+
+b) Based on these sample results, a statistician computes a confidence interval for the population mean extending
+   from 2.81 to 2.99. Find the confidence level associated with this interval.
+Q2:
+The admissions team for the MBA programme at a Business School has determined that applicants have
+undergraduate grade point averages that are Normally distributed with standard deviation 0.45. This assumes that the
+undergraduate programmes are graded on a seven-point scale. From a random sample of 25 applications from the
+current year, the sample mean grade point average is 2.90.
+
+
+
+       GPA is a Normally distributed variable                    Mean of GPA will be a Normally distributed variable
+                                                Sample size 25
+Q2:
+The admissions team for the MBA programme at a Business School has determined that applicants have
+undergraduate grade point averages that are Normally distributed with standard deviation 0.45. This assumes that
+the undergraduate programmes are graded on a seven-point scale. From a random sample of 25 applications from
+the current year, the sample mean grade point average is 2.90.
+
+Find a 95% confidence interval for the population mean.
+
+
+
+
+                                  𝜎
+                             𝑆𝐷 =
+                                   𝑛
+
+
+
+
+                             Mean=2.9
+Q2:
+The admissions team for the MBA programme at a Business School has determined that applicants have
+undergraduate grade point averages that are Normally distributed with standard deviation 0.45. This assumes that
+the undergraduate programmes are graded on a seven-point scale. From a random sample of 25 applications from
+the current year, the sample mean grade point average is 2.90.
+
+Find a 95% confidence interval for the population mean.
+
+                              95%CI
+
+
+
+
+                                  𝜎
+                             𝑆𝐷 =
+                                   𝑛
+
+
+
+
+                             Mean=2.9
+                   ?                           ?
+Q2:
+The admissions team for the MBA programme at a Business School has determined that applicants have
+undergraduate grade point averages that are Normally distributed with standard deviation 0.45. This assumes that
+the undergraduate programmes are graded on a seven-point scale. From a random sample of 25 applications from
+the current year, the sample mean grade point average is 2.90.
+
+Find a 95% confidence interval for the population mean.
+
+                              95%CI
+
+
+
+
+                                             100%-2.5%=97.5%
+
+
+
+
+                 -1.96                       1.96
+Q2:
+The admissions team for the MBA programme at a Business School has determined that applicants have
+undergraduate grade point averages that are Normally distributed with standard deviation 0.45. This assumes that
+the undergraduate programmes are graded on a seven-point scale. From a random sample of 25 applications from
+the current year, the sample mean grade point average is 2.90.
+
+Find a 95% confidence interval for the population mean.
+
+                              95%CI
+                                                                                        𝜎
+                                                                          2.9   95%      𝑛
+
+                                  𝜎
+                             𝑆𝐷 =
+                                   𝑛
+                                                                           𝑥ҧ ± 1.96 ∗ 𝑆𝐸𝑀
+
+
+
+
+                             Mean=2.9
+                   ?                           ?
+Q2:
+The admissions team for the MBA programme at a Business School has determined that applicants have
+undergraduate grade point averages that are Normally distributed with standard deviation 0.45. This assumes that
+the undergraduate programmes are graded on a seven-point scale. From a random sample of 25 applications from
+the current year, the sample mean grade point average is 2.90.
+
+Find a 95% confidence interval for the population mean.
+
+                              95%CI
+
+                                                                            𝑥ҧ ± 1.96 ∗ 𝑆𝐸𝑀
+
+                                                                                 𝜎                       0.45
+                                  𝜎                                𝑥ҧ ± 1.96 ∗      = 2.90 ±    1.96 ×
+                             𝑆𝐷 =                                                 𝑛                       25
+                                   𝑛
+
+                                                                            95%CI is 2.7236 to 3.0764
+
+
+                             Mean=2.9
+                   ?                           ?
+Q2:
+The admissions team for the MBA programme at a Business School has determined that applicants have
+undergraduate grade point averages that are Normally distributed with standard deviation 0.45. This assumes that
+the undergraduate programmes are graded on a seven-point scale. From a random sample of 25 applications from
+the current year, the sample mean grade point average is 2.90.
+
+Based on these sample results, a statistician computes a confidence interval for the population mean extending from
+2.81 to 2.99. Find the confidence level associated with this interval.
+
+                               X%CI
+                                                                        𝜎                       0.45
+                                                              𝑥ҧ + 𝑧𝛼 ∗    = 2.99 → 2.90 + 𝑧𝛼 ∗      = 2.99
+                                                                    2    𝑛                  2     5
+
+                                  𝜎
+                             𝑆𝐷 =                                    𝑧𝛼 = 1                   𝑃 𝑧 ≤ 1 = 0.8413
+                                   𝑛                                  2
+
+
+
+
+                             Mean=2.9
+                 2.81                        2.99
+Q2:
+The admissions team for the MBA programme at a Business School has determined that applicants have
+undergraduate grade point averages that are Normally distributed with standard deviation 0.45. This assumes that
+the undergraduate programmes are graded on a seven-point scale. From a random sample of 25 applications from
+the current year, the sample mean grade point average is 2.90.
+
+Based on these sample results, a statistician computes a confidence interval for the population mean extending from
+2.81 to 2.99. Find the confidence level associated with this interval.
+
+                             X%CI
+
+
+
+
+                                                                     𝑧𝛼 = 1                   𝑃 𝑧 ≤ 1 = 0.8413
+                                                                      2
+Q2:
+The admissions team for the MBA programme at a Business School has determined that applicants have
+undergraduate grade point averages that are Normally distributed with standard deviation 0.45. This assumes that
+the undergraduate programmes are graded on a seven-point scale. From a random sample of 25 applications from
+the current year, the sample mean grade point average is 2.90.
+
+Based on these sample results, a statistician computes a confidence interval for the population mean extending from
+2.81 to 2.99. Find the confidence level associated with this interval.
+
+
+
+
+                0.84                                                 𝑧𝛼 = 1                   𝑃 𝑧 ≤ 1 = 0.8413
+                                                                      2
+Q2:
+The admissions team for the MBA programme at a Business School has determined that applicants have
+undergraduate grade point averages that are Normally distributed with standard deviation 0.45. This assumes that
+the undergraduate programmes are graded on a seven-point scale. From a random sample of 25 applications from
+the current year, the sample mean grade point average is 2.90.
+
+Based on these sample results, a statistician computes a confidence interval for the population mean extending from
+2.81 to 2.99. Find the confidence level associated with this interval.
+
+
+
+
+                                          1-0.8413=0.1587
+                                                                     𝑧𝛼 = 1                   𝑃 𝑧 ≤ 1 = 0.8413
+                                                                      2
+Q2:
+The admissions team for the MBA programme at a Business School has determined that applicants have
+undergraduate grade point averages that are Normally distributed with standard deviation 0.45. This assumes that
+the undergraduate programmes are graded on a seven-point scale. From a random sample of 25 applications from
+the current year, the sample mean grade point average is 2.90.
+
+Based on these sample results, a statistician computes a confidence interval for the population mean extending from
+2.81 to 2.99. Find the confidence level associated with this interval.
+
+                             X%CI
+
+
+
+          0.1587                                0.1587
+                                                                     𝑧𝛼 = 1                     𝑃 𝑧 ≤ 1 = 0.8413
+                                                                      2
+
+                                                                          Confidence level is 1-2*0.1587=0.6826
+
+                                                                                         68.26%
+Q3.
+What is the most common method to pay a gas bill? An independent commission checked a random sample of 500
+consumers in a region of the UK and found that 200 people paid online using a monthly direct debit, 160 paid online
+in response to receiving a bill, and the remainder paid by other offline methods (e.g. by sending a cheque, using an
+official pay point, over the telephone etc).
+
+a) Estimate the proportion of people in the UK population who pay their gas bill using an offline method. Construct
+   a 90% confidence interval for your estimate.
+
+b) Estimate the proportion of people who pay by monthly direct debit. Construct a 95% confidence interval for your
+   estimate.
+Q3.
+What is the most common method to pay a gas bill? An independent commission checked a random sample of 500
+consumers in a region of the UK and found that 200 people paid online using a monthly direct debit, 160 paid online
+in response to receiving a bill, and the remainder paid by other offline methods (e.g. by sending a cheque, using an
+official pay point, over the telephone etc).
+
+Estimate the proportion of people in the UK population who pay their gas bill using an offline method. Construct a
+90% confidence interval for your estimate.
+Q3.
+What is the most common method to pay a gas bill? An independent commission checked a random sample of 500
+consumers in a region of the UK and found that 200 people paid online using a monthly direct debit, 160 paid online
+in response to receiving a bill, and the remainder paid by other offline methods (e.g. by sending a cheque, using an
+official pay point, over the telephone etc).
+
+Estimate the proportion of people in the UK population who pay their gas bill using an offline method. Construct a
+90% confidence interval for your estimate.
+
+                                                     140
+Estimate (or our mean): 500 − 200 + 160 = 140 ⇒ 500 = 0.28             Sample size is large
+
+                                                                          Normal
+                                       Proportion    90%         Standard
+                                                                 error of
+                                                                 proportion
+                                               𝑝Ƹ ± 1.64 ∗ 𝑆𝐸𝑃
+Q3.
+What is the most common method to pay a gas bill? An independent commission checked a random sample of 500
+consumers in a region of the UK and found that 200 people paid online using a monthly direct debit, 160 paid online
+in response to receiving a bill, and the remainder paid by other offline methods (e.g. by sending a cheque, using an
+official pay point, over the telephone etc).
+
+Estimate the proportion of people in the UK population who pay their gas bill using an offline method. Construct a
+90% confidence interval for your estimate.
+
+                                                     140
+Estimate (or our mean): 500 − 200 + 160 = 140 ⇒ 500 = 0.28             Sample size is large
+
+                                                                         Normal
+
+
+                                                                Ƹ − 𝑝Ƹ ሻ
+                                                               𝑝(1
+                                 𝑝Ƹ ± 1.64 ∗ 𝑆𝐸𝑃 = 𝑝Ƹ ± 1.64 ∗
+                                                                   𝑛
+
+
+                                             0.28 ∗ 0.72
+                               = 0.28 ± 1.64             = 0.2471 𝑡𝑜 0.3129
+                                                500
+Q3.
+What is the most common method to pay a gas bill? An independent commission checked a random sample of 500
+consumers in a region of the UK and found that 200 people paid online using a monthly direct debit, 160 paid online
+in response to receiving a bill, and the remainder paid by other offline methods (e.g. by sending a cheque, using an
+official pay point, over the telephone etc).
+
+Estimate the proportion of people who pay by monthly direct debit. Construct a 95% confidence interval for your
+estimate.
+
+                                                                  Ƹ − 𝑝Ƹ ሻ
+                                                                 𝑝(1
+                                   𝑝Ƹ ± 1.96 ∗ 𝑆𝐸𝑃 = 𝑝Ƹ ± 1.96 ∗
+                                                                     𝑛
+
+                                                0.4 ∗ 0.6
+                                   = 0.4 ± 1.96           = 0.3571 𝑡𝑜 0.4429
+                                                  500
+
+
+
+                                   200/500
+Q4:
+The following table is taken from a paper which reports the results of a study looking at the use of a triage scoring system
+to prioritise patient care upon arrival at hospital in an ambulance:
+
+                                                    a) Calculate a 95% confidence interval for the mean age of people
+                                                       in the adverse event group. Do the same for the ‘no adverse
+                                                       event group’. Do the two confidence intervals overlap each
+                                                       other?
+
+                                                    b) Identify the variable type for each of the variables listed in the
+                                                       table.
+
+                                                    c) The table reports characteristics of patients in two groups: those
+                                                       who suffered an adverse event and those who did not. Write a
+                                                       few sentences to draw comparisons between these two groups
+                                                       and to summarise the information for a lay reader.
+Q4:
+The following table is taken from a paper which reports the results of a study looking at the use of a triage scoring system
+to prioritise patient care upon arrival at hospital in an ambulance:
+
+                                                    a) Calculate a 95% confidence interval for the mean age of people
+                                                       in the adverse event group.
+
+
+
+                                                       Adverse Group
+                                                       n = 76
+                                                       Sample mean age = x = 66.3
+                                                       Sample standard deviation = s = 19.3
+
+
+                                                                   𝑥 ± 1.96 ∗ 𝑆𝐸𝑀 = 𝑥 ± 1.96(𝑠/√𝑛ሻ
+
+                                                           95% 𝐶𝐼: 66.3 ± (1.96 × 19.3/√76ሻ = 62.0 𝑡𝑜 70.6
+Q4:
+The following table is taken from a paper which reports the results of a study looking at the use of a triage scoring system
+to prioritise patient care upon arrival at hospital in an ambulance:
+
+                                                    a) Calculate a 95% confidence interval for the mean age of people
+                                                       in the adverse event group. Do the same for the ‘no adverse
+                                                       event group’.
+
+
+                                                       No adverse Group
+                                                       n = 2981
+                                                       Sample mean age = x = 54.7
+                                                       Sample standard deviation = s = 23.8
+
+
+                                                                   𝑥 ± 1.96 ∗ 𝑆𝐸𝑀 = 𝑥 ± 1.96(𝑠/√𝑛ሻ
+
+                                                          95% 𝐶𝐼: 54.7 ± (1.96 × 23.8/√2981ሻ = 53.8 to 55.6
+Q4:
+The following table is taken from a paper which reports the results of a study looking at the use of a triage scoring system
+to prioritise patient care upon arrival at hospital in an ambulance:
+
+                                                    a) Calculate a 95% confidence interval for the mean age of people
+                                                       in the adverse event group. Do the same for the ‘no adverse
+                                                       event group’. Do the two confidence intervals overlap each
+                                                       other?
+
+
+
+                                                                            95% 𝐶𝐼: 62.0 𝑡𝑜 70.6
+
+                                                                            95% 𝐶𝐼: 53.8 to 55.6
+Q4:
+The following table is taken from a paper which reports the results of a study looking at the use of a triage scoring system
+to prioritise patient care upon arrival at hospital in an ambulance:
+
+
+
+
+                                                     The table reports characteristics of patients in two groups: those
+                                                     who suffered an adverse event and those who did not. Write a few
+                                                     sentences to draw comparisons between these two groups and to
+                                                     summarise the information for a lay reader.
+Q5:
+In the field of accountancy, times spent studying by students in the week before professional exams follow a Normal
+distribution with a standard deviation of 8 hours. A random sample of 4 students was taken in order to estimate the
+mean study time for the population of all students.
+
+a) What is the probability that the sample mean exceeds the population mean by more than 2 hours?
+
+b) What is the probability that the sample mean differs from the population mean by more than 4 hours?
+
+c) Suppose that a second (independent) random sample of 10 students was taken. Without doing any calculations,
+   state whether the probabilities in parts (a) and (b) would be higher, lower or the same for the second sample.
+Q5:
+In the field of accountancy, times spent studying by students in the week before professional exams follow a Normal
+distribution with a standard deviation of 8 hours. A random sample of 4 students was taken in order to estimate the
+mean study time for the population of all students.
+
+What is the probability that the sample mean exceeds the population mean by more than 2 hours?
+
+                                             𝑃(𝑋ത > 𝜇 + 2ሻ
+
+
+                                     𝜎2                  A number
+                                𝑁 𝜇,    = 𝑁(𝜇, 16ሻ
+                                     𝑛
+Q5:
+In the field of accountancy, times spent studying by students in the week before professional exams follow a Normal
+distribution with a standard deviation of 8 hours. A random sample of 4 students was taken in order to estimate the
+mean study time for the population of all students.
+
+What is the probability that the sample mean exceeds the population mean by more than 2 hours?
+
+                                             𝑃(𝑋ത > 𝜇 + 2ሻ
+
+
+                                     𝜎2                   A number
+                                𝑁 𝜇,    = 𝑁(𝜇, 16ሻ
+                                     𝑛
+
+
+                                                 2+𝜇 −𝜇
+                                            𝑧=               = 0.5
+                                                     16
+
+
+                         𝑃(𝑍 > 0.5ሻ = 1 – 𝑃(𝑍 ≤ 0.5ሻ = 1 – 0.6915 = 0.3085
+Q5:
+In the field of accountancy, times spent studying by students in the week before professional exams follow a Normal
+distribution with a standard deviation of 8 hours. A random sample of 4 students was taken in order to estimate the
+mean study time for the population of all students.
+
+What is the probability that the sample mean differs from the population mean by more than 4 hours?
+Q5:
+In the field of accountancy, times spent studying by students in the week before professional exams follow a Normal
+distribution with a standard deviation of 8 hours. A random sample of 4 students was taken in order to estimate the
+mean study time for the population of all students.
+
+What is the probability that the sample mean differs from the population mean by more than 4 hours?
+
+                                 𝑃 𝑋ത < μ − 4 𝑜𝑟 𝑃 𝑋ത > 𝜇 + 4                     Equal to each other
+
+
+                                                     𝜇+4 −𝜇
+                            𝑃 𝑋ത > 𝜇 + 4 𝑡ℎ𝑒𝑛 𝑧 =                =1
+                                                          16
+
+                        𝑃(𝑍 > 1ሻ = 1 – 𝑃(𝑍 ≤ 1ሻ = 1 – 0.8413 = 0.1587
+
+
+                                     Then both probabilities are 0.3174
+Q5:
+In the field of accountancy, times spent studying by students in the week before professional exams follow a Normal
+distribution with a standard deviation of 8 hours. A random sample of 4 students was taken in order to estimate the
+mean study time for the population of all students.
+
+Suppose that a second (independent) random sample of 10 students was taken. Without doing any calculations, state
+whether the probabilities in parts (a) and (b) would be higher, lower or the same for the second sample.
+Q5:
+In the field of accountancy, times spent studying by students in the week before professional exams follow a Normal
+distribution with a standard deviation of 8 hours. A random sample of 4 students was taken in order to estimate the
+mean study time for the population of all students.
+
+Suppose that a second (independent) random sample of 10 students was taken. Without doing any calculations, state
+whether the probabilities in parts (a) and (b) would be higher, lower or the same for the second sample.
+
+        Probability in a)
+
+                                       𝜎2           82
+                                ത
+                                𝑋~𝑁 𝜇,       ത
+                                          𝑜𝑟 𝑋~𝑁 𝜇,       ത
+                                                       𝑜𝑟 𝑋~𝑁 𝜇, 6.4 ;
+                                       𝑛            10
+
+                                          2+𝜇 −𝜇             2
+                                     𝑧=               =          = 0.7906;
+                                              6.4         2.5298
+
+                                  1 − 𝑃 𝑍 ≤ 0.7906 = 1 − 0.7852 = 0.2148
+

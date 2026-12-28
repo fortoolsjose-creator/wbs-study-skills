@@ -1,0 +1,117 @@
+                                 Seminar 8 (Week 10)
+                                            Solutions
+
+Solution Q1:
+The calculations are in the Excel file. The correlation coefficient is the same for each of the three
+datasets; r = 0.816. Naively taken at face value, we would conclude that there is a strong positive
+linear relationship between each (x, y) pair.
+The plots show that there appears to be a linear relationship in only one of the datasets (x1, y1).
+As such, this is the only dataset for which it is appropriate to calculate Pearson’s correlation
+coefficient. In the second dataset there is obvious curvature and in the third dataset, all points
+except one lie in a vertical line. The solitary observation in the top right corner of the plot is
+exerting undue influence. This underlines the point that you should ALWAYS produce a plot of
+the data prior to calculating a correlation coefficient.
+Solution Q2:
+The estimations are in the Excel file. We use the formula for covariance:
+                                         ∑(𝑥 − 𝑥̅ )(𝑦 − 𝑦̅)
+                               𝑐𝑜𝑣(𝑥, 𝑦) =                  = 2.333
+                                              𝑛−1
+Pearson correlation is covariance divided by the standard deviations:
+                            𝑐𝑜𝑣(𝑥, 𝑦)           2.333
+                        𝑟=            =                         = 0.906
+                               𝑠𝑥 𝑠𝑦    1.914854 ∗ 1.345185
+Spearman’s rho is Pearson correlation applied to the ranks of the data. Ranks are the following.
+                                           x_rank     y_rank
+                                                 1          1
+                                               2.5        4.5
+                                                 4        2.5
+                                               5.5          6
+                                                 7          7
+                                               2.5        2.5
+                                               5.5        4.5
+Then after applying the correlation formula, we get: r=0.86. You can see that Spearman’s
+correlation coefficient is slightly smaller than Pearson’s correlation coefficient which reflects the
+fact that we have lost some precision (due to a loss of information) by using ranked data instead
+of the actual values.
+Solution Q3: (From ‘Simple Statistics’ by Frances Clegg)
+
+
+
+
+                                                           Dataset 1
+                                                           There is a sideways U-shaped
+                                                           pattern. Neither Pearson’s         nor
+                                                           Spearman’s          measures       are
+                                                           appropriate. Pearson’s is restricted
+                                                           to linear associations. Spearman’s is
+                                                           a bit more flexible, but it can only
+                                                           accommodate curved relationships
+                                                           that are monotonic (i.e. don’t
+                                                           change direction).
+                                                           Dataset 2
+                                                           Perfect negative linear association.
+                                                           Pearson’s correlation is appropriate
+                                                           and will be -1.
+
+
+
+
+                                                           Dataset 3
+                                                           Positive      but    slightly   curved
+                                                           relationship which is monotonic.
+                                                           Spearman’s rho is appropriate.
+                                                           Since the curve is only slight, you
+                                                           could also probably get away with
+                                                           Pearson’s. These things are very
+                                                           subjective.
+Solution Q4:
+The calculations are in the Excel file.
+   a) There appears to be a positive linear relationship between age and length. We can note one or two
+       possible outliers in the data such as the point relating to the child who is aged 35 months with a
+       length around 73 cm. You should be aware of such points to check that they don’t exert undue
+       influence over the regression.
+   b) Pearson’s sample correlation coefficient is r = 0.834 and the coefficient of determination, more
+       commonly referred to as R2, is the square of this value which is 0.696 or 69.6%. This means that
+       roughly 70% of the variability in the outcome variable, length, is explained by the relationship
+       between age and length.
+   c) The regression model is:
+                                               𝑦̂ = 64.35 + 0.697 ∗ 𝑎𝑔𝑒
+       In other words, for every one unit increase in age, average length increases by 0.697. Putting this
+       into context, bearing in mind the units of measurement, we can conclude that a one month increase
+       in age leads to an average increase in length of 0.697 cm.
+   d) Confidence interval for the slope is:
+                                                  𝑏̂ ± 𝑡𝑛−2,0.025 𝑆𝐸(𝑏̂)
+        𝑡𝑛−2,0.025 we can look up in the table for the t-distribution or use Excel to get the value. Our sample
+       size is 190, therefore we have 182 degrees of freedom. The value is 1.9727.
+       Next, we need to estimate the standard error:
+                                                                𝑠𝑟𝑒𝑠
+                                                     𝑆𝐸(𝑏̂) =
+                                                                √𝑆𝑥𝑥
+       Where
+
+                                                          ∑(𝑦 − 𝑦̂)2
+                                                  𝑠𝑟𝑒𝑠 = √
+                                                            𝑛−2
+                                              𝑆𝑥𝑥 = ∑(𝑥𝑖 − 𝑥̅ )2
+       The calculations are in the Excel file. We get 𝑠𝑟𝑒𝑠 = 4.217954 and 𝑆𝑥𝑥 = 15762.97. Then the
+       standard error is 0.033596. We put this in the formula for the CI and get the following interval:
+       (0.6305, 0.7631).
+   e) Let’s go through the steps again:
+       Step 1. H0: The slope coefficient 𝑏 = 0.
+       Step 2:H1: The slope coefficient 𝑏 ≠ 0
+       Step 3: Assume H0 is true
+       Step 4: Calculate the appropriate value of the test statistic and obtain the p-value. We need to
+       calculate the two-sided t-statistic:
+                                           𝑏̂       0.69681
+                                    𝑡=          =            = 20.74262
+                                       𝑆𝐸(𝑏̂)       0.033596
+     Now, we need get the p-value from the student distribution for 188 degrees of freedom. Using Excel,
+     we get 𝑝 − 𝑣𝑎𝑙𝑢𝑒 = 1.75 ∗ 10−50. This p-value means that there is strong evidence that age affects
+     length.
+f)   The plot appears to be centred on zero which suggests that the residuals have roughly zero
+     mean. It also looks like random scatter with no suggestion of increasing or decreasing
+     variance. The distribution of residuals on the histogram looked fairly symmetric. There are
+     one or two slightly extreme residuals which we should check out, but there is not much cause for
+     concern. There appears no relationship between age and the residuals. Overall, we can conclude
+     that the assumptions of the regressions are validated.
+

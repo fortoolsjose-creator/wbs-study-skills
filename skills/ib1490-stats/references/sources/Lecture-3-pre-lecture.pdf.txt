@@ -1,0 +1,493 @@
+IB149 Introduction to Statistics
+
+Lecture 3
+
+Dr Wenjuan Zhang
+       So far you should have…
+• Found your way around my.wbs….
+
+• Watched the following videos:
+  •   Week 3: Lecture 3.1 – Descriptive Statistics
+  •   Week 3: Lecture 3.2
+  •   Week 3: Lecture 4.1 – Probability
+  •   Week 3: Lecture 4.2
+       You should have learnt…
+1. The shape of a frequency distribution influences how
+   we can describe a numerical variable
+       You should have learnt…
+1. The shape of a frequency distribution influences how
+   we can describe a numerical variable
+
+
+2. There are different measures of average:
+      • Mean
+      • Median
+      • Mode
+        You should have learnt…
+3. If the distribution is (roughly) symmetric, we can
+   calculate a mean
+        You should have learnt…
+3. If the distribution is (roughly) symmetric, we can
+   calculate a mean
+
+4. If the distribution is skewed (or has outliers), the
+   mean is not appropriate and we should calculate a
+   median
+        You should have learnt…
+3. If the distribution is (roughly) symmetric, we can
+   calculate a mean
+
+4. If the distribution is skewed (or has outliers), the
+   mean is not appropriate and we should calculate a
+   median
+
+  • Let’s have a quick look at the effects of skew and
+    outliers on the mean….
+Mean     203.2
+Median   202.6
+Mean     203.2
+Median   202.6
+
+Mean     210.0
+Median   203.7
+Mean     203.2
+Median   202.6
+
+Mean     216.6
+Median   205.3
+Mean     203.2
+Median   202.6
+
+Mean     204.6
+Median   203.3
+Mean     203.2
+Median   202.6
+
+Mean     205.6
+Median   203.3
+    You should also have learnt…
+5. There are different measures of variability:
+      • Range
+      • Standard deviation (or variance)
+      • Interquartile range (IQR)
+    You should also have learnt…
+5. There are different measures of variability:
+      • Range
+      • Standard deviation (or variance)
+      • Interquartile range (IQR)
+
+6. If the distribution is (roughly) symmetric, we can
+   calculate a standard deviation (or variance)
+    You should also have learnt…
+7. If the distribution is skewed (or has outliers) the standard
+   deviation is not appropriate and we should calculate an
+   IQR
+   The jelly bean competition
+
+
+
+
+This is Jim and he has one question:
+How many jelly beans are in this jar?
+ The jelly bean competition
+       Is wisdom of a crowd true?
+
+
+
+
+                      In 1907, he went to a market where
+                      people guessed the weight of an ox
+ Sir Francis Galton
+He collected the guesses and found that the crowd
+was fairly close to the real number
+          The jelly bean competition
+         Then how do we measure the “wisdom”?
+What is the best way to summarize the opinion of a crowd?
+
+                      Contenders
+
+                         Mean
+
+                        Median
+
+                         Mode
+    Outliers
+
+
+                        The mean will
+                         be affected
+
+
+Skewed
+
+
+
+           People like
+           round big numbers?
+
+
+
+
+         Data collected by James Grime and David Spiegelhalter. Adopted from the Art of
+         Statistics
+              Measures of spread
+            So we have the answer of the crowd
+Can we also see whether this is a “knowledgeable” crowd?
+ If we just pick a member at random, how good will their
+                        guess be?
+
+                        Contenders
+
+                          Range
+
+                  Standard deviation (SD)
+
+                  Interquartile Range(IQR)
+         Measures of spread
+    Contenders
+
+Range=219 to 31,337                            Both are
+                                              affected by
+                                               the skew
+     SD=2422
+
+
+                                              More appropriate
+ IQR= 1109 to 2599
+                                               to measure the
+                                                spread of the
+                                                    data
+                      Data collected by James Grime and David Spiegelhalter. Adopted from the Art of
+                      Statistics
+Probability
+                 Probability Trees
+• Probability might not be a very intuitive concept
+
+• A helpful way to think about it is by asking:
+“What would happen if we do the same thing many
+times?”
+
+• Probability tree is a useful visualisation tool to
+  help us understand probabilities.
+                 Probability Trees
+• Probability might not be a very intuitive concept
+
+• A helpful way to think about it is by asking:
+     “What would happen if we do the same thing many
+times?”
+
+• Probability tree is a useful visualisation tool to help us
+  understand probabilities.
+                                      Boy               Girl
+What is the probability that
+a family of 4 has two boys?
+        Boy
+First
+child
+
+
+
+
+        Girl
+               Second Boy
+                child
+        Boy
+First
+child
+                      Girl
+                     Boy
+
+
+        Girl
+
+
+                     Girl
+               Second Boy
+                child
+        Boy
+First
+child
+                      Girl
+                             4 possibilities
+                     Boy
+
+
+        Girl
+
+
+                     Girl
+               Second Boy
+                child        P(two boys)= 1/4
+        Boy
+First
+child
+                      Girl
+                     Boy
+
+
+        Girl
+
+
+                     Girl
+            Probability rules
+
+• Probability of an event is between 0 and 1
+
+Probability is calculated by dividing the number of
+occurrences of an event by the number of
+occurrences of ALL possible events.
+              Probability rules
+
+• Probability of an event is between 0 and 1
+
+• Probability of an event NOT HAPPENING is 1
+  minus the probability of the event HAPPENING
+  (complement of A)
+                             P(Ac) = 1 – P(A)
+               Second Boy
+                child         P(two boys)= 1/4
+        Boy
+First                        P(NOT two boys) ?
+child
+                      Girl
+                     Boy
+
+
+        Girl
+
+
+                     Girl
+               Second Boy
+                child         P(two boys)= 1/4
+        Boy
+First                        P(NOT two boys) ?
+child
+                      Girl       1/4
+                     Boy          +
+                                 1/4
+
+        Girl
+                                  +
+
+                                 1/4
+                     Girl       =3/4=1-1/4
+          Probability rules
+• Probability of an event is between 0 and 1
+
+• Probability of an event NOT HAPPENING is 1
+  minus the probability of the event HAPPENING
+  (complement of A)
+
+• Sum the probabilities of two mutually exclusive
+  events (Union: A OR B)
+                        P(A  B) = P(A) + P(B)
+
+ Mutually exclusive
+    …A and B cannot happen at the same time
+                                     Second Boy
+                                      child         P(one boy)?
+                             Boy
+                    First
+                    child
+                                             Girl       1/4
+                                             Boy         +
+                                                        1/4
+
+                              Girl                      =2/4=1/2
+
+                                                    P (boy+girl OR
+                                             Girl      girl+boy)
+Mutually exclusive
+   …A and B cannot happen at the same time
+                                     Second Boy
+                                      child
+                             Boy                    Mutually
+                    First                           exclusive
+                    child                            events
+                                             Girl
+                                             Boy    Happened
+                                                        on
+                                                    DIFFERENT
+                              Girl                   branches
+
+
+Mutually exclusive
+                                             Girl
+   …A and B cannot happen at the same time
+                                          Probability rules
+              • Probability of an event is between 0 and 1
+
+              • Probability of an event NOT HAPPENING is 1 minus
+                the probability of the event HAPPENING
+                (complement of A)
+
+              • Sum the probabilities of two mutually exclusive
+                events (Union: A OR B)
+
+              • Multiply the probabilities of sequential
+                independent events (Intersection: A AND B)
+                                               P(A  B) = P(A)  P(B)
+Independent or dependent
+   …The events do not affect each other
+                                          Second Boy
+                                           child        P(two boys)= 1/4
+                                Boy
+                       First
+                       child
+                                                 Girl
+                                                Boy
+
+
+                                 Girl
+
+
+
+Independent or dependent                        Girl
+   …The events do not affect each other
+                                                1/2
+                                          Second Boy
+                                                        P(two boys)
+                                           child
+                                1/2                     =1/2*1/2= 1/4
+                                Boy
+                       First
+                       child
+                                                 Girl
+                                                Boy
+
+
+                                 Girl
+
+
+
+Independent or dependent                        Girl
+   …The events do not affect each other
+                                                1/2
+                                          Second Boy
+                                                        P(two boys)
+                                           child
+                                1/2                     =1/2*1/2= 1/4
+                                Boy
+                                                          Sequential
+                       First
+                                                         independent
+                       child
+                                                            events
+                                                 Girl
+                                                Boy       Happened
+                                                           on SAME
+                                                            branch
+                                 Girl
+                                                         P (1st baby a
+                                                         boy AND 2nd
+                                                Girl
+Independent or dependent
+   …The events do not affect each other
+                                                           baby is a
+                                                             boy)
+                   Probability rules
+• Probability of an event is between 0 and 1
+• Probability of an event NOT HAPPENING is 1 minus
+  the probability of the event HAPPENING
+  (complement of A)
+• Sum the probabilities of two mutually exclusive
+  events (Union: A OR B)
+• Multiply the probabilities of independent events
+  (Intersection: A AND B)
+
+• What if the events are NOT independent?
+  (conditional probability)            P(A  B) P(A | B)P(B)
+                            P(B | A) =         =
+                                         P(A)      P(A)
+                   Boy   P(two boys| 1st baby is a boy)?
+            Second
+                   1/2
+             child
+    Boy                       Way #1
+First 1/2
+child
+                              𝑃 2𝑛𝑑 𝑏 1𝑠𝑡 𝑏 =
+
+                             𝑃(2𝑛𝑑 𝑏 𝐴𝑁𝐷 1𝑠𝑡 𝑏)
+                                  𝑃(1𝑠𝑡 𝑏)
+                             =
+
+                                    0.25 1
+                                        =
+                                    0.5   2
+                   Boy   P(two boys| 1st baby is a boy)?
+            Second 1/2
+             child               Way #2
+     Boy
+First 1/2                        Look at the tree
+child                            under the condition
+
+                                 There are two
+                                 possibilities
+                                 (boy;boy) and
+                                 (boy;girl)
+
+                                 Then the probability
+                                 is 1/2
+This is an issue for rare events
+Conditional probability:
+   COVID antibody testing
+
+ What is the probability that
+ a person had COVID if their
+       test is positive?
+Conditional probability: COVID antibody testing
+ What is the probability that a person had COVID if
+                their test is positive?
+                    COVID
+  Assume that        60
+  6% had COVID
+
+  1000           Not COVID
+                     940
+
+                                     6% is suggested by REACT study from imperial college
+Conditional probability: COVID antibody testing
+  What is the probability that a person had COVID if
+                 their test is positive?
+                                          Positive
+                   COVID
+     Assume that                            58
+     6% had
+                      60                  Negative
+                               Assume
+     COVID                    the test is    2
+  1000                           96%      Positive
+                  No COVID accurate
+                                             38
+                     940                  Negative
+                                            902
+                                   96% is suggested by Cellex study on COVID test accuracy
+ Conditional probability: COVID antibody testing
+  What is the probability that a person had COVID if their
+                     test is positive?
+                                         Positive
+                     COVID
+                                           240
+Assume that            250               Negative
+                              Assume
+25% had COVID
+                             the test is    10
+     1000                       96%      Positive
+                   Not COVID accurate
+                                            30
+                       750               Negative
+                                           720
+                                      96% is suggested by Cellex study on COVID test accuracy
+                                           Remember
+1. Watch the videos on my.wbs each week before coming to the live lecture
+2. Do the quiz questions after watching the videos each week
+3. Solve the exercises before the seminar in the following week (week 4)
+4. Participate in the seminar discussion
+5. Read the module information on my.wbs
+6. Check my.wbs regularly
+
+
+                                 DON’T LEAVE IT UNTIL THE END!
+                       YOU WILL HAVE PROBLEMS PASSING THIS COURSE
+

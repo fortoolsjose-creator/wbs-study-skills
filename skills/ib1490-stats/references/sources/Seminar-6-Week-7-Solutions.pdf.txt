@@ -1,0 +1,183 @@
+                                Seminar 5 (Week 7)
+                                        Solutions
+
+
+Solution Q1:
+With a sample size of 100 and a value of the proportion (p) equal to 0.75, we can see that n
+× p = 100 × 0.75 = 75 > 5 and n × (1-p) = 100 × 0.25 = 25 > 5, so we can feel confident that
+the sampling distribution of the proportion for samples of size 100 will be approximately
+Normal.
+   a) We know that the sampling distribution of the proportion will be centred on the ‘true’
+       population proportion. As such, the mean of the distribution of the sample proportion
+       of people who are unhappy with the amount of council tax they pay is 0.75.
+   b) The ‘standard deviation of the sampling distribution of the proportion’ is called the
+       standard error of the proportion (SEP). We know that it is calculated as:
+
+                              𝑝(1 − 𝑝)           0.75(1 − 0.75)
+                       𝑆𝐸𝑃 = √         ; 𝑆𝐸𝑃 = √                = 0.0433
+                                 𝑛                    100
+We can obtain the variance of the sample proportion by simply squaring the standard error,
+so the variance is 0.001875.
+   a) This is a Normal distribution problem that makes use of the sampling distribution of
+       the proportion. To calculate the required proportion, we must first obtain the relevant
+       z-value:
+                                         0.8 − 0.75
+                                       𝑧=           = 1.15
+                                           0.0433
+                      𝑃(𝑧 > 1.15) = 1 − 𝑃(𝑍 ≤ 1.15) = 1 − 0.8746 = 0.1251
+
+
+The probability that the sample proportion exceeds 0.8 is therefore 0.1251 or approximately
+13%.
+Solution Q2:
+   b) Since the population of grade point averages is Normally distributed with known
+       standard deviation, the sampling distribution of the sample mean will also be
+       Normally distributed. As such, we can calculate a 95% confidence interval for the
+       population mean using the following formula:
+                                                                  𝜎
+                              𝑥̅ ± (1.96 ∗ 𝑆𝐸𝑀) = 𝑥̅ ± (1.96 ∗        )
+                                                                 √𝑛
+
+
+We therefore have: 2.90 ± (1.96 × 0.45/√25) = 2.7236 to 3.0764
+The 95% confidence interval for the population mean is 2.72 to 3.08. This means that the
+mean grade point average could be as low as 2.72 or as high as 3.08.
+   c) Since we are assuming Normality to calculate the confidence intervals, by definition
+       the confidence intervals we end up with will be symmetric. As such, we can just use
+       one of the limits of the confidence:
+                                   𝜎                      0.45
+                       𝑥̅ + (𝑧𝛼 ∗ ) = 2.99 → 2.90 + (𝑧𝛼 ∗     ) = 2.99
+                               2 √𝑛                   2    5
+
+
+If we solve for 𝑧𝛼 , we find that 𝑧𝛼 = 1. From z-tables, the area to the left of z = 1 is 0.8413. As
+                2                 2
+
+such, we can deduce that 𝛼= 2(1 – 0.8413) = 0.3174. In other words, we need to calculate the
+area of the two tails of the distribution. The statistician therefore constructed a (1 –
+0.3174)100% confidence interval, or a 68.26% confidence interval. In practice, this would be a
+strange confidence level to choose!
+Solution Q3:
+   a) Using the information above, we deduce that 500 – (200+160) = 140 people pay using
+       an offline method. The point estimate for the proportion of the population paying
+       using an offline method is therefore calculated as 140/500 = 0.28.
+With a sample size of 500 and an estimate of the population proportion of 0.28, we can
+assume that the sampling distribution of the proportion is approximately Normally distributed
+so we can use the usual ‘Normal’ formula to obtain a 90% confidence internal for the
+population proportion.
+
+                                            𝑝̂ (1 − 𝑝̂ )                  0.28 ∗ 0.72
+          𝑝̂ ± (1.64 ∗ 𝑆𝐸𝑃) = 𝑝̂ ± (1.64 ∗ √             ) = 0.28 ± 1.64√
+                                                 𝑛                           500
+                       = 0.2471 𝑡𝑜 0.3129
+A 90% confidence interval for the population proportion of people who pay their gas bill in
+person at an official pay-point is therefore 24.71% to 31.29%.
+      b) Similarly, we can do the same calculations for the people who paid by direct debit.
+           Point estimate is 200/500=0.4. Then, a 95% confidence interval is:
+
+                                   𝑝̂ (1 − 𝑝̂ )                0.4 ∗ 0.6
+ 𝑝̂ ± (1.96 ∗ 𝑆𝐸𝑃) = 𝑝̂ ± (1.96 ∗ √             ) = 0.4 ± 1.96√          = 0.3571 𝑡𝑜 0.4429
+                                        𝑛                        500
+
+
+Solution Q4:
+      a. In the adverse event group:
+n = 76; Sample mean age = x = 66.3; Sample standard deviation = s = 19.3
+The sample size is fairly large, so we will assume that the sampling distribution of the mean is
+approximately Normal. As such, we can calculate a 95% confidence interval for the
+‘population’ mean age as follows:
+x ± 1.96SEM = x ± 1.96(s/√n) where we are estimating the population standard deviation
+using the sample standard deviation. 95% CI: 66.3 ± (1.96 × 19.3/√76) = 62.0 to 70.6
+In the no adverse event group:
+n = 2981; Sample mean age = x = 54.7; Sample standard deviation = s = 23.8
+The sample size is very large, so we can assume that the sampling distribution of the mean is
+approximately Normal. 95% CI: 54.7 ± (1.96 × 23.8/√2981) = 53.8 to 55.6
+As expected, the confidence interval for the ‘no adverse event’ group is much narrower than
+the 95% confidence interval for the adverse event group due to the much larger sample size.
+The two confidence intervals to not overlap. This provides us with some statistical evidence
+that the mean age is higher in the population for those who suffered an adverse event than
+those who did not.
+      b.
+
+
+Age                             Numerical       Continuous
+Sex                             Categorical     Binary
+Respiratory rate                Numerical       Continuous
+Heart rate                      Numerical       Continuous
+Temperature                     Numerical       Continuous
+Systolic blood pressure         Numerical       Continuous
+Oxygen saturation             Numerical       Continuous
+AVPU                          Categorical     Ordinal
+                                              This variable measures level of consciousness in
+                                              four categories ranging from most alert to least
+                                              alert
+
+In order to identify variable types from a table like this, you need to look for clues in the
+information presented.
+           •   If you see mean (SD) or median (IQR) then you are dealing with numerical data
+           •   If you see frequency (%) then you are working with categorical data
+Note also that a mean and standard deviation were reported for all numerical variables apart
+from oxygen saturation where a median and IQR were reported. This provides some
+indication of the shapes of the distributions. In other words, we can deduce that they are all
+roughly symmetric apart from the distribution for oxygen saturation which is skewed.
+
+
+   c. From the information in the table, men appear to be more likely to suffer an adverse
+       event than women: 47/76 (61.8%) of the adverse event group were male. The mean
+       age of the patients is also higher in the adverse event group compared to those who
+       did not suffer an adverse event (66.3 years versus 54.7 years respectively). Perhaps
+       not surprisingly, respiratory rate (breaths per minute) and heart rate (beats per
+       minute) were both higher, on average, for those patients who suffered an adverse
+       event compared to those who did not. However, there does not appear to be a
+       difference in the median oxygen saturation between the groups (96 versus 98), or
+       mean temperature (36.5°C versus 36.7°C). Only 65.8% (50/76) of the patients who
+       suffered an adverse event were placed into the ‘Alert’ AVPU category compared to
+       95.8% (2855/2981) of those who did not suffer an adverse event.
+
+
+Solution Q5:
+Before tackling each part of this question, we need to establish a statistical framework for the
+problem. Define the random variable: X = time spent studying. We know that 𝑋 ~ 𝑁(𝜇, 82 ).
+A random sample of 4 students was taken, so n = 4. Since the population distribution is
+Normal and we know the population standard deviation, the sampling distribution of the
+mean is also Normal. Recall that the sampling distribution of the mean is centred on the
+                                                       𝜎
+population mean value, μ, and has standard deviation        which is known as the standard
+                                                       √𝑛
+error of the mean (SEM). It follows that
+                                  𝜎2        82
+                      𝑋̅~𝑁 (𝜇, ) 𝑜𝑟 𝑋̅~𝑁 (𝜇, ) 𝑜𝑟 𝑋̅~𝑁(𝜇, 16)
+                                  𝑛         4
+
+
+   a. We want to find P(X-μ >2) which is the same as finding P(X> 2+μ). Since 2 + μ is just
+      a number, this is a Normal distribution problem. We must use the fact that X~N(μ,16):
+                                            (2 + 𝜇) − 𝜇
+                                       𝑧=               = 0.5
+                                                √16
+From Normal distribution tables, P(Z > 0.5) = 1 – P(Z ≤ 0.5) = 1 – 0.6915 = 0.3085. As such,
+there is a 30.85% chance that the sample mean will exceed the population mean by more
+than 2 hours if estimated using a random sample of size 4 from the given population.
+
+   b. Either the sample mean could be more than 4 hours above the population
+      mean or more than 4 hours below the population mean.
+We want to find: P(X-μ<-4) and P(X-μ>4). We can then add these two probabilities together
+to obtain the required probability. Since the Normal distribution curve is symmetric, we can
+simply obtain one of these probabilities and multiply the answer by 2. Let’s choose the
+easiest route and go with the positive option.
+                                                             (𝜇 + 4) − 𝜇
+                  𝑃(𝑋̅ − 𝜇 > 4) = 𝑃(𝑋̅ > 𝜇 + 4) 𝑡ℎ𝑒𝑛 𝑧 =                 =1
+                                                                 √16
+From Normal distribution tables, P(Z > 1) = 1 – P(Z < 1) = 1 – 0.8413 = 0.1587. The required
+probability is therefore 2 × 0.1587 = 0.3174.
+   c. Let’s recalculate the first probability from above:
+                                     𝜎2               82
+                           𝑋̅~𝑁 (𝜇, ) 𝑜𝑟 𝑋̅~𝑁 (𝜇, ) 𝑜𝑟 𝑋̅~𝑁(𝜇, 6.4);
+                                      𝑛               10
+             (2 + 𝜇) − 𝜇         2
+        𝑧=                =           = 0.7906; 1 − 𝑃(𝑍 ≤ 0.7906) = 1 − 0.7852 = 0.2148
+                 √6.4         2.5298
+       The probability is lower. Intuitively, because we have more information (sample size is
+       bigger), it is unlikely that the mean will deviate much from the true mean. Same would
+       be true for the second probability.
+

@@ -1,0 +1,164 @@
+                          Formulae and Statistical Tables
+Probability
+Given two events A and B:
+    •   If A and B are not mutually exclusive, then P(A  B) = P(A) + P(B) − P(A  B)
+    •   If A and B are mutually exclusive, then P(A  B) = P(A) + P(B)
+    •   If A and B are independent, then P(A  B) = P(A)  P(B)
+                                                                  P(A  B) P(A | B)P(B)
+    •   The probability of event B given event A is: P(B | A) =           =
+                                                                    P(A)      P(A)
+
+
+
+
+Binomial Distribution
+If X ~ Bin(n,p) then for r = 0, 1, 2, ....
+                           n!        r
+        P( X = r ) =                p (1 − p) n −r
+                       r!(n − r ) ! 
+
+
+
+Poisson Distribution
+If X ~ Pois(λ) then for k = 0, 1, 2, ....
+                𝑒 −𝜆 𝜆𝑘
+        𝑃 𝑋=𝑘 =
+                   𝑘!
+
+
+Hypothesis testing
+One sample t test
+The test statistic for a one sample t test is:
+                  𝑥̅ − 𝜇0
+           𝑡=        𝑠
+                      𝑛
+
+Where 𝑥̅ is the sample mean for a sample of size n and s is the sample standard
+deviation. The quantity 𝜇0 is the hypothesised population mean.
+
+
+                                                                            (Continued…/)
+
+
+
+
+                                                                               Page 1 of 6
+Two sample t test
+The test statistic for a two sample t test is:
+                  𝑥̅1 − 𝑥̅2
+          𝑡=
+                𝑆𝐸(𝑥̅1 − 𝑥̅2 )
+
+Where:
+
+                             1  1
+          𝑆𝐸(𝑥̅1 − 𝑥̅2 ) = 𝑠√ +
+                             𝑛1 𝑛2
+
+And:
+
+                                       𝑛1 − 1 𝑠12 + 𝑛2 − 1 𝑠22
+                                 𝑠=√
+                                         𝑛1 − 1 + 𝑛2 − 1
+
+
+In these equations we are working with two samples of data with sample sizes 𝑛1
+and 𝑛2 respectively. The first sample has mean 𝑥̅1 and standard deviation 𝑠1 . The
+second sample has mean 𝑥̅2 and standard deviation 𝑠2 .
+
+
+
+
+Paired t test
+The test statistic for a paired t test is:
+                 𝑑̅
+         𝑡=𝑠
+               𝑑
+                    𝑛
+
+In this case we have two matched samples of data (e.g. before and after scores for a
+group of people). The sample size is n, 𝑑̅ is the mean of the differences between the
+values in the two samples of data and 𝑠𝑑 is the standard deviation of the differences.
+
+
+
+
+                                                                         (Continued…/)
+
+
+
+                                                                            Page 2 of 6
+z test to compare two proportions (without continuity correction)
+The test statistic for a z test to compare two proportions is:
+                 𝑝1 − 𝑝2
+         𝑧=
+              𝑆𝐸(𝑝1 − 𝑝2 )
+
+Where:
+
+                                       1   1
+         𝑆𝐸(𝑝1 − 𝑝2 ) = √𝑝(1 − 𝑝)        +
+                                       𝑛1 𝑛2
+
+And:
+               𝑛1 𝑝1 + 𝑛2 𝑝2
+         𝑝=
+                 𝑛1 + 𝑛2
+
+In this case we have two samples of data with sample sizes 𝑛1 and 𝑛2 respectively.
+The sample proportion for the first sample is 𝑝1 and the sample proportion for the
+second sample is 𝑝2 .
+
+
+
+
+Chi square test for independence
+The test statistic for the chi square test for independence is:
+
+          2
+                   (𝑂 − 𝐸)2
+         𝑋 =
+                      𝐸
+Where O are observed frequencies and E are expected frequencies.
+
+
+
+
+                                                                       (Continued…/)
+
+
+
+
+                                                                          Page 3 of 6
+Student’s t Distribution
+
+
+
+
+                           (Continued…/)
+
+
+
+                              Page 4 of 6
+Chi-Square Distribution
+
+
+
+
+                          (Continued…/)
+
+
+
+                             Page 5 of 6
+Normal Distribution
+
+
+
+
+              END OF FORMULAE AND STATISTICAL TABLES
+
+
+
+
+                                                       Page 6 of 6
+

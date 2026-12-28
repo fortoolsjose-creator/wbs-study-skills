@@ -1,0 +1,237 @@
+IB149 Introduction to Statistics
+
+Seminar 2 Visualisation
+Q1 State whether each of the following variables is categorical or
+numerical.
+If categorical, give the level of measurement.
+If numerical, is it discrete or continuous?
+
+
+         • Number of email messages sent daily by a publishing rep
+
+         • Actual cost of a student’s textbooks for a given term
+
+         • Your monthly mobile phone bill
+
+         • University department ranks (professor, associate
+           professor, assistant professor, instructor)
+   Q2 Employees were asked to indicate their level of
+  satisfaction with their current job. Responses from a
+      random sample of employees are as follows:
+
+         Very satisfied                   30
+         Moderately satisfied             54
+         No opinion                        6
+         Moderately dissatisfied          22
+         Very dissatisfied                 7
+• Modify this table to also show relative frequency and
+  percentage for the five groups
+
+• Using your knowledge about how to ‘present information
+  well’, improve the appearance of this table ready for
+  presentation
+   Table 1: Employee satisfaction levels in relation to their
+   medical insurance (n = 119)
+
+
+
+                                         Relative        Percent
+ Satisfaction level    Frequency
+                                       frequency           (%)
+Very satisfied             30             0.252           25.2
+Moderately satisfied       54             0.454           45.4
+No opinion                  6             0.050            5.0
+Moderately
+                           22             0.185            18.5
+dissatisfied
+Very dissatisfied           7             0.059            5.9
+Total                      119              1              100
+• Draw a bar chart to represent this data (note: you can do this by
+   hand, using Excel or any statistical package of your choice)
+
+
+
+
+   Figure 1: Level of employee satisfaction with their current job (n = 119)
+Q3 What percent of undergraduate alumni made a donation to
+their university? The Institutional Research Office at one
+university reported the following percentages for the period from
+2001 to 2005. Draw a time series plot of the data (by hand, using
+Excel, or a statistical package of your choice). What action could
+the school take?
+
+
+
+                   Year                      Percent
+                   2001                       26.72
+                   2002                       27.48
+                   2003                       24.89
+                   2004                       25.83
+                   2005                       30.22
+
+ (Taken from: Newbold et al, ‘Statistics for Business and Economics’, 6th ed)
+Figure 2: Time series plot of percentage of alumni donating
+to their university by year
+Q4 Take a look at the pie chart below. Imagine that you attend a
+meeting in the Business School and this chart is presented to you in a
+report. What do you think to it? Critically appraise this figure making a
+list of things you would improve and things that you think are done
+well.
+Q5 Exploring histograms
+The table in the next slide shows the 200 respiratory rates (breaths per
+minute). Follow the instructions on the next three pages to sketch histograms
+showing the frequency distribution for this variable.
+Table 1: Respiratory rates for 200 injured people
+(measured in breaths per minute)
+          4   14   16   18   20   20   22   24   26   30
+          8   14   16   18   20   20   22   24   26   30
+          8   14   16   18   20   20   22   24   26   30
+          8   14   16   18   20   20   22   24   26   31
+          9   15   16   18   20   20   22   24   26   32
+         10   15   16   18   20   20   22   24   27   32
+         10   16   16   18   20   20   22   24   27   32
+         12   16   16   18   20   20   22   24   27   32
+         12   16   16   18   20   20   22   24   28   34
+         12   16   17   18   20   20   22   24   28   34
+         12   16   17   18   20   20   22   24   28   34
+         12   16   17   18   20   20   24   24   28   35
+         12   16   17   18   20   20   24   24   28   35
+         12   16   18   18   20   22   24   24   28   36
+         14   16   18   19   20   22   24   25   28   40
+         14   16   18   20   20   22   24   25   28   40
+         14   16   18   20   20   22   24   25   28   40
+         14   16   18   20   20   22   24   25   30   40
+         14   16   18   20   20   22   24   26   30   40
+         14   16   18   20   20   22   24   26   30   45
+Step 1
+         Respiratory rate group
+
+          (breaths per minute)    Frequency
+                 0–4                  1
+                 5–9                 4
+                10 – 14              19
+                15 – 19              51
+                20 – 24              79
+                25 – 29              23
+                30 – 34              14
+                35 – 39              3
+                40 – 44              5
+                45 – 49              1
+Step 2
+
+Respiratory
+rate group
+
+(breaths per
+  minute)      Frequency
+
+ 0–4              1
+ 5–9              4
+10 – 14          19
+15 – 19          51
+20 – 24          79
+25 – 29          23
+30 – 34          14
+35 – 39           3
+40 – 44           5
+45 – 49           1
+Step 3
+We’re now going to see what happens if we choose groups of different widths,
+or unequal intervals. Using the information in Table 1, fill in the missing values
+in the table below. As before, frequency is just the number of observations in
+each group. Frequency density represents the ‘frequency per unit respiratory
+rate’ and is calculated as the frequency divided by the width of the interval.
+
+  Respiratory rate
+       group
+    (breaths per
+      minute)      Width          Frequency          Frequency density
+        −                                   = 
+        −                                     =    
+        −                                     =    
+        −                                     =    
+        −                                     =    
+        −                                   =    
+  Step 5
+
+Respirator
+  y rate
+  group
+             Frequency
+(breaths
+   per
+minute)
+
+  0 – 10        7
+ 11 – 17        46
+ 18 – 20        60
+ 21 – 24        41
+ 25 – 28        23
+ 29 – 45        23
+Step 5
+    Respirator
+      y rate
+      group
+                  Frequency
+     (breaths
+        per
+     minute)
+
+         0 – 10      7
+     11 – 17         46
+     18 – 20         60
+     21 – 24         41
+     25 – 28         23
+     29 – 45         23
+               Step 4
+
+               Respiratory
+               rate group
+               (breaths   Frequency
+               per minute) density
+               0 – 10             0.64
+               11 – 17            6.57
+               18 – 20            20.00
+               21 – 24            10.25
+               25 – 28            5.75
+               29 – 45            1.35
+
+Area = width *Frequency density
+     = width*Frequency/width
+     =Frequency
+Step 6
+Q6
+
+
+
+
+     31/295=11%   /60=52%    29/136=21% /60=48%   60/431=14%
+
+      89%         /371=71%      79%       29%       86%
+
+                  /431=68%                32%
+1. Should I use row or column percentages?
+
+
+2. Is there a difference in the time taken to complete the test
+between the two groups? Yes or no?
+
+
+3. What is the justification for your opinion above?
+
+
+4. What is your conclusion?
+Learning point
+      • When answering a question like this, break it down into steps.
+      • If you are asked to state an opinion, make sure you state one.
+      • Summarising statistical information in words is an important skill and
+        one that people have tended to perform badly on in past exams,
+        so practice.
+      • Start by making bullet points to summarise the main information and
+        then join these together into coherent sentences.
+
+
+       In summary, you need to decide on the most appropriate
+       percentages to report, form an opinion, justify the opinion
+       and summarise your conclusion.
+

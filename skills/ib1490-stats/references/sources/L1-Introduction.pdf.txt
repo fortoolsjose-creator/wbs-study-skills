@@ -1,0 +1,330 @@
+IB149 Introduction to Statistics
+
+Lecture 1: Introduction
+
+Dr Wenjuan Zhang
+          Module basic structure
+•   Pre-recorded videos on my.wbs from weeks 2 to 9
+    - available to view under “Directed Learning”
+
+•   Live Lectures: Week 1 – 10 Thursday 2 - 3pm
+
+•   A weekly seminar with a tutor starting in week 2
+
+•   Individual assignment (10%)
+
+•   Participation (10%)
+
+•   2-hour open book exam (80%)
+Directed Learning (Pre-recorded video
+              lectures)
+  • Each week you need to watch several videos that
+    cover a specific topic
+
+  • All the videos are available on my.wbs.
+
+  • Online quiz questions after watching the videos
+    (participation 10%)
+                   Live lectures
+• Recap the key points from the pre-recorded video
+  lectures
+
+• Provide more examples
+
+• Focus on the applications of learned knowledge
+
+• Go through past exam questions
+
+• Opportunities to interact with the lecturer and
+  classmates
+                      Seminars
+• You will attend a 50-minute seminar with an
+  allocated tutor each week of the term starting week 2
+• You need to solve a set of exercises each week
+  (available on my.wbs)
+• You should try to solve the questions before
+  attending the seminar.
+• During the seminar, you should actively participate in
+  the discussion.
+• The seminar solutions will be made available on
+  my.wbs at the end of each week.
+The teaching team
+                         Assessment
+• Individual assignment(10%)
+    ➢ Keep an eye on my.wbs for further details…
+
+
+• Participation (10%)
+    ➢   Online quiz questions after watching the videos
+    ➢   Remember to enter your student ID number
+    ➢   Will be marked automatically
+    ➢   You have two chances for each quiz (best score counts)
+
+• 2-hour exam (80%). This will test:
+    ➢ Basic statistics knowledge
+    ➢ Application of statistical techniques to data
+    ➢ Ability to understand and interpret statistical results and information
+Class test results by engagement
+Questions?
+Why care about learning statistics?
+                                    News
+
+       Consume
+       Statistics
+
+
+
+
+                                     Advertisement
+
+
+                    Social Media
+                                   Academic Papers
+Why care about learning statistics?
+
+      Produce                Advertisement
+      Statistics
+                                        Financial
+                                        Reports
+
+
+
+                                       Accounting
+                                       Information
+                         What is statistics?
+              Using data to find answers and evidence
+
+  Is bacon really killing me?          Is this a good salary?
+   What is the probability to           How does it compare to
+   get cancer if I eat bacon            the average salary in the
+   every day?                           UK?
+Which marketing strategy is more      Is the flipped classroom more
+effective at promoting a new smart    engaging than the traditional
+phone?                                classroom?
+  How much profit does                Is the students’ average satisfaction
+  different marketing                 score higher for the flipped classroom
+  strategy bring?                     compared with the traditional
+                                      classroom?
+  Understanding statistics is key to
+            Making your life better
+  (making correct decisions about what to buy,
+            where to live and work)
+
+            Not making your life worse
+  (not be a victim of information manipulation)
+
+           Making life of others better
+(making decisions that save lives and bring justice)
+What can we learn from statistics?
+
+
+
+            Can we catch a serial killer?
+
+We suspect that a doctor is signing too many death certificates
+
+       Can we provide any evidence that he is a killer?
+Is the number of death certificates higher than given out by other GPs?
+
+
+
+
+                                                      Hm…
+Should we take our findings to the police?
+
+  1. Yes! This is very suspicious!
+
+  2. No! We need to get more evidence. Just because the
+     patterns of this doctor differ, it doesn’t mean that he is a
+     killer. There might be other reasons.
+Statistics deals with uncertainty not facts
+
+
+  It can provide evidence and suggest a
+conclusion with some level of confidence
+    Going back to our suspect
+
+
+Is there other evidence we can collect to
+ increase the level of confidence of our
+                suspicion?
+Does the time of death differ?
+
+
+
+
+                        Hm….
+Probably, it is time to take this to the
+                police…
+     Harold Shipman: The Good Doctor
+• The data I showed is real data detailing death certificates
+  signed by a doctor called Harold Shipman
+
+• Between 1975 and 1998, he administered a lethal dose of
+  opiates to at least 215 people
+
+• He was caught because the daughter of his last victim
+  sounded the alarm when a new will appeared giving everything
+  to the doctor
+Can statistics give us an insight into the
+                  killer?
+Could statistics have helped us catch the killer
+                    earlier?
+
+
+
+              How many MORE certificates
+              each year?
+Could statistics have helped us catch the killer
+                    earlier?
+Could statistics have helped us catch the killer
+                    earlier?
+
+
+
+
+               Can we tell if this number is TOO
+               HIGH?
+Could statistics have helped us catch the killer
+                    earlier?
+
+
+
+           We could have caught him in 1984!
+
+
+
+
+                       Statistic that tells us that the excess is too high
+How do we go about using statistics to
+        answer questions?
+                                          PPDAC
+                                                Problem
+                                                  What is the
+                                               question we are
+                                              trying to answer?
+             Conclusion                                                         Plan
+Interpretation of                                                                      What information
+      data                                                                              do we need to
+  Conclusions                                                                            answer the
+Communication                                                                             question?
+
+                                                                                         How can we
+                            Analysis                                Data                 measure it?
+
+
+                             Construct                             Collection
+                           tables/figures                         Management
+                          Look for patterns                        Cleaning
+                              Generate
+                             hypothesis
+             PPDAC: danger at every step
+As a consumer of statistics:
+
+Question whether the producer made any errors or consciously manipulated the data
+at any step.
+
+               You will not be fooled!
+
+
+As a producer of statistics:
+
+Make sure that you didn’t make any errors or consciously manipulated the data at any
+step.
+
+               You will put a solid, unquestionable case forward
+                   This course
+                        Problem
+
+
+
+Conclusion                               Plan
+
+
+
+
+             Analysis             Data
+                      Types of statistics
+• Descriptive Statistics describe the data
+
+   • Where the middle of the data is
+
+   • How spread out is the data                             EASY
+
+   • What is the shape of the data
+
+• Inferential Statistics allow us to make conclusions about things we
+  don’t know directly, test an idea
+
+   • How likely it is that two data set are the same
+
+   • Does A correlate with B?
+                                                            HARDER
+   • Does A cause B?
+                   This course
+                        Problem
+
+
+
+Conclusion                                   Plan
+
+
+
+
+             Analysis              Data
+
+                                  Sampling
+                           This course
+                                Problem
+
+
+
+        Conclusion                               Plan
+  A lot of
+ exercises
+ask you to
+ provide a
+conclusion           Analysis             Data
+                   This course           We won’t talk at length
+                                          about these but you
+                        Problem           always should keep
+                                             then in mind
+
+
+Conclusion                                Plan
+
+
+
+
+             Analysis             Data
+                           Remember
+1.   Watch the videos on my.wbs each week
+2.   Do the quiz questions after watching the videos each week
+3.   Solve the exercises before the seminar
+4.   Participate in the seminar discussion
+5.   Read the module information on my.wbs
+6.   Check my.wbs regularly
+
+                 DON’T LEAVE IT UNTIL THE END!
+         YOU WILL HAVE PROBLEMS PASSING THIS COURSE
+                  If you are lost
+• Watch the videos again on my.wbs
+
+• Check the forums on my.wbs regularly
+
+• Talk to your peers
+
+• Talk to your tutor
+
+• Talk to me
+                      Extra supports
+•   Skills training with additional workshops:
+     ➢ Careers, inter-cultural understanding, academic writing, well-
+          being
+•   Resources on my.wbs under “Skills”
+     ➢ Maths Booster, Stats Booster
+•   Excel
+     ➢ Training videos available on Microsoft support
+     Excel video training (microsoft.com)
+Enjoy the module!
+

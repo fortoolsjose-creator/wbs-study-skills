@@ -1,0 +1,62 @@
+                                     Exercises (Week 9)
+
+Q1: (Adapted from ‘Practical Business Statistics’ by Siegel)
+Your firm is considering expansion to a nearby city. A survey of employees in that city, asked
+to respond to the question “Will business conditions in this area get better, stay the same or
+get worse?” produced the data shown below:
+                                        Employee classification
+         Response                 Managers              Other employees                 Total
+           Better                   23 ( %)                    185( %)
+           Same                     37( %)                   336( %)
+           Worse                     11( %)                    161( %)
+          Not sure                  15( %)                     87( %)
+           Total                     ( %)
+
+
+         a) Fill in the missing totals and percentages in the table
+         b) Undertake a chi-squared test of independence to formally investigate whether the
+            response appears to be independent of employee classification. Interpret your
+            result. Conduct your test at the 5% level of significance.
+Q2:
+Prior to launching a new brand of breakfast cereal, a food manufacturing company
+undertakes some market research to investigate attitudes towards the new product. The
+company asks a random sample of 100 adults (aged 18 years and over) to taste the new
+product and to respond to the question, “Do you like this breakfast cereal?”
+
+
+After carrying out the study, the market research report includes the following statement:
+“40/57 women said that they like the new breakfast cereal compared to 21/43 men”.
+      a) Calculate the sample proportions of women and men who stated that they like the new
+         breakfast cereal. Show your calculations and round your answers to two decimal
+         places.
+The company wants to undertake a formal hypothesis test to investigate whether there is a
+difference in the proportion of women and men in the population who like the new cereal.
+      b) Carry out a z-test to compare the proportion of women and men who like the new
+         breakfast cereal. Show all steps of your calculations and clearly interpret the result.
+         Conduct your test at the 5% level of significance and do not include a continuity
+         correction. You may make use of the following information in your calculations:
+The best estimate of the population proportion of men and women who like the new
+breakfast cereal is:
+                                              40 + 21
+                                       𝑝̂ =           = 0.61
+                                              57 + 43
+
+
+Q3:
+The following is an extract of a table from a publication which details results of a study looking
+at inequalities in cancer screening uptake in England between South Asian and non-Asian
+women. You can find this in the accompanying Excel file:
+
+
+
+
+      a) Carry out a chi-squared test in Excel to compare the proportion of South Asian and
+         non-Asian women who undertook ‘at least one of breast or bowel cancer screening’
+         between the years 2000 and 2002.
+      b) Carry out a z-test in Excel to compare the proportion of South Asian and non-Asian
+         women who undertook ‘at least one of breast or bowel cancer screening’ between the
+         years 2000 and 2002. (Verify that you obtain the same result as obtained in part a).
+
+
+                                       END OF QUESTIONS
+

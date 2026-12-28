@@ -1,0 +1,256 @@
+IB149 Introduction to Statistics
+IB149 Introduction to Statistics
+ Lecture 2:
+ Visualising
+Seminar   1 –data
+             Excel–Exercise
+                    part 1
+
+Dr Wenjuan Zhang
+                          Tasks each week
+•   Watch Pre-recorded videos on my.wbs from weeks 2 to 9
+    - available to view under “Directed Learning”
+    - before attending the live lecture on Thursday that week
+
+•   Online quiz questions after watching the videos (Participation - 10% )
+
+• Live Lectures in R0.21: Week 1 – 10 Thursday 2-3pm
+
+•   A weekly seminar with a tutor starting in week 2, you should try to solve
+    the questions before attending the seminar.
+                      Seminars
+• You will attend a 50-minute seminar with an
+  allocated tutor each week of the term starting week 2
+• You need to solve a set of exercises each
+  week(available on my.wbs)
+• You should try to solve the questions before
+  attending the seminar.
+• During the seminar, you should actively participate in
+  the discussion.
+• The seminar solutions will be made available on
+  my.wbs at the end of each week.
+                         Assessment
+• Individual assignment(10%)
+    ➢ Keep an eye on my.wbs for further details…
+
+
+• Participation (10%) - by Friday 13th Nov. and Friday 11th Dec.
+    ➢   Online quiz questions after watching the videos
+    ➢   Remember to enter your student ID number
+    ➢   Will be marked automatically
+    ➢   You have two chances for each quiz (best score counts)
+
+• 2-hour exam (80%). This will test:
+    ➢ Basic statistics knowledge
+    ➢ Application of statistical techniques to data
+    ➢ Ability to understand and interpret statistical results and information
+                         Remember
+1. Watch the videos on my.wbs each week before attending the live
+   lecture on Thursday
+2. Do the quiz questions after watching the videos each week
+   (Participation 10%)
+3. Solve the exercises before the seminar
+4. Participate in the seminar discussion
+5. Read the module information on my.wbs
+6. Check my.wbs regularly
+
+               DON’T LEAVE IT UNTIL THE END!
+       YOU WILL HAVE PROBLEMS PASSING THIS COURSE
+                  If you are lost
+• Watch the videos again on my.wbs
+
+• Check the forums on my.wbs regularly
+
+• Talk to your peers
+
+• Talk to your tutor
+
+• Talk to the lecturer
+                      Extra supports
+•   Skills training with additional workshops:
+     ➢ Careers, inter-cultural understanding, academic writing, well-
+          being
+•   Resources on my.wbs under “Skills”
+     ➢ Maths Booster, Stats Booster
+•   Excel
+     ➢ Training videos available on Microsoft support
+     Excel video training (microsoft.com)
+Excel exercises
+This data contains the number of sales in four quarters in ten local stores.
+ Store          Q1           Q2           Q3           Q4         Total Average
+            1          108          118          235         55
+            2           98          135          270        105
+            3          104          175          246         89
+            4           90          135          205        120
+            5          120          149          292        132
+            6          102          153          263        123
+            7          104           92          280         90
+            8          109          181          258         64
+            9          108          129          365         81
+           10           97          189          298         58
+ Total
+ Average
+Please carry out these tasks
+
+1. Calculate the total sales per store.
+2. Calculate the average quarterly sales per store.
+3. Calculate the total sales in each quarter across all stores.
+4. Calculate the average sales per quarter across all stores.
+5. Count the number of stores with more than 100 sales in quarter 1.
+6. Count the number of stores with less than 100 sales in quarter 2.
+7. Count the number of stores with more than 250 but less than 280 sales in quarter 3.
+Plot a histogram of the sales in Q1.
+Plot a line chart to show the sales of each store across the four quarters
+
+                              Sales of each store across the four quarters
+             400
+
+
+             350
+
+
+             300
+
+
+             250
+
+
+             200
+
+
+             150
+
+
+             100
+
+
+              50
+
+
+               0
+                       Q1                 Q2                      Q3               Q4
+
+                                Series1   Series2   Series3   Series4   Series5
+                                Series6   Series7   Series8   Series9   Series10
+Plot a line chart to show the sales of each quarter across all stores.
+                                    Sales for each quarter across all stores
+              400
+
+
+
+              350
+
+
+
+              300
+
+
+
+              250
+
+
+
+              200
+
+
+
+              150
+
+
+
+              100
+
+
+
+               50
+
+
+
+                0
+                    1    2      3          4        5        6          7      8   9   10
+
+                                               Q1       Q2   Q3    Q4
+Plot a bar chart to show the sales of each quarter across all stores.
+                                Multiple bar chart (Grouped bar chart)
+        400
+
+
+        350
+
+
+        300
+
+
+        250
+
+
+        200
+
+
+        150
+
+
+        100
+
+
+         50
+
+
+          0
+              1      2      3        4           5             6    7    8   9   10
+
+                                            Q1       Q2   Q3   Q4
+Plot a bar chart to show the sales of each quarter across all stores.
+                                 Component bar chart (Stacked bar chart)
+          800
+
+
+
+          700
+
+
+
+          600
+
+
+
+          500
+
+
+
+          400
+
+
+
+          300
+
+
+
+          200
+
+
+
+          100
+
+
+
+            0
+                1      2     3          4          5             6    7    8   9   10
+
+                                              Q1       Q2   Q3   Q4
+Plot a pie chart to show the average sales for each quarter.
+
+                            Pie chart of the average sales for each quarter; n=612
+
+
+
+
+                                                Q1   Q2   Q3   Q4
+Plot a pie chart to show the total sales for each store.
+                          Pie chart of the total sales for each store; n=6123
+
+
+
+
+                                     1   2   3   4   5   6   7   8   9   10
+

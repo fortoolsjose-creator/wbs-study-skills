@@ -1,0 +1,441 @@
+WBS Undergraduate Update – Week 5 w/c 2 Nov
+•   ORGANISATION & MANAGEMENT: attendance is only recorded
+    when you scan your card on the attendance scanner inside the room.
+    Scanning your card at the door access readers outside the room does
+    not register your attendance.
+
+•   STUDENT VOICE: your SSLC course reps have now been elected! Find their
+    contact details in the A-Z under SSLC, and provide student voice feedback before
+    their first meeting on Wed 4 Nov.
+•   ACADEMIC SUPPORT: fulfiling your academic potential is important to us,
+    engage with academic writing support:
+     o    Spotlight Event drop-by for a chat with our Academic Writing Team, UG Learning
+          Space 1-3pm, Wed 4 Nov.
+     o    Book a 1:1 appointment with one of our experienced final-year Student Academic
+          Writing Mentors. Complete the booking request form – it's first come, first served.
+          Only open to WBS students (including exchange).
+•   OPPORTUNITY: Mapletree Marketing Challenge - interested in securing an
+    internship opportunity with a global organisation? Join us for the launch event, Mon
+    2 Nov 12-1pm (3.006), to find out if you have what it takes to win!
+•   OPPORTUNITY: undertaking a project, competition or event that enhances your
+    skills and/or benefits WBS or the wider community? Apply for up to £800 from the
+    Associate Dean’s Fund! Applications close on Sun 29 Nov 8pm (UK time). For more
+    info, check the A-Z under ‘Associate Dean’s Fund’.
+Undergraduate Programme Team 2026/27                                                            my.wbs.ac.uk
+                               Remember
+• Watch the videos under Directed Learning on my.wbs each week
+• Do the quiz questions after watching the videos each week (Participation 10%:
+  complete the first five weeks' tasks by Friday 13th Nov. and complete all tasks by Friday
+  11th Dec.)
+• Solve the seminar exercises before the seminar in the following week
+• Materials are getting harder, it is important that you keep up with the pace
+• This is the time to catch up if you are behind, there is just over one week until the first
+  participation monitoring point.
+• Individual assignment was released last week, which is due on Monday 23rd Nov.
+• You can ask any questions about the module content, assessment and the module
+  administration in the Module Forum on my.wbs.
+• The module leader will be available to answer any questions you may have after the
+  live lecture on Thursday.
+
+
+ The participation (10%) and the individual assignment (10%) are easier marks to get,
+                              so MAKE SURE YOU GET IT.
+IB149 Introduction to Statistics
+IB149 Introduction to Statistics
+Lecture 2:
+Visualising
+Lecture 5 data – part 1
+
+Dr
+Dr Wenjuan Zhang
+   Wenjuan Zhang
+                  So far you should have…
+• Got into the habit of checking my.wbs regularly….
+• Watched the following videos:
+   Week 4:
+   •  Normal distribution
+   •  Z tables
+   •  Binomial distribution
+   •  Poisson distribution
+
+   Week 5:
+   •  Why do we take samples
+   •  Sampling distributions
+   •  Central Limit Theorem
+                  So far you should have…
+• Got into the habit of checking my.wbs regularly….
+• Watched the following videos:
+                                                Materials getting harder
+   Week 4:
+   •  Normal distribution
+   •  Z tables
+                                                It is important that you keep up
+   •  Binomial distribution
+                                                with the pace
+   •  Poisson distribution
+                                                This is the time to catch up if you
+   Week 5:
+                                                are behind
+   •  Why do we take samples
+   •  Sampling distributions                    One week until the first monitoring
+   •  Central Limit Theorem                     point for participation
+
+                                                Ask questions about the module in
+                                                the Module Forum on my.wbs
+       You should have learnt…
+1. A probability distribution tells us the probability of
+   occurrence for each value of a given random variable
+
+2. If we have a continuous random variable, then we
+   have a continuous distribution
+
+3. If we have a discrete random variable, then we have
+   a discrete distribution
+                 Our three distributions
+• Normal distribution
+This distribution (also known as “bell curve”) is a symmetric
+distribution (mean=median=mode). Things like height, weight,
+and blood pressure follow this distribution.
+
+• Binomial distribution
+The distribution of the number of successes (r) in a sequence of
+n independent experiments (or ‘trials’) when the probability of
+success in each experiment is p.
+
+• Poisson distribution
+The distribution of the number of discrete events (k) occurring
+over an interval of time (or space) given the average number of
+times the event occurs (λ).
+E.g. number of guests in a restaurant/hotel per day, mail arriving
+to the post office per week, firing of neurons per second.
+A family friend just had a baby weighing 2.91kg.
+
+ They were told that the baby is underweight.
+
+      Should they be really concerned?
+
+             How can we access
+ whether a single observation is extraordinary?
+      Normal Distribution
+A family friend just had a baby weighing 2.91kg.
+
+ They were told that the baby is underweight.
+
+      Should they be really concerned?
+
+            How can we access
+whether a single observation is extraordinary?
+
+
+    We can turn to the Normal Distribution!
+We will plot a histogram for over a million of
+              Full-term births to
+        Non-Hispanic white women
+             In the USA for 2013
+
+
+
+
+  CDC data are for 1,096,277 full-term births to non-hispanic whte women in the United States for 2013. The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+CDC data are for 1,096,277 full-term births to non-hispanic whte women in the United States for 2013. The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+CDC data are for 1,096,277 full-term births to non-hispanic whte women in the United States for 2013. The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+This is 2.91 kg
+
+
+
+
+   CDC data are for 1,096,277 full-term births to non-hispanic whte women in the United States for 2013. The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+This is 2.91 kg
+
+
+                                                                                                    We will compare it
+How can we                                                                                          to the mean using
+assess whether                                                                                      its z-score or
+this weight is                                                                                      how many SD away
+unusual?                                                                                            from the mean it is
+
+
+
+
+   CDC data are for 1,096,277 full-term births to non-hispanic whte women in the United States for 2013. The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+This is 2.91 kg
+
+More than 1SD away
+from the mean
+
+We now can calculate
+the probability
+corresponding to this
+observation
+
+
+
+
+   CDC data are for 1,096,277 full-term births to non-hispanic whte women in the United States for 2013. The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+                                                 Probability
+                                                 for weight to
+Probability for                                  be below
+the weight to be                                 2.91 kg is
+below 2.5 kg is                                  11%
+1.7%
+
+
+
+  CDC data are for 1,096,277 full-term births to non-hispanic whte women in the United States for 2013. The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+the parent should
+be concerned and
+monitor the weight
+
+
+
+
+  CDC data are for 1,096,277 full-term births to non-hispanic whte women in the United States for 2013. The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+Let’s consider the following case:
+  A primary school in Coventry wants to know how much
+  teaching resources they need to put into remote learning for
+  those students need to self isolate given the COVID situation?
+
+  • Number of students: 170
+  • Risk of getting COVID: ?
+  • UK population: 66,000,000
+  • UK daily new cases: 50,000
+
+  What distribution might help them answer this question?
+Discrete distributions
+  • Binomial distribution
+  The distribution of the number of successes (r) in a
+  sequence of n independent experiments (or ‘trials’) when the
+  probability of success in each experiment is p.
+
+  • Poisson distribution
+  The distribution of the number of discrete events (k)
+  occurring over an interval of time (or space) given the
+  average number of times the event occurs (λ).
+Binomial distribution
+  The distribution of the number of successes (r) in a
+  sequence of n independent experiments (or ‘trials’) when the
+  probability of success in each experiment is p.
+
+  • We assume here that each student has the same chance of
+    getting COVID
+  • n=170
+  • p=50,000/66,000,000=0.000758
+                                       n!       r
+                    P( X = r ) =               p (1 − p ) n − r
+                                   r!(n − r )! 
+When the UK daily new cases is 50,000
+                        The probability of new COVID cases from students
+                                             each day
+                   1
+
+                  0.9
+
+                  0.8
+
+                  0.7
+    Probability
+
+
+
+
+                  0.6
+
+                  0.5
+
+                  0.4
+
+                  0.3
+
+                  0.2
+
+                  0.1
+
+                   0
+                          0         1           2           3            4   5
+
+                                        No. of new cases from students
+When the UK daily new cases reach
+100,000
+                      The probability of new COVID cases from students each
+                                               day
+                 1
+
+                0.9
+                                       p=0.000758       p=0.001515
+                0.8
+
+                0.7
+  Probability
+
+
+
+
+                0.6
+
+                0.5
+
+                0.4
+
+                0.3
+
+                0.2
+
+                0.1
+
+                 0
+                         0         1                2                3       4   5
+
+                                            No. of new cases from students
+We are interested in the rates of crime in England and Wales
+
+
+      We examined data for three years (1,095 days)
+          between April 2013 and March 2016
+
+
+    There was 1,545 homicide incidents or 1.41 per day.
+
+
+               Over this period there were
+      no seven or more incidents recorded in any day.
+
+                   But is that possible?
+                     Poisson Distribution
+The distribution of the number of discrete events (k) occurring over an interval of
+time (or space) given the average number of times the event occurs (λ).
+    We are interested in the rates of crime in England and Wales
+
+            We examined data for three years (1,095 days)
+                between April 2013 and March 2016
+
+         There was 1,545 homicide incidents or 1.41 per day.
+
+                     Over this period there were
+            no seven or more incidents recorded in any day.
+
+                             But is that possible?
+
+             We can use Poisson distribution to find out!
+Observed rates of homicides
+
+
+
+
+       Data: Office for National Statistics Homicide data, 2017. Adopted from The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+Observed rates of homicides
+
+
+
+
+           Data: Office for National Statistics Homicide data, 2017. Adopted from “Art of Statistics”
+       Observed rates of homicides
+
+
+            Expected rates of homicides
+      (Poisson distribution with mean (λ) 1.41)
+
+                                  −
+             e                              k
+P( X = k ) =
+              k!
+• λ is the mean (or expected) number of homicide
+  incidents per day and λ is also the variance
+• k = 0, 1, 2, …
+• X is the random variable ‘homicide incidents per
+  day’
+
+         Data: Office for National Statistics Homicide data, 2017. Adopted from The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+              Observed rates of homicides
+
+
+
+
+                  Expected rates of homicides
+             (Poisson distribution with mean 1.41)
+
+
+
+
+Data: Office for National Statistics Homicide data, 2017. Adopted from The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+Observed rates of homicides
+
+          Expected rates of homicides
+     (Poisson distribution with mean 1.41)
+
+
+                                                                                                             𝑒 −1.41 1.415
+                                                                                                      P(X=5)=
+                                                                                                                   5!
+                     Probability of 5 incidents
+                                                                                                                  = 0.01134
+                       per day is 0.01134 or
+                     12.42 days of 5 incidents
+                                                                                                      0.01134× 1095𝑑𝑎𝑦𝑠
+                           over 3 years
+                                                                                                      =12.42
+
+
+
+
+         Data: Office for National Statistics Homicide data, 2017. Adopted from The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+Observed rates of homicides
+
+
+
+                 Expected rates of homicides
+            (Poisson distribution with mean 1.41)
+
+
+
+
+                                                  12.4 13
+
+
+
+
+  Data: Office for National Statistics Homicide data, 2017. Adopted from The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+Observed rates of homicides
+         Expected rates of homicides
+    (Poisson distribution with mean 1.41)
+        P(X≥7)=1-
+        [P(X=0)+P(X=1)+P(X=2)+P(X=3)+P(X=4)+P(X=5)+P(X=6)]
+        = 0.00065
+        0.00065 × 1095𝑑𝑎𝑦𝑠=0.71
+        0.000065 × 1542𝑑𝑎𝑦𝑠 = 1
+                                            Probability of 7 or more
+                                          incidents per day is 0.065%
+                                              or 1 day of 7 or more
+                                             incidents in 1542 days
+
+
+
+
+           Data: Office for National Statistics Homicide data, 2017. Adopted from The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+Observed rates of homicides
+
+
+
+                 Expected rates of homicides
+            (Poisson distribution with mean 1.41)
+
+
+                                                                                 Improbable!
+                                                                                    BUT
+                                                                                  Possible!
+
+
+
+
+  Data: Office for National Statistics Homicide data, 2017. Adopted from The Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+                                           Remember
+1. Watch the videos on my.wbs each week before coming to the live lecture
+2. Do the quiz questions after watching the videos each week
+3. Solve the exercises before the seminar in the following week (week 6)
+4. Participate in the seminar discussion
+5. Read the module information on my.wbs
+6. Check my.wbs regularly
+
+
+                                 DON’T LEAVE IT UNTIL THE END!
+                       YOU WILL HAVE PROBLEMS PASSING THIS COURSE
+

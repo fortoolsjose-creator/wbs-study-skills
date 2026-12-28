@@ -1,0 +1,510 @@
+IB149 Introduction to Statistics
+
+Lecture 2:
+Visualising data – part 1
+
+Dr Wenjuan Zhang
+Aims for lecture 2 – part 1
+• Be familiar with the term ‘ variable’
+
+• Identify different data types
+    • Numerical (continuous, discrete)
+    • Categorical (binary, nominal, ordinal)
+
+• Create and interpret tables and graphs to represent categorical data
+  (bar chart, pie chart, Pareto chart)
+Visualising data
+• Why use ‘tables and graphical summaries’?
+  • To start understanding the data
+  • To find unusual observations/measurements, and errors: identify
+    potential outliers
+  • To start to see trends and patterns in the data
+  • To aid decision making
+  • To communicate outcomes in a simple and meaningful manner to
+    clients, customers, boards, directors etc.
+Visualising data
+• Why use ‘tables and graphical summaries’?
+  • To start understanding the data                     EXPLORE
+
+  • To find unusual observations/measurements, and errors: identify
+    potential outliers
+  • To start to see trends and patterns in the data
+  • To aid decision making                              PRESENT
+  • To communicate outcomes in a simple and meaningful manner to
+    clients, customers, boards, directors etc.
+Variable
+• Characteristics we record about a sample (of subjects) are
+  called variables
+   • Values vary from subject to subject
+   • Subject: person, business, etc.
+   • E.g. Income, profit, hours worked, age, no. of defects
+
+• Variables are loosely classified as:
+                          Numerical (quantitative)
+                                    or
+                          Categorical (qualitative)
+Types of data
+                                                    Data type
+                                                (type of variable)
+
+
+
+                     Numerical                                                 Categorical
+                    (quantitative)                                             (qualitative)
+
+
+
+
+          Continuous                 Discrete                 2 categories                      > 2 categories
+
+
+
+
+                                                                 Binary                 Nominal               Ordinal
+
+
+
+      ·    Profit           ·   Family size               ·   Male / female         ·   Job sector
+                                                                                                         ·   Agreement
+      ·    Income           ·   No. daily phone calls     ·   Alive / dead          ·   Marital status
+                                                                                                             (5-point scale)
+      ·    Cost             ·   No. visitors              ·   Success / fail        ·   Type of
+                                                                                                         ·   Productivity
+      ·    Length           ·   No. machine failures      ·   Yes / no                  residence
+                                                                                                             (low, med, high)
+      ·    Temperature      ·   Heart beats per min       ·   Profit / loss         ·   Ethnicity
+Identifying data types
+• It is important to identify the type of data you have in order to
+  correctly…
+
+• Present the data
+
+• Summarise the data
+
+• Analyse the data
+Identifying data types
+• It is important to identify the type of data you have in order to
+  correctly…
+
+• Present the data                        In this session, we
+                                          will focus on visual
+• Summarise the data                          methods for
+                                           summarising and
+                                            presenting data
+• Analyse the data
+It’s not always obvious...
+• Consider the following question in a questionnaire:
+
+
+        Question 1
+
+        How old were you when you received your first bank card?
+
+
+
+
+             What type of data would this question yield?
+It’s not always obvious...
+• Consider the following question in a questionnaire:
+
+
+        Question 1
+        How many hours do you usually spend studying outside
+        scheduled
+        How old were
+                  classes
+                     you when
+                          eachyou
+                               week
+                                  received
+                                    during your
+                                           term first
+                                                 time?bank card?
+
+
+
+• In theory, the respondent could write down his or her age to any degree of
+  accuracy, so this question would yield continuous data.....
+It’s not always obvious...
+• Consider the following question in a questionnaire:
+        Question 1
+
+        How old were you when you received your first bank card?
+
+• In theory, the respondent could write down his or her age to any degree of
+  accuracy, so this question would yield continuous data.....
+
+• ....But the reality is that people would simply state a whole number of years,
+  so in practice we would end up with discrete data...
+It’s not always obvious...
+• .....But the question was actually asked as follows:
+
+    Question 1
+    How old were you when you received your first bank card?
+    under 12        12 – 14       15 – 17           18+
+It’s not always obvious...
+• .....But the question was actually asked as follows:
+
+    Question 1
+    How old were you when you received your first bank card?
+    under 12        12 – 14       15 – 17           18+
+
+
+
+• So now we have categorical data and, since the categories are ordered, we
+  can go one step further and say that it is ordinal!
+Categorical data...
+Categorical data
+              Background information
+             • Higher Education Statistics Agency (HESA) data
+             • Variables: ‘Gender’ and [degree] ‘Classification’
+             • 238,235 rows in the dataset
+Categorical data
+              Background information
+             • Higher Education Statistics Agency (HESA) data
+             • Variables: ‘Gender’ and [degree] ‘Classification’
+             • 238,235 rows in the dataset
+
+
+                                             We need simple
+                                           ways to summarise
+                                            this information!
+Categorical data
+              Background information
+             • Higher Education Statistics Agency (HESA) data
+             • Variables: ‘Gender’ and [degree] ‘Classification’
+             • 238,235 rows in the dataset
+
+
+                  Coding
+
+                   Gender:           Female               =0
+
+                                     Male                 =1
+
+                   Classification:   First class          =1
+
+                                     Upper second class   =2
+
+                                     Lower second class   =3
+
+                                     Third class/pass     =4
+Summarising the raw data
+• Question 1:
+  • Are men or women more likely to obtain a degree?
+Summarising the raw data
+• Question 1:
+  • Are men or women more likely to obtain a degree?
+
+             Gender     Frequency   Proportion   Percentage (%)
+             Female     135,505     0.57         57
+             Male       102,730     0.43         43
+             Total      238,235     1.00         100
+Summarising the raw data
+• Question 1:
+  • Are men or women more likely to obtain a degree?
+
+             Gender         Frequency   Proportion   Percentage (%)
+             Female         135,505     0.57         57
+             Male           102,730     0.43         43
+             Total          238,235     1.00         100
+
+
+
+
+                     A fancy word
+                     for ‘number’!
+Summarising the raw data
+• Question 1:
+  • Are men or women more likely to obtain a degree?
+
+             Gender     Frequency   Proportion   Percentage (%)
+             Female     135,505     0.57         57
+             Male       102,730     0.43         43
+             Total      238,235     1.00         100
+
+
+
+
+                                Also called
+                            relative frequency
+Summarising the raw data
+• Question 1:
+  • Are men or women more likely to obtain a degree?
+
+             Gender       Frequency       Proportion   Percentage (%)
+             Female       135,505         0.57         57
+             Male         102,730         0.43         43
+             Total        238,235         1.00         100
+
+
+                 Caution!
+        Whenever you state percentages,             A good way to
+            you must also give the                 compare groups
+           corresponding frequency
+Tips for showing percentages
+• Show numbers as well as percentages
+   • or at the very least the total sample size
+
+• Arrange ordinal categories in order
+   • lets you see a relationship if there is one
+
+• Don’t show too many decimal places:
+   • Use same precision for all % in a table
+   • Use higher precision for smaller numbers
+     (e.g. 0.426% compared to 80.1%)
+   – Use lower precision for small samples
+    (e.g. for 4 out of 7, use 57% not 57.143%)
+Summarising relationships
+• Question 2:
+  • Do men and women differ in their degree performance?
+Summarising relationships
+• Question 2:
+  • Do men and women differ in their degree performance?
+  • Construct a contingency table or cross-tabulation
+
+
+
+                         Degree classification
+         Gender
+                   1st       2:1      2:2        3rd    Total
+         Female   18525     72545    37710   6725      135505
+         Male     15320     48640    31225   7545      102730
+         Total    33845     121185   68935   14270     238235
+Summarising relationships
+• Question 2:
+  • Do men and women differ in their degree performance?
+  • Row percentages: Will tell you the breakdown of classifications for
+    females and males
+
+
+                          Degree classification
+          Gender
+                    1st       2:1      2:2        3rd    Total
+          Female   18525     72545    37710   6725      135505
+          Male     15320     48640    31225   7545      102730
+          Total    33845     121185   68935   14270     238235
+Summarising relationships
+• Question 2:
+  • Do men and women differ in their degree performance?
+  • Row percentages: Will tell you the breakdown of classifications for
+    females and males
+
+
+                          Degree classification
+          Gender                                                 (18525/135505) x
+                    1st       2:1      2:2        3rd    Total
+                                                                       100
+          Female   18525     72545    37710   6725      135505
+                                                                    = 13.7%
+          Male     15320     48640    31225   7545      102730    “Females who
+          Total    33845     121185   68935   14270     238235    achieved a 1st”
+Summarising relationships
+• Question 2:
+  • Do men and women differ in their degree performance?
+  • Column percentages: Will tell you the breakdown of genders within
+    classifications
+
+
+                         Degree classification
+         Gender
+                   1st       2:1      2:2        3rd    Total
+         Female   18525     72545    37710   6725      135505
+         Male     15320     48640    31225   7545      102730
+         Total    33845     121185   68935   14270     238235
+Summarising relationships
+• Question 2:
+  • Do men and women differ in their degree performance?
+  • Column percentages: Will tell you the breakdown of genders within
+    classifications
+                                                                (18525/33845) x
+                                                                     100
+                         Degree classification                     = 54.7%
+         Gender                                                  “Of those who
+                   1st       2:1      2:2        3rd    Total
+                                                                 obtained a 1st,
+         Female   18525     72545    37710   6725      135505     54.7% were
+         Male     15320     48640    31225   7545      102730       female”
+         Total    33845     121185   68935   14270     238235
+Bar charts             80
+
+
+
+
+                       60
+    Frequency (000s)
+
+
+
+                       40
+
+
+
+
+                       20
+
+
+
+
+                        0
+                            1st     2:1         2:2       3rd
+
+                                  Degree Classification
+
+   Figure 1: Degree classification for females, n = 135,505
+Bar charts                                                   140
+                                                                                                  Male
+                                                             120                                  Female
+
+
+                                                             100
+
+
+
+
+                                          Frequency (000s)
+                                                              80
+
+
+                                                              60
+
+
+                                                              40
+
+
+                                                              20
+
+
+                                                               0
+                                                                   1st      2:1          2:2     3rd
+
+                                                                         Degree Classification
+
+                  Figure 2: Degree classification for males and females, n = 238,235
+
+
+                                                             Component bar chart
+
+  (Also known as a ‘stacked bar chart’)
+Bar charts
+
+                                       Multiple bar chart
+                                       80
+                                                                          Female
+                                                                          Male
+
+                                       60
+
+
+
+
+                    Frequency (000s)   40
+
+
+
+
+                                       20                                            (Also known as a
+                                                                                   ‘grouped bar chart’)
+                                        0
+                                            1st      2:1          2:2     3rd
+
+                                                  Degree Classification
+
+
+      Figure 3: Degree classification for males and females, n = 238,235
+Pareto diagram
+• A bar chart in which categories are shown in descending order of
+  frequency
+
+• A cumulate polygon is superimposed over the bar chart
+
+• Used to separate the ‘vital view’ from the ‘trivial many’
+   • Highlights the most important factors among many
+   • Also known as the ‘80/20 rule’
+
+• Often used in quality control
+Pareto diagram: Example
+• 400 customer complaints to a clothing store examined:
+
+                     Complaint             Frequency
+           Clothing faded                     23
+           Poor store layout                  45
+           Limited clothing range             30
+           Sales representative was rude     196
+           Clothing shrank                    20
+           Poor lighting in store             86
+                        Total                400
+Pareto diagram: Example
+                    400                                                         100%
+
+
+
+
+                                                                                       Cumulative Percentage
+                    300                                                         75%
+        Frequency
+
+
+                    200                                                         50%
+
+
+
+
+                    100                                                         25%
+
+
+
+
+                     0                                                          0%
+                            Sales      Poor    Poor Limited Clothing Clothing
+                          rep rude   lighting layout range   faded shrank
+Pareto diagram: Example
+                    400                                                         100%
+
+
+                                                                                80%
+
+
+
+
+                                                                                       Cumulative Percentage
+                    300                                                         75%
+        Frequency                                80/20 rule:
+                                               “approximately
+                    200                         80% of effects                  50%
+                                              come from 20% of
+                                                  causes”
+                    100                                                         25%
+
+
+
+
+                     0                                                          0%
+                            Sales      Poor    Poor Limited Clothing Clothing
+                          rep rude   lighting layout range   faded shrank
+Pie chart
+• A circle in which each ‘piece of the pie’ represents one category
+
+• Provides a quick overall impression of the data, but not good for
+  seeing the finer detail
+
+• Can easily become cluttered
+
+• Are generally not recommended...
+
+• ...but you will see them used so you should be familiar with
+  them
+Pie charts: an example
+
+
+
+
+  Source: HM Treasury, Budget 2025, Chart D.2 (2026–27 forecasts):
+  https://www.gov.uk/government/publications/budget-2025-document/budget-2025-html
+Any questions?
+• You can post questions on the module forum….
+                                 OR
+• Talk to your tutor in your weekly seminar
+
+                     ….help is never far away!
+

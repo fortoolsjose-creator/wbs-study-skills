@@ -1,0 +1,389 @@
+The development of IB1490 based on students’
+feedback
+• Weekly quizzes and individual assignment – introduced to help students test their
+  knowledge continuously and identify areas for improvement, reducing reliance on the final
+  exam. The individual assignment also enables students to apply their analytical skills in Excel
+  and develop the ability to write a short report to communicate their findings effectively.
+
+• Expanded Excel content – seminars have been enhanced to include more Excel guidance,
+  directly supporting the skills required for the individual assignment. This alignment helps
+  students apply what they learn in seminars to their own data analysis and reporting tasks.
+
+• Flipped classroom approach – pre-recorded online lectures are used to enhance
+  engagement and allow students to learn at their own pace.
+
+• Face-to-face sessions – provided to maintain personal contact and discussion time with the
+  lecturer and seminar tutors.
+
+• Additional examples and past exam questions – integrated into in-person lectures to
+  reinforce understanding and prepare students more effectively.
+                    Module feedback – open now!
+                    1. Login to my.wbs
+                    2. Select the module you wish to give feedback for
+                       from the ‘Quick Links’ at the top of the screen
+                    3. Click on the ‘Go’ button at the top of the module
+Your opinion           homepage
+matters!
+                    4. Complete your module feedback before
+Each year Student
+                       20th December!
+Voice feedback
+contributes to
+module
+development
+ IB149 Introduction to Statistics
+IB149 Introduction to Statistics
+ Lecture 2:
+Lecture  9 data – part 1
+ Visualising
+
+Dr
+DrWenjuan
+   WenjuanZhang
+           Zhang
+      So far you should have…
+• Got into the habit of checking my.wbs
+  regularly….
+
+• Watched all pre-recorded videos, more
+  specifically for this lecture:
+  • Week 8: Correlation (2 videos)
+            You should have learnt…
+1. We can assess the association (linear) between numerical
+   variables using Pearson’s correlation coefficient
+2. Always plot the data before calculating a correlation
+   coefficient (and carrying out regression)
+3. Correlation (and regression) do not imply causation!
+                         Today
+
+Relationships between numerical variables:
+
+   • Correlation
+Correlation
+What is the relationship between child mortality and fertility?
+What is the relationship between child mortality and fertility?
+
+
+We are interested in the connection between fertility and child mortality.
+
+              Fertility is the number of babies per woman
+
+Child mortality is the number of deaths of children under 5 per 1000 born
+
+                  We will look at 184 countries in 2018
+What is the relationship between child mortality and fertility?
+
+
+We are interested in the connection between fertility and child mortality.
+
+              Fertility is the number of babies per woman
+
+Child mortality is the number of deaths of children under 5 per 1000 born
+
+                  We will look at 184 countries in 2018
+
+
+
+   Do countries with higher fertility rate also have higher child mortality?
+FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+ We want to summarise this relationship in one number
+
+     In other words, we need a descriptive statistic
+
+     This is what Pearson’ correlation coefficient is
+
+It describes how close the relationship is to a perfect line
+
+              It can be any number between
+
+             -1 (perfect negative correlation),
+
+                    0 (no correlation),
+
+           and 1 (perfect positive correlation)
+𝑟 = 0.865
+Correlation is high,
+Therefore there is a
+positive relationship
+between fertility and
+child mortality
+
+
+
+
+                        FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+𝑟 = 0.865
+
+Countries with higher
+fertility tend to have
+higher child mortality
+
+
+
+
+                         FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+                    Possible pitfalls
+            Like with any descriptive statistics,
+          one should use correlation with caution
+
+          Correlation coefficient is just a number
+            like mean and standard deviation
+
+You should always check whether the correlation coefficient
+               you are getting makes sense
+
+             By, for example, plotting the data
+                      Correlation Mirages
+
+
+There is clearly a
+   relationship
+ between these
+  two variables
+
+
+
+But correlation in
+the this data is 0!
+
+
+
+
+                             Fake data. Adopted from the Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+                      Correlation Mirages
+
+
+There is clearly a                                                           This is an
+   relationship                                                           illustration of
+ between these                                                         Simpson’s paradox
+  two variables
+                                                                            Although a
+                                                                       relationship exists,
+                                                                        when the data is
+But correlation in                                                       aggregated, the
+the this data is 0!                                                     effect disappears
+
+
+
+
+                             Fake data. Adopted from the Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+Correlation Mirages
+
+
+
+
+       Fake data. Adopted from the Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+                       Correlation Mirages
+
+
+Correlation in the
+this data is also 0!
+
+Whether there is
+      really a
+relationship is up
+   to you here
+
+
+
+
+                              Fake data. Adopted from the Art of Statistics. Copyright (c) 2019 David Spiegelhalter
+             Correlation Mirages
+
+              Although a false negative
+     (0 correlation when a relationship is there)
+                   is not very good
+
+                   A false positive
+(appear to have correlation when a relationship is not
+                        there)
+          might have serious consequences
+
+These false positives are called spurious correlations
+
+       They are, basically, just a coincidence
+  Is Nicolas Cage connected to people drowning?
+
+
+
+
+Swimming pool drowning
+
+
+Nicholas Cage films
+
+
+
+
+                         𝑟 = 0.666
+Is margarine consumption connected to failed marriages?
+
+
+
+
+      Divorce rate in Maine
+
+
+Margarine consumed
+
+
+
+
+                              𝑟 = 0.992
+                  Correlation Mirages
+
+For these silly examples, you can probably tell that there is no
+real relationship between the two variables by using common
+                            sense
+
+                 Sometimes it is not as easy
+
+                         For example:
+
+ Does homelessness and rate of murder really connected?
+
+            Do vaccines and autism connected?
+                   Correlation Mirages
+  Spurious correlations are produced by SOMETHING ELSE affecting the
+                                variables
+
+                     Level of poverty/unemployment
+
+
+
+        Does homelessness and rate of murder really connected?
+
+
+Kids are vaccinates at about the same time the symptoms of autism start to
+                                  appear
+
+
+                   Do vaccines and autism connected?
+            Why do we look at correlation?
+
+   Because, ultimately, we want to be able to prove
+                a causal relationship
+
+We want to be to say that A caused B because then if we
+             change A, B changes as well
+
+        So does homelessness CAUSES crime?
+
+             Do vaccines CAUSE autism?
+Correlation DOES NOT IMPLY Causation
+             Why do we look at correlation?
+
+Because, ultimately, we want to be able to prove a causal
+                      relationship
+
+We want to be able to say that A caused B because then
+      if we change A, B should change as well
+
+        So does homelessness CAUSES crime?
+
+              Do vaccines CAUSE autism?
+
+                          NO!
+  Humans cannot help but see patterns everywhere
+
+
+That is probably a very good skill evolutionary speaking
+
+
+But in the era of technology and information revolution
+                   we start to see ghosts
+
+     So how can we tell if the ghost is not a ghost?
+
+
+
+               Regression Analysis
+Q2 from 2018/2019 exam paper
+Ryan Sinclair is an MBA student at a UK business school. He is completing the course on a
+part-time basis, alongside working as a Database Manager at a large multi-site organisation
+which employs more than 6000 people. To complete his MBA, he is undertaking a research
+project to investigate factors that affect a person’s sense of well-being in the workplace
+(i.e. how comfortable and happy a person feels at work). In order to investigate this, he has
+recruited a sample of 78 employees from within his department at his place of work. Each
+person was asked to complete a well-being questionnaire from which a score was derived
+based on their responses. The score ranges from 0 to 40, where a score of 40 indicates a
+complete sense of well-being at work (i.e. the person feels very happy) and a score of 0
+indicates complete dissatisfaction at work (i.e. no sense of well-being). He originally asked all
+124 members of his department to complete the questionnaire and the 78 people mentioned
+above are those who fulfilled the request. As well as obtaining the questionnaire data, Ryan
+obtained additional data on each respondent including their length of employment at the
+company (years) and their gender (male or female).
+Q2 from 2018/2019 exam paper
+When writing up his project, Ryan stated the aim of his research as follows. He did
+not elaborate further on the details of this aim in his dissertation:
+
+“The aim of this research is to investigate factors that affect a person’s sense of
+well-being in the workplace.”
+
+a) By looking at the statement above, deduce Ryan’s population of interest.
+   Assuming that this statement accurately represents his research aim, and also
+   considering the data Ryan collected for his research, critically appraise the
+   design of his study and comment on its generalisability.
+
+                                                                            (6 marks)
+Solution
+• (1 mark) From the statement, Ryan’s population of interest seems to be ‘People who work/are employed’
+
+• (5 marks) For a decent critical appraisal to include 5 separate points. These might include, but are not limited to:
+
+•    The aim is very vague…
+
+•    ….what restrictions are there on the people in the population of interest? (Age? Length of employment? Gender?
+     Business sector? Full-time or part-time? Etc.)
+
+•    The vagueness of the aim makes it very hard to generalise the results – who are we generalising to?
+
+•    The sample is quite small
+
+•    It contains only those people who were willing to participate, so is at risk of bias
+
+•    The sample was not collected randomly
+
+•    We don’t know if it is representative of the population of interest because the aim is not well-defined….and the sampling
+     was not random…
+
+•    It represents people from just one department in a large organisation…
+
+•    ….and from one site of a multi-site organisation
+
+•    It represents people from just one industry sector
+
+•    Other sensible statements
+Ryan begins to explore and analyse the data he has collected and
+produces the scatter plot shown in Figure 2.1 below.
+
+b) By looking at the scatter plot in Figure 2.1, estimate the minimum and maximum well-
+being scores for males and females separately. (3 marks)
+Figure 2.1: Well-being score against length of employment for male and female employees (female, n =
+44; male, n = 34). Separate fitted regression lines are superimposed on the plot for males and females.
+Solution
+• (1 mark) Maximum for both males and females is 40
+
+• (Note: this needs to be stated exactly since there is no ambiguity in the scatter
+  plot)
+
+• (1 mark) The minimum mark for men is 5
+
+• (Accept answers in range [4, 6])
+
+• (1 mark) The minimum mark for women is 1
+
+• (Accept answers in the range [1, 2])
+                                           Remember
+1. Watch the videos on my.wbs each week before coming to the live lecture
+2. Do the quiz questions after watching the videos each week
+3. Solve the exercises before the seminar in the following week (week 10)
+4. Participate in the seminar discussion
+5. Read the module information on my.wbs
+6. Check my.wbs regularly
+
+
+                                 DON’T LEAVE IT UNTIL THE END!
+                       YOU WILL HAVE PROBLEMS PASSING THIS COURSE
+

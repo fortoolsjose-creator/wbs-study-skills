@@ -1,0 +1,394 @@
+ WBS Undergraduate Update – Week 6 w/c 9 Nov
+• ORGANISATION & MANAGEMENT: FIRST YEARS – elective module info will be
+  available on my.wbs by the end of this week - module applications open on Tue
+  17 Nov. See 'Module Application Information' in the A-Z.
+
+• ACADEMIC SUPPORT: arrange a meeting with your Personal Tutor as soon as
+  possible, if you haven't already. You can chat about your PRACTICE survey results.
+
+• EVENT: Tue 17 Nov: WBS Celebrates Global Entrepreneurship Week with
+  a Student Entrepreneurship Expo (11-4, WBS Atrium), Speaker, panel and
+  networking (5:30-7:30, WBS 0.004 - register today). All welcome!
+
+• ACADEMIC SUPPORT: curious about how Artificial Intelligence (AI) can be
+  utilized in your studies (and any restrictions)? Then access the
+  my.wbs ‘Assessment Success Toolkit’ module. See the A-Z under 'Academic
+  Integrity and Academic Misconduct.'
+
+• OPPORTUNITY: undertaking a project, competition or event that enhances your
+  skills and/or benefits WBS or the wider community? Apply for up to £800 from
+  the Associate Dean’s Fund! Applications close on Sun 29 Nov 8pm (UK time). For
+  more info, check the A-Z under ‘Associate Dean’s Fund’.
+
+Undergraduate Programme Team 2026/27                                                   my.wbs.ac.uk
+                              Remember
+• Watch the videos on my.wbs each week
+• Do the quiz questions after watching the videos each week (Participation 10%:
+  complete the first five weeks' tasks by this Friday 13th Nov. and complete all tasks
+  by Friday 11th Dec.)
+• Solve the exercises before the seminar in the following week
+• Materials are getting harder, it is important that you keep up with the pace
+• This is the time to catch up if you are behind, the first participation monitoring point is
+  this Friday.
+• Individual assignment is due on Monday 23rd Nov., details are available on my.wbs
+  under Assessment -> Overview -> Individual Assignment.
+• You can ask any questions about the module content, assessment and the module
+  administration in the Module Forum on my.wbs.
+• The module leader will be available to answer any questions you may have after the
+  live lecture on Thursday.
+ The participation (10%) and the individual assignment (10%) are easier marks to get,
+                              so MAKE SURE YOU GET IT.
+IB149 Introduction to Statistics
+IB149 Introduction to Statistics
+Lecture 2:
+Visualising
+Lecture 6 data – part 1
+
+Dr Wenjuan
+Dr Wenjuan Zhang
+           Zhang
+                So far you should have…
+• Got into the habit of checking my.wbs regularly….
+• Watched the following videos:
+   Week 5:
+   •  Why do we take samples
+   •  Sampling distributions
+   •  Central Limit Theorem
+   Week 6:
+   •  Confidence intervals, Hypothesis testing
+      You should have learnt…
+1. When we estimate a statistic, such as the mean
+   or a proportion, we will obtain different
+   estimates from different samples
+ Today
+                Data collection
+    Data             and
+                  Sampling
+
+
+
+
+Distributions      Types of
+                 distributions
+
+
+
+
+Central Limit   Going from the
+  Theorem       sample to the
+                 population
+Data collection and Sampling
+                                   Sampling
+
+We would like to know:
+
+• What are the most important issues facing the UK?
+
+
+
+• What is Britain’s mood?
+
+
+
+• What are Britain’s attitudes towards refugees?
+
+
+
+
+                                     Graphs from YouGov (https://yougov.co.uk/) and Natsal 3 Report (https://www.natsal.ac.uk/natsal-3.aspx)
+                 Sampling
+
+We are interested in the whole population of the UK
+
+                       BUT
+
+             We cannot ask everyone
+
+                        SO
+
+                   We sample!
+                             Sampling
+
+            We are interested in the whole population of the UK
+
+                                   BUT
+
+Inductive                We cannot ask everyone
+Inference
+                                    SO
+
+                               We sample!
+Inductive inference
+         Data
+
+
+
+        Sample
+
+
+                       Study Population or Accessible
+    Study Population
+                       Population is the population that
+                       we are studying/have access to
+
+   Target Population   The target population is the
+                       population we are interested in
+       Making sure our samples reflect the study
+                     population
+                        For the sample to accurately reflect the
+                         population it has to be representative
+                         How to achieve representativeness?
+                               Random Sampling
+Examples of failure to randomly sample the population:
+
+• Self-selection: decision to participate in the study may be correlated with variable
+  of interest
+
+• Survivor bias: making conclusions based on the “surviving” observations (e.g.,
+  looking at successful start-ups or successful people)
+  Data collection and Sampling
+
+      No data collection or sampling would ever be perfect
+
+           But it doesn’t mean you cannot trust any data
+
+     Majority of studies and surveys are aware of all these and
+               try to address them the best they can
+
+
+
+
+Statistics helps us to attenuate some of the issues with sampling
+      From samples to distributions
+
+                      Data
+
+
+                                    Based on the sample
+Inductive           Sample          we can make a guess
+Inference                           about the distribution
+                                      of the population
+
+                Study Population
+
+
+
+
+                Target Population
+What if our sample distribution is
+  not nice and well-behaved?
+      Central Limit Theorem
+
+ The means of random samples from any
+   distribution (i.e. not just the Normal
+ distribution) will follow an approximately
+Normal distribution so long as the samples
+           are ‘sufficiently large’
+The jelly bean competition
+
+            These are guesses of 452 students
+
+
+
+
+              We are interested in the mean guess
+              Central Limit Theorem
+  Imagine we don’t have this full distribution, we can only sample from it.
+
+  We will do a simple simulation:
+
+  • We will draw a random sample of size n from this distribution
+
+  • We will calculate its mean
+
+  • We will do this 10,000 times
+
+  Central Limit Theorem says that if the sample size is big enough, the
+               distribution of these means will be normal
+
+                   The mean would be the true mean
+The standard error would be the true SD divided by the square root of the
+                              sample size
+N=2
+N=2   N=10
+N=2    N=10
+
+
+
+
+N=50
+N=2    N=10
+
+
+
+
+N=50   N=250
+N=2                           N=10
+
+
+
+
+N=50   Mean=743.3            N=250
+
+
+
+
+               True mean: 743.5
+N=2                            N=10
+
+
+
+
+N=50   SE=58.1                 N=250
+
+       Standard
+       error
+
+
+
+
+          True Standard Error: 58.13
+                Central Limit Theorem
+                            Why do we need it?
+
+
+• A lot of distributions in the world are not “nice”
+
+• CLT allows us to go around it
+
+• As long as we have samples that are large enough we can assume certain
+  properties to be true about our sample mean (and standard deviation)
+
+• We use this “trick” in more sophisticated analysis like hypothesis testing
+  where we can make conclusions about sample means based on these
+  assumed properties
+Q1 from 2018/2019 exam paper
+A large technology company is evaluating its
+recruitment process. Since the company receives a
+huge number of job applications each year, the
+management team are working with human resources
+(HR) to find ways to quickly sift through candidates
+to identify those to invite to its intensive assessment
+centres. The focus here is on the recruitment of
+technical staff who are qualified to at least degree-
+level.                                                    26
+Q1 from 2018/2019 exam paper
+One of the HR representatives suggests giving
+candidates an IQ test as part of an initial selection day
+as she recalls reading that having a higher IQ is
+associated with better job performance in technical
+roles. The company management are willing to
+consider this but want to undertake some in-house
+investigations first. As such, a random sample of 325
+employees who work in technical roles in the
+company were asked to undertake an IQ test and a
+company data analyst produces the histogram in
+Figure 1.1 below.                                           27
+Figure 1.1: IQ scores of 325 company employees who work in technical roles. The numbers
+superimposed on each bar show the number of people with IQ scores in the interval represented
+by the bar.
+
+
+
+
+                                                                                                28
+a) Looking at the histogram in Figure 1.1 on the previous
+   page, it is clear that the IQ scores of the 325 employees are
+   approximately Normally distributed. By using the
+   information in Figure 1.1 and any relevant properties of the
+   Normal distribution, estimate the mean and standard
+   deviation of the IQ scores of the 325 employees. Clearly
+   justify your answers, stating any assumptions made and
+   showing any calculations undertaken.
+   (9 marks)
+
+  • Note: you must make use of distributional assumptions to
+    answer this question rather than attempting to calculate the
+    mean and standard deviation from scratch.                      29
+ Solution:
+(1 mark) Since the distribution is approximately Normal, the mean will be
+positioned in the centre of the distribution….
+(1 mark) The mean IQ is therefore approximately 110
+(2 marks) Since the distribution of IQ scores looks approximately Normal
+then roughly 95% of the values will lie within 1.96 standard deviations of
+the mean.
+(Note: the students could use 2 standard deviations if they wish since we
+are approximating)
+(1 mark) There are 325 values altogether and 95% of this is 309 values
+(308.75 to be exact)…
+(1 mark) Half of 309 is 309/2  155 values so we need to count this many
+values on one side of the mean….
+                                                                           30
+Solution cont’d:
+(either side can be used)
+(1 mark) Using the left side of the distribution, 155 values from the mean takes us
+to the 4th bar (with frequency 8 superimposed). This corresponds to an IQ value of
+roughly 93…
+(1 mark) Which means that 110 – 93 = 17 represents 1.96 standard deviations…
+(1 mark) …..so the SD is approximately 17/1.96 = 8.7
+
+[Note: if the students use the right hand side of the curve, the 4th bar from the
+right is used which corresponds to an IQ of roughly 127, so the SD comes out at
+(127-110)/1.96 = 8.7, as above).
+
+Note: Subjectivity will be required when marking this question as answers will
+vary due to the estimation involved. The main point is to see that the student
+works logically through the steps to derive a sensible answer. They must have
+used assumptions about the distribution shape to do this.                             31
+In order to explore the IQ data further, the company analyst
+splits the 325 technical employees into two groups (Group A
+and Group B). Group A contains employees with lower-level
+technical roles such as technicians and basic programmers,
+whereas Group B contains employees with higher-level
+technical roles such as expert programmers and specialist
+engineers. The analyst produces the box plots in Figure 1.2
+below.
+b) By looking at the box plots in Figure 1.2, discuss the IQ
+scores of employees in the two groups, A and B. You should
+pull out any relevant statistics as well as drawing comparisons
+between the two groups.                 (10 marks)
+
+                                                                  32
+Figure 1.2: IQ score by technical job classification (Group A or Group B); n = 325.
+
+
+
+
+                                                                                      33
+Solution:
+• 2 marks each for five relevant statements.
+
+• These might include:
+
+• The median IQ score of those in Group B (i.e. higher-level
+  workers) are higher than those in Group A
+• The median IQ for Group A is around 108 and the median
+  IQ for Group B is around 112
+• There is at least one very low IQ score in Group A
+  (impossible to know if more than one person has this value
+  from this plot)…                                             34
+Solution cont’d:
+ • ….and there are at least two particularly high IQ scores in
+   group B.
+ • The maximum IQ for higher-level workers is around 135
+   compared to 129 for lower-level workers
+ • The minimum IQ for higher-level workers is around 91
+   compared to 81 for lower-level workers
+ • ….but the IQR is fairly similar in both groups, perhaps
+   slightly bigger in Group A
+ • Overall there seems to be a difference between the IQ scores
+   in the two groups…
+ • Any other sensible comment
+                                                                  35
+                                           Remember
+1. Watch the videos on my.wbs each week before coming to the live lecture
+2. Do the quiz questions after watching the videos each week
+3. Solve the exercises before the seminar in the following week (week 7)
+4. Participate in the seminar discussion
+5. Read the module information on my.wbs
+6. Check my.wbs regularly
+
+
+                                 DON’T LEAVE IT UNTIL THE END!
+                       YOU WILL HAVE PROBLEMS PASSING THIS COURSE
+

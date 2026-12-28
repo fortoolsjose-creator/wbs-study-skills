@@ -1,0 +1,4 @@
+=== SHEET Q3 A1:F3
+A1=Ethnicity/Screening | B1=Breast & Bowel | C1=Breast only | D1=Bowel Only | E1=Neither | F1=Total
+A2=South Asian | B2=1057 | C2=1430 | D2=143 | E2=909 | F2==SUM(B2:E2) [3539]
+A3=Non-Asian | B3=40969 | C3=14091 | D3=4735 | E3=9232 | F3==SUM(B3:E3) [69027]

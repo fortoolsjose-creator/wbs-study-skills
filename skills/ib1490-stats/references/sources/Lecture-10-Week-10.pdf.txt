@@ -1,0 +1,389 @@
+                    Module feedback – open now!
+                    1. Login to my.wbs
+                    2. Select the module you wish to give feedback for
+                       from the ‘Quick Links’ at the top of the screen
+                    3. Click on the ‘Go’ button at the top of the module
+Your opinion           homepage
+matters!
+                    4. Complete your module feedback before
+Each year Student
+                       20th December!
+Voice feedback
+contributes to
+module
+development
+IB149 Introduction to Statistics
+IB149 Introduction to Statistics
+Lecture 2:
+Visualising
+Lecture 10 data – part 1
+
+Dr
+Dr Wenjuan Zhang
+   Wenjuan Zhang
+      So far you should have…
+• Got into the habit of checking my.wbs
+  regularly….
+
+• Watched all pre-recorded videos, and done
+  all the quizzes, participation deadline
+  tomorrow
+
+• more specifically for this lecture:
+  • Week 9: Simple linear regression (4 videos)
+           You should have learnt…
+1. We can assess the association (linear) between numerical
+   variables using Pearson’s correlation coefficient
+2. Always plot the data before calculating a correlation
+   coefficient and carrying out regression
+3. Correlation and regression do not imply causation!
+4. We can use a simple linear regression to model the
+   relationship between two numerical variables
+5. The linear regression model is reliant on important
+   assumptions (Normality of the outcome, common variance,
+   linearity)
+                         Today
+
+Relationships between numerical variables:
+
+   • Linear Regression
+
+   • Past exam questions
+
+Final Exam
+
+Questions?
+Linear Regression
+Do countries with higher child mortality rates tend to have higher fertility rates?
+
+
+
+
+                                Regression equation
+
+
+
+
+                         𝑩𝒂𝒃𝒊𝒆𝒔 = 𝒂 + 𝒃 ∗ 𝒎𝒐𝒓𝒕𝒂𝒍𝒊𝒕𝒚 + 𝒆𝒓𝒓𝒐𝒓
+Do countries with higher child mortality rates tend to have higher fertility rates?
+
+
+
+
+                       𝑩𝒂𝒃𝒊𝒆𝒔 = 𝒂 + 𝒃 ∗ 𝒎𝒐𝒓𝒕𝒂𝒍𝒊𝒕𝒚 + 𝒆𝒓𝒓𝒐𝒓
+
+
+
+
+                 Dependent Variable Independent Variable
+Dependent
+ Variable
+
+
+
+            Independent Variable
+
+
+
+                              FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+Do countries with higher child mortality rates tend to have higher fertility rates?
+
+
+
+
+                       𝑩𝒂𝒃𝒊𝒆𝒔 = 𝒂 + 𝒃 ∗ 𝒎𝒐𝒓𝒕𝒂𝒍𝒊𝒕𝒚 + 𝒆𝒓𝒓𝒐𝒓
+
+
+
+
+                        Intercept      Slope
+Do countries with higher child mortality rates tend to have higher fertility rates?
+
+
+
+
+                       𝑩𝒂𝒃𝒊𝒆𝒔 = 𝒂 + 𝒃 ∗ 𝒎𝒐𝒓𝒕𝒂𝒍𝒊𝒕𝒚 + 𝒆𝒓𝒓𝒐𝒓
+
+
+
+
+                                This is the linear part
+FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+Do countries with higher child mortality rates tend to have higher fertility rates?
+
+
+
+
+                       𝑩𝒂𝒃𝒊𝒆𝒔 = 𝒂 + 𝒃 ∗ 𝒎𝒐𝒓𝒕𝒂𝒍𝒊𝒕𝒚 + 𝒆𝒓𝒓𝒐𝒓
+FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+                      We want to find
+                       a and b that
+                      MINIMIZE these
+                          errors
+
+
+
+
+FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+Do countries with higher child mortality rates tend to have higher fertility rates?
+
+
+                            From theoretical model
+                        𝑩𝒂𝒃𝒊𝒆𝒔 = 𝒂 + 𝒃 ∗ 𝒎𝒐𝒓𝒕𝒂𝒍𝒊𝒕𝒚 + 𝒆𝒓𝒓𝒐𝒓
+
+
+
+
+                                  To fitted model
+
+       This is a line        Predicted Babies= 𝒂 ෡ ∗ 𝒎𝒐𝒓𝒕𝒂𝒍𝒊𝒕𝒚
+                                               ෝ+𝒃
+
+
+                                         Estimates!
+Do countries with higher child mortality rates tend to have higher fertility rates?
+
+
+
+                          Predicted Babies= 𝒂 ෡ ∗ 𝒎𝒐𝒓𝒕𝒂𝒍𝒊𝒕𝒚
+                                            ෝ+𝒃
+
+ෝ: 𝑷𝒓𝒆𝒅𝒊𝒄𝒕𝒆𝒅 𝑩𝒂𝒃𝒊𝒆𝒔 = 𝒂
+𝒂                       ෡∗0
+                      ෝ+𝒃            Intercept is the fitted value of Y when X is 0
+FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+   Do countries with higher child mortality rates tend to have higher fertility rates?
+
+
+                                          Predicted Babies= 𝒂 ෡ ∗ 𝒎𝒐𝒓𝒕𝒂𝒍𝒊𝒕𝒚
+                                                            ෝ+𝒃
+
+
+      ෝ: 𝑷𝒓𝒆𝒅𝒊𝒄𝒕𝒆𝒅 𝑩𝒂𝒃𝒊𝒆𝒔 = 𝒂
+      𝒂                       ෡∗0
+                            ෝ+𝒃                              Intercept is the fitted value of Y when X is 0
+
+                        𝑺𝑫𝒚                             Slope is Pearson’s correlation coefficient scaled
+                 ෡
+                 𝒃: 𝒓𝒙𝒚                                 by the variability of the data
+                        𝑺𝑫𝒙
+
+      n                           n                    It equals to Pearson’s correlation coefficient if
+     ( x − x )( y − y)
+             i         i          (xi − x )( yi − y ) the variances of the data are the same
+r = i =1                    bˆ = i =1 n             .
+           (n − 1) s X sY              (       )
+                                       i  −
+                                                2
+                                         x   x
+                                      i =1
+            Slope
+
+
+
+
+FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+Predicted Babies= 𝟏. 𝟔𝟑 + 𝟎. 𝟎𝟑𝟖 ∗ 𝒎𝒐𝒓𝒕𝒂𝒍𝒊𝒕𝒚
+
+
+
+
+                                               Interpretation:
+                                                    Increase of 1 in child
+                                                     mortality means an
+                                                average increase of 0.038
+                                                            in fertility
+                                         FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+                 𝑅2 = 0.747
+
+
+         Roughly 75% of variance
+        of fertility can be predicted
+             by child mortality
+
+FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+                         What is a good 𝑅2 ?
+
+          That depends on the question you are asking but
+
+          One rule of thumb is that 𝑅2 >0.25 is pretty good
+
+One important thing about 𝑅2 is that it is not always useful for model
+                           comparison
+
+      𝑅2 naturally rises with number of independent variables
+
+     So there are other statistics that were developed for model
+                             comparison
+
+                                         FREE DATA FROM WORLD BANK VIA GAPMINDER.ORG, CC-BY LICENSE
+                     Linear Regressions
+• Just because you can ran a regression, it doesn’t mean you
+  establish a causality.
+
+• A simple regression is a more sophisticated version of a
+  correlation.
+
+• To establish causality about real-world phenomena, researchers
+  have to create models that are much more complex than the one
+  we talked about today.
+
+• Such models have multiple independent variables to make sure
+  you thought of everything that can affect the dependent variable.
+  They also try to account for any patterns in the data.
+Q2 from 2018/2019 exam paper
+Figure 2.1: Well-being score against length of employment for male and female employees (female, n =
+44; male, n = 34). Separate fitted regression lines are superimposed on the plot for males and females.
+c) By looking at the output in Figure 2.2, write down the equation of the fitted
+regression model for males.                                    (2 marks)
+   c) By looking at the output in Figure 2.2, write down the equation of the fitted
+   regression model for males.                                    (2 marks)
+
+
+
+
+(2 marks) Predicted well-being score = 31.63 – 1.02Length of employment
+(Note: to be awarded full marks, the left-hand-side must clearly indicate that we
+have predicted, forecasted, average…etc…well-being scores.
+Partial marks can be awarded)
+ d) Using your answer to part c) above as a guide, and by looking at the fitted
+    regression lines in Figure 2.1, deduce the approximate equation of the fitted
+    regression line for females, carefully justifying the value you choose for the
+    estimated slope. (4 marks)
+
+
+Male:
+Predicted well-being score =
+31.63 – 1.02Length of employment
+d) Using your answer to part c) above as a guide, and by looking at the fitted
+   regression lines in Figure 2.1, deduce the approximate equation of the fitted
+   regression line for females, carefully justifying the value you choose for the
+   estimated slope. (4 marks)
+
+    (2 marks) Predicted well-being score = 28.43 – 1.21Length of employment
+
+    (Note: marks awarded for approximately correct intercept and slope.
+
+    • Intercept should be close to 28. Answers in the range [27, 29] accepted.
+    • The slope should be negative and close in value to that from the male
+      model, but slightly bigger in magnitude to reflect the slightly steeper line
+      for females. Answers in the range [-1.04, -1.4] accepted.
+
+    (2 marks) The slope of the female line appears to be very slightly steeper
+    than that of the male line (…or equivalent words)
+e) Using relevant outputs from Figure 2.2, calculate a 95% confidence interval for
+the slope of the regression line for males. Show all steps of your calculations,
+including any formulas used.               (8 marks)
+Solution
+Solution
+              bˆ − 0    bˆ          ˆ
+                                SE (b) =
+                                         sres
+           t=        =
+              SE (bˆ) SE (bˆ)             S xx
+f) Using the information in Table 2.1, write a short report to discuss the employees’
+experiences of bullying according to gender and length of employment at the company. Your
+report should be written in an informative way, as Ryan would be expected to write his
+dissertation, and suitable for an educated but non-statistical audience. In particular, you should
+link back your observations to Ryan’s assertion that well-being scores appear to be lower for
+women. Does Table 2.1 provide any evidence to explain this?                             (12 marks)
+Solution
+Solution continued
+Solution continued
+       Topics covered in this module
+• Visualizing data:
+   • Graphs
+   • Tables
+• Descriptive Statistics:
+   • Mean, Standard Deviation,
+   • 5 numbers (minimum, Q1, median, Q3, maximum),
+   • Skewness
+• Rules of Probability:
+   • Intersection
+   • Union
+   • Conditional probabilities and probability trees
+• Distributions:
+   • Normal Distribution
+   • Binomial Distribution (Normal Approximation)
+   • Poisson Distribution (Normal Approximation)
+           Topics covered in this module
+• Confidence Intervals:
+   • Standard Error
+   • CI for a mean
+   • CI for a proportion
+• Hypothesis testing:
+   • Z-test
+   • T-test
+   • Chi-squared test
+• Correlation:
+   • Pearson’s correlation coefficient
+   • Spearman rank correlation coefficient
+• Regression:
+   • Linear regression model
+   • T-test for coefficients
+   • R-squared measure of fit
+   • P-value of an F-test
+January Exam (In person assessment)
+ • 15 Jan 2027.
+ • 80% of the module mark: 2 hour open book assessment
+ • You may bring any handwritten notes or printouts, including
+   your own formula sheets. There is no limit on the number of
+   pages you can bring.
+ • Answer all questions in the exam paper.
+ • Revise for the exam and be prepared.
+Exam questions
+• Follow instructions to the letter. If asked to perform calculations
+  in a certain way or to present answers in a particular form and
+  you ignore the instructions, you will miss out on marks.
+• The exam is as much about following instructions as it is about
+  testing your understanding of the module.
+• We've marked an awful lot of exam scripts and have all too often
+  seen people lose marks because they didn't read the question
+  properly.
+Calculator
+• The university requirements for using a calculator in exams are as follows:
+"Silent pocket calculators that are not capable of text storage or retrieval
+are permitted but their instruction booklets, PDSs, mobile phone or any
+other hand-held devices that facilitate wireless communication are NOT
+PERMITTED.“
+• Simply setting it to exam mode isn't sufficient. Following the university policy
+  to the letter, it should not be allowed.
+• You must show your working. Even if your calculator can produce the final
+  answer directly, marks will not be awarded unless you clearly demonstrate
+  the steps, formulas, and reasoning used to reach your answer.
+Revision
+• Review and understand the material from the pre-recorded videos
+  and live lectures.
+• Review the seminar exercises carefully and ensure you understand
+  them.
+• You can find the formula and statistical tables booklet, a past exam
+  paper and a mock paper under
+Study Materials → Revision Materials
+• The booklet includes some of the more involved formulas from the
+  module as well as the three statistical tables we used. If a formula is
+  not included here, it means that you need to learn it. It does not
+  mean that you don't need to know it!
+Past papers
+• These papers give you a broad idea of the exam paper style you
+  can expect to see.
+• There will be an overriding focus on the understanding and
+  interpretation of results.
+• You might expect to see a few questions of a slightly more
+  theoretical nature, such as those that test your knowledge and
+  understanding of statistical definitions.
+• I would strongly suggest you work on the paper first before
+  checking the solutions.
+ Queries about the exam
+• Please post your questions in the module forum.
+• Check the forum first – someone else may have already asked a
+  similar question.
+• If you still have queries, then follow up within the same thread
+  instead of starting a new one.
+• Check the forum regularly for updates and additional information.
+Merry Christmas!
+
+
+
+
+    Stay Safe!
+

@@ -1,0 +1,278 @@
+                                         Seminar 7
+                                         Solutions
+
+Solution Q1: (Adapted from ‘Practical Business Statistics’ by Siegel)
+
+           a) Fill in the missing totals in the table – see table
+
+                                      Employee classification
+
+       Response                 Managers             Other employees                Total
+
+         Better                      23 (26.7%)                 185 (24.1%)         208
+
+         Same                        37 (43.0%)              336 (43.7%)            373
+
+         Worse                        11 (12.8%)                161 (20.9%)         172
+
+       Not sure                       15 (17.4%)                 87 (11.3%)         102
+
+         Total                      86 (100.0%)             769 (100.0%)            855
+
+
+
+           b) For this test we will set  = 0.05 (as instructed in the question).
+
+Step 1: H0: Survey response is independent of employee classification.
+
+Step 2: H1: Survey response is not independent of employee classification.
+
+Step 3: Assume that the null hypothesis is true.
+
+Step 4: Obtain the expected frequencies in each cell of the table and calculate the
+
+corresponding test statistic for the chi-squared test of independence.              The expected
+
+frequencies are shown in brackets in the table below. Obtain these by multiplying the relevant
+
+row and column totals and dividing through by the sample size.
+                                       Employee classification
+
+       Response                  Managers               Other employees         Total
+
+         Better                           23 (20.92)          185 (187.08)       208
+
+         Same                             37 (37.52)         336 (335.48)        373
+
+         Worse                             11 (17.30)          161 (154.70)      172
+
+        Not sure                          15 (10.26)             87 (91.74)      102
+
+           Total                                  86                   769       855
+
+The calculation of the test statistic is as follows:
+
+
+
+            O                         E                     (O – E)           (O – E)2/E
+
+            23                      20.92                    2.08                          0.206
+            37                      37.52                    -0.52                         0.007
+            11                      17.30                    -6.30                         2.295
+            15                      10.26                    4.74                          2.190
+           185                     187.09                    -2.08                         0.023
+           336                     335.48                    0.52                          0.001
+           161                     154.70                    6.30                          0.257
+            87                      91.74                    -4.74                         0.245
+                                                                      Sum:                 5.224
+The value of the test statistic is X2 = 5.224.
+
+Since the table has 4 rows and 2 columns, we have (4 – 1)×(2 – 1) = 3 × 1 = 3 degrees of
+
+freedom.
+
+We must now use a table of the chi-squared distribution to find P(X2 > 5.224) if the null
+
+hypothesis is true.
+
+In the statistical table for chi-squared, we find the row for 3df and search between which
+
+numbers 5.224 lies. We find 0.584 (𝜒0.900
+                                    2
+                                          ) < 5.224 < 6.25(𝜒0.100
+                                                            2
+                                                                  ). As such, we conclude that
+the P value lies between the P values corresponding to these two numbers. In other words,
+
+we have: 0.1 < P < 0.9 and we can simply state P > 0.1 since this is enough to show that we
+
+have no statistical evidence here.
+
+Step 5: With a P value greater than 0.1 (or 10%), we have not found a statistically significant
+
+difference according to our pre-determined cut-point of 5%. We conclude that there is no
+
+evidence from the data to suggest that survey response is influenced by employee classification
+
+and, therefore, that the two variables are independent.
+
+Solution Q2:
+
+            a) Proportion of women who said they like the cereal is 40/57 = 0.70
+
+Proportion of men who said they like the cereal is 21/43 = 0.49
+
+            b) Step 1: H0: There is no difference in the proportion of women and men who like
+                the new breakfast cereal
+Step 2: H1: There is a difference in the proportion of women and men who like the new breakfast
+cereal
+Step 3: Assume that the null hypothesis is true
+Step 4
+The test statistic for the z test to compare two proportions is:
+
+
+                p1 − p 2
+         z=
+              SE ( p1 − p 2 )
+
+
+
+                                             1 1           n p + n2 p 2
+where: SE ( p1 − p2 ) =         pˆ (1 − pˆ ) +  and: pˆ = 1 1
+                                              n1 n2          n1 + n2
+
+
+
+        40 + 21 61
+ pˆ =          =    = 0.61 (as given in the question)
+        57 + 43 100
+                                1  1
+SE ( p1 − p2 ) = 0.61(1 − 0.61) +  = 0.09852026
+                                57 43 
+
+
+
+     40 57 − 21 43
+z=                 = 2.17
+      0.09852026
+
+The value of z = 2.17 corresponds to an area of 1-0.9850 = 0.015 in one tail of the distribution
+and, thus, we double this to obtain the P value: P = 0.03
+Step 5
+
+With a P value of 0.03, we have evidence that there is a difference in the proportion of women
+
+and men who like the new breakfast cereal.
+
+
+
+Solution Q4:
+
+
+
+
+           a) In order to answer this question, we first need to calculate the appropriate
+
+               observed frequencies. If a woman undertook ‘at least one of breast or bowel
+                  cancer screening’, this means that she undertook ‘breast and bowel’ OR ‘breast
+
+                  only’ OR ‘bowel only’.    We can therefore add the frequencies from these
+
+                  categories, or alternatively subtract the ‘neither’ frequency from the total. The
+
+                  observed data are shown over the page.
+
+Number of women who undertook at least one of breast and bowel screening by ethnicity (n
+
+= 72,566)
+
+                                      Ethnicity
+
+    Screened?               Asian                 Non-Asian            Total
+
+                             2630                   59795
+          Yes                                                         62425
+                          (3044.43)               (59380.57)
+
+                             909                    9232
+          No                                                           10141
+                           (494.57)               (9646.43)
+
+          Total              3539                   69027             72566
+
+
+
+Look at the proportions to get a feel for any differences
+
+Since we are also comparing the two proportions, it makes sense to look at the estimates of
+
+these proportions from the data to get a feel for any potential differences. The proportion of
+
+screening uptake in the Asian group is estimated as 2630/3539 = 0.74. In the non-Asian group,
+
+the sample proportion is calculated as 59795/69027 = 0.87.
+
+Step 1: H0: There is no association between screening uptake and ethnicity (Asian versus non-
+
+Asian).
+
+Note: this is the same as saying, for a 2×2 table, that the proportion of women who undertake
+
+screening is the same in the two ethnic groups.
+
+Step 2: H1: There is an association between screening uptake and ethnicity (Asian versus non-
+
+Asian).
+Step 3: Assume the null hypothesis is true.
+
+Step 4: We calculate the expected frequencies in the usual way (see Excel):
+
+(row total × column total )/grand total.
+
+The value of the test statistic is X2 = 424.387!
+
+Step 5: We have obtained P < 0.001 and therefore conclude that we have very strong evidence
+
+of a difference in cancer screening uptake between South Asian and non-Asian women.
+
+
+
+              b) Step 1: H0: There is no difference in the proportion of Asian and non-Asian
+
+                  women who will undertake at least one of breast or bowel screening.
+
+Step 2: H1: There is a difference in the proportion of Asian and non-Asian women who will
+
+undertake at least one of breast or bowel screening.
+
+Step 3: Assume that the null hypothesis is true.
+
+Step 4:
+
+The estimates of the two proportions from the sample of data are 0.7431 (Asian) and 0.8663
+
+(non-Asian), both to 4 decimal places. If the null hypothesis is true, then the proportion of
+
+women who undertake screening will be the same in both groups. We can therefore combine
+
+these two estimates of the population proportion to obtain a ‘best estimate’. This is most easily
+
+done by simply dividing the total number of women who undertook screening by the total
+
+sample size: 62425/72566 = 0.8603 (= p̂ ). The estimated difference between the proportions
+
+is 0.7431 – 0.8663 = -0.1231. The standard error of this difference is calculated as:
+
+
+
+                                          1    1                     1      1 
+          SE ( p1 − p 2 ) =   pˆ (1 − pˆ ) +  = 0.8603(1 − 0.8603)     +       = 0.0059759
+                                            n1 n2                    3539 69027 
+
+(Note that I used the more precise estimates from the Excel sheet to get the standard error of
+
+0.0059759).
+                                                    p1 − p 2       − 0.1231
+As such, the value of the test statistic is z =                  =          = −20.601
+                                                  SE ( p1 − p 2 ) 0.0059759
+
+
+
+Important connection to notice
+
+If you square the z value you will see that you end up with the value of the test statistic from
+
+the chi squared test (424.387) which shows that these two tests are equivalent.
+
+
+
+We must now use tables of the Normal distribution to look up P(|Z| > 20.601). In fact, the z
+
+value is so huge that it won’t appear in a table. We therefore conclude that the P value is very
+
+close to zero and we write this as P < 0.001.
+
+Step 5: We have found very strong evidence that there is a difference in the proportion of
+
+women who undertake at least one type of cancer screening in the two ethnic groups.
+

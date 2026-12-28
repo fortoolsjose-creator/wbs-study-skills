@@ -1,0 +1,159 @@
+                                           Exercises (Week 4)
+Q1
+A sample of 12 lecturers found the following results for percentage of time during the
+week spent undertaking administrative tasks:
+
+
+
+15.8              17.3            28.4              18.2              15.0                24.7
+13.1              10.2            29.3              34.7              16.9                25.3
+
+By hand:
+      a) Compute the sample median
+      b) Computer the sample mean
+      c) State the range
+      d) Compute the interquartile range
+
+Q2
+Compute the variance and standard deviation of the following sample data:
+      4      1      -1     0      6       11
+
+
+Q3       Exploring summary statistics using Excel
+The table below shows the 200 respiratory rates (breaths per minute) that were mentioned before.
+
+
+The data has also been provided in an Excel file on my.wbs:
+Table 1: Respiratory rates for 200 injured people (measured in breaths per minute)
+  4        14      16       18        20       20       22       24          26      30
+  8        14      16       18        20       20       22       24          26      30
+  8        14      16       18        20       20       22       24          26      30
+  8        14      16       18        20       20       22       24          26      31
+  9        15      16       18        20       20       22       24          26      32
+  10       15      16       18        20       20       22       24          27      32
+  10       16      16       18        20       20       22       24          27      32
+  12       16      16       18        20       20       22       24          27      32
+ 12       16       16         18     20       20       22       24   28      34
+ 12       16       17         18     20       20       22       24   28      34
+ 12       16       17         18     20       20       22       24   28      34
+ 12       16       17         18     20       20       24       24   28      35
+ 12       16       17         18     20       20       24       24   28      35
+ 12       16       18         18     20       22       24       24   28      36
+ 14       16       18         19     20       22       24       25   28      40
+ 14       16       18         20     20       22       24       25   28      40
+ 14       16       18         20     20       22       24       25   28      40
+ 14       16       18         20     20       22       24       25   30      40
+ 14       16       18         20     20       22       24       26   30      40
+ 14       16       18         20     20       22       24       26   30      45
+
+
+
+       a. Using Excel, calculate the following summary statistics:
+   •    Mean
+   •    Range
+   •    Median
+   •    Interquartile range
+   •    Mode
+   •    Variance
+   •    Standard deviation
+
+
+b. By looking at the values that you have obtained above, which statistics would you choose
+to describe the location and dispersion of the data in this case and why?
+c. Write down a five-number summary for this data set and create a box plot using Excel.
+Comment on the shape of the distribution.
+Q4
+Below are two separate tables showing the exam results for an end of module exam taken
+by separate cohorts over five years. This university module is core for all students. The
+material taught in the module has essentially remained the same over the five-year period,
+although the method of teaching was updated in 2016. The exam result is measured as a
+percentage.
+
+Table 1: Exam results for a large module over five years
+                                                                                 Standard
+Year                            Sample size (n)              Mean
+                                                                                 deviation
+2014                            469                                       62.2               16.1
+2015                            429                                       69.2               15.9
+2016                            544                                       63.3               14.3
+2017                            581                                       59.2               17.4
+2018                            550                                       62.0               14.3
+
+Table 2: Exam results for a large module over five years
+Year                    Min          Q1#             Median                      Q3#     Max
+2014                    18           54              65                          75      94
+2015                    4            60              72                          81      97
+2016                    11           56              66                          75      90
+2017                    2            44              60                          72      94
+2018                    14.5         52              64                          73      91
+#
+    Q1 = quartile 1 = lower quartile / Q3 = quartile 3 = upper quartile
+
+
+        a) Looking at Tables 1 and 2 on the previous page, which table is most informative and
+             why? Would there be any value in combining the two tables to report all possible
+             information? Discuss the pros and cons of doing this.
+        b) Using the information in Table 2, roughly sketch three separate box plots to visualise
+             the exam results for the years 2016, 2017 and 2018. Draw your plots next to each other
+             so that you can easily compare them – a grid is provided in the Online Materials. You
+             can do it by hand or use any editing program you want. Note that you’ll have to
+             estimate the position of the lower whiskers in some cases since you don’t have the
+             individual exam scores.
+                      Steps to sketching the box plots
+                         1. Draw horizontal lines to mark the
+                              median, the lower quartile and the
+                              upper quartile (found in Table 2)
+
+                          2. Calculate (Q3 – Q1) × 1.5 and add this
+                             value to Q3. In all cases it exceeds the
+                             maximum value so the upper whisker
+                             will be positioned at the maximum.
+
+                          3. Now subtract (Q3 – Q1) × 1.5 from Q1.
+                             Since we don’t have the individual data
+                             to know exactly where to place the
+                             lower whisker, simply place it at the
+                             calculated value. For 2017 it equals
+                             the minimum value so place the lower
+                             whisker there.
+
+                          4. Place a circle (or some other
+                             symbol) to indicate the minimum
+                             value in each cohort (except 2017).
+
+     c) Imagine that you are presenting your findings to senior members of the department.
+        Write a couple of sentences to summarise the exam performance across the five
+        years.
+     d) One member of the department suggests that the above results show that the
+        teaching of the course differs slightly from year-to-year. Explain why this is a
+        misguided observation from the information available.
+
+Q5
+                                             Figure 1.1: Box-and-whisker plot of salary
+                                             (£000s) (n = 150)
+
+                                             Simon is a junior analyst in the Information
+                                             Systems team of a large corporation. As part
+                                             of his quantitative training he has been given
+                                             a dataset to analyse. The dataset contains
+                                             information on a random sample of 150
+                                             company employees. A particular variable of
+                                             interest in the dataset is salary per annum
+                                             (£000s). Before undertaking any complicated
+                                             analysis, Simon begins by exploring the
+                                             salary variable.
+
+                                             Simon decides to explore the shape of the
+                                             frequency distribution for the salary variable
+                                             using a box-and-whisker plot (also known as a
+                                             ‘box plot’), as shown in Figure 1.1 below.
+a) What type of variable is salary?
+
+b) State the correct names of the three components of the box plot in Figure 1.1
+   labelled A, B and C and give a brief definition for each of them.
+
+c) By looking at the box plot in Figure 1.1, describe the approximate shape of the
+   frequency distribution of salary, carefully justifying your answer.
+
+                                 End of questions
+

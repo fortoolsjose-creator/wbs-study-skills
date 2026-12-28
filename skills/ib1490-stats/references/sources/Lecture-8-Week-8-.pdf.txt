@@ -1,0 +1,580 @@
+WBS Undergraduate Update – Week 8 w/c 23 Nov
+• ORGANISATION & MANAGEMENT: First Year module applications close this week!
+  Deadline is Tue 24 Nov (3pm). See Module Information Hub.
+• ACADEMIC SUPPORT: Academic Writing Masterclass (Wed 2 Dec): Boost your research
+  and referencing skills in this practical, hands-on workshop led by your Student Academic
+  Writing Mentors and academic, Jude McNabb. Sign up before Wed 25 Nov (see your
+  calendar).
+• STUDENT VOICE: module feedback is now open! Your feedback protects the
+  reputation at WBS (which you will be associated with as a WBS graduate). Past
+  students' feedback shaped your experience—now it’s your turn to keep our
+  standards high. Complete this on your module page.
+• COMMUNITY: come along to the End-of-Term festive-themed social on Tue 1 Dec for
+  games, food, music and prizes! Sign up in your calendar so we can cater for you!
+• ORGANISATION & MANAGEMENT: with a number of key assessment deadlines in the
+  coming weeks, remember to take a look at the Assessment Success Toolkit (UG)
+  and note the following A-Z pages on Assessments and Feedback, Academic
+  Integrity and AI and the use of tools like ChatGPT.
+• OPPORTUNITY: interested in a project that enhances your skills and benefits WBS or the
+  wider community? Apply for up to £800 from the Associate Dean’s Fund! Applications
+  close Sun 28 Dec. Check the A-Z under ‘Associate Dean’s Fund’.
+
+Undergraduate Programme Team 2026/27                                                         my.wbs.ac.uk
+                              Remember
+• Watch the videos on my.wbs each week
+• Do the quiz questions after watching the videos each week (Participation 10%:
+  complete the first five weeks' tasks by this Friday 13th Nov. and complete all tasks by
+  Friday 11th Dec.)
+• Solve the exercises before the seminar in the following week
+• Materials are getting harder, it is important that you keep up with the pace
+• This is the time to catch up if you are behind.
+• You can ask any questions about the module content, assessment and the module
+  administration in the Module Forum on my.wbs.
+
+
+• The module leader will be available to answer any questions you may have after the live
+  lecture on Thursday, or in the office hours: 3.30 – 4.30pm Thursday in Room 0.206, WBS
+  Building, on the ground floor, in Zone 2 near the North Entrance.
+ IB149 Introduction to Statistics
+IB149 Introduction to Statistics
+ Lecture 2:
+Lecture  8 data – part 1
+ Visualising
+
+Dr
+DrWenjuan
+   WenjuanZhang
+           Zhang
+          So far you should have…
+• Got into the habit of checking my.wbs
+  regularly….
+
+• Watched the following videos:
+  • Week 7: T-test, Comparison of proportions (z
+    test, Chi squared test)
+  • Week 8: Chi-squared test for independence
+          You should have learnt…
+1. We can use a t test to compare two means
+
+2.   We can use a z test to compare two means and two proportions
+
+3.   We can also use a chi-squared test to compare two proportions
+
+4.   More generally, we can use a chi-squared test for
+     independence to see if there is an association between two
+     categorical variables
+                   Hypothesis Testing
+ Define the null
+  hypothesis
+
+
+ Chose a statistic
+
+
+    Define the
+distribution of the
+      statistic
+
+
+  Is the observe
+statistic extreme?
+ Under chosen
+   critical p-
+     value
+                   Hypothesis Testing
+ Define the null                                Define the null
+                                    Step 1
+  hypothesis                                     hypothesis
+
+                        We use
+ Chose a statistic    established   Step 2 Define the alternative
+                         tests
+
+    Define the                      Step 3    Assume H0 is true
+distribution of the
+      statistic
+                                                Calculate the
+                                    Step 4   statistic and p-value
+  Is the observe
+statistic extreme?
+                                    Step 5    Make a conclusion
+ Under chosen
+   critical p-
+     value
+                      Hypothesis Testing
+                              What are you testing?
+
+
+            Means
+
+    Is your sample size large?
+And/Or do you know population SD?
+
+
+  Yes                    No
+
+
+
+ Z-test                T-test
+Hypothesis Testing
+   What are you testing?
+
+                                 Proportions
+
+                Do the variables have more than 2 levels?
+
+                         No                     Yes
+
+            Is your sample size large?
+     And the proportions are not too extreme?
+
+                 Yes           No         Chi-squared test
+
+
+                Z-test     Chi-squared test
+                          Hypothesis Testing
+                                What are you testing?
+
+
+               Means                                          Proportions
+
+    Is your sample size large?                Do the variables have more than 2 levels?
+And/Or do you know population SD?
+                                                       No                      Yes
+      Yes               No
+                                           Is your sample size large?
+                                    And the proportions are not too extreme?
+
+    Z-test             T-test                  Yes          No          Chi-squared test
+
+
+                                              Z-test    Chi-squared test
+                               Z-test
+
+   Can be used to:
+   • Compare sample mean to a hypothesized value
+   • Compare two sample means
+
+   • Compare a proportion to a hypothesized value
+   • Compare two proportions
+
+                              BUT
+            Can only be used with large sample sizes!
+
+It is less commonly used as t-test and chi-squared tests are more common
+                                       T-test
+
+Can be used to:
+• Compare sample mean to a hypothesized value                  One-sample t-test
+
+• Compare two sample means                                     Two-sample t-test
+
+• Test hypothesis about regression coefficients
+                                                            Paired t-test for non-
+                                                            independent
+                                                            samples
+        It is the most common test in mean comparison and regression analysis
+   It functions well even when population SD is unknown and sample size is small
+
+                                   For large sample,
+                 t distribution gets closer to the Normal distribution
+                   T-test produces very similar results to the Z-test.
+                                                           T-test
+
+                                                                        Why t-distribution?
+Student’s T Distribution
+                                                                     T-distribution allows us to
+                                                                    correct for using the sample
+                                                                         standard deviation
+
+                                                                      This derivation assumes
+                                                                       that the original data is
+                                                                               normal
+                                                                        But with CLT for large
+                                                                     sample sizes that doesn’t
+                                                                          matter anymore
+            By Skbkekas - Own work, CC BY 3.0,
+ https://commons.wikimedia.org/w/index.php?curid=9546828
+                    Chi-squared test
+
+Can be used to:
+• Compare two proportions
+• Determine independence between two variables
+• Assess goodness-of –fit
+
+      Chi-squared tests are for categorical variables
+
+It is the most common test in analysis of contingency tables
+                                                           Chi-squared test
+                                        (𝑂𝑏𝑠𝑒𝑟𝑣𝑒𝑑 𝑣𝑎𝑙𝑢𝑒 − 𝐸𝑥𝑝𝑒𝑐𝑡𝑒𝑑 𝑣𝑎𝑙𝑢𝑒)2
+                                      ෍
+                                                  𝐸𝑥𝑝𝑒𝑐𝑡𝑒𝑑 𝑣𝑎𝑙𝑢𝑒
+
+                                                                          Why Chi-squared distribution?
+Chi-squared Distribution                                                             Accepted   Not accepted
+
+                                                                            Women    52         112
+
+                                                                            Men      252        720
+
+
+                                                                    • Each cell is assumed to follow a
+                                                                      Poisson Distribution.
+                                                                    • If E is ‘not too small’, we can use a
+                                                                      Normal approximation to the
+                                                                      Poisson distribution with mean E and
+                                                                      standard deviation √E
+                                                                    • Sum of squared standard normal
+             By Geek3 - Own work, CC BY 3.0,
+                                                                      variables follows chi-squared
+ https://commons.wikimedia.org/w/index.php?curid=9884213
+                                                                      distribution
+                       Hypothesis Testing
+            Hypothesis testing is a way to answer questions
+
+                  But it usually comes with conditions
+
+   When you use a particular statistic, you should understand what
+                   assumptions you are making
+
+In recent years, hypothesis testing started to fall out of favour and other
+        methods like Bayesian statistics became more popular
+
+    Nonetheless, hypothesis testing is still the most popular way of
+                       conducting research
+
+   But it is possible, that in the future, we will not rely on it as much
+Q1 from 2018/2019 exam paper
+A large technology company is evaluating its recruitment process. Since the
+company receives a huge number of job applications each year, the management
+team are working with human resources (HR) to find ways to quickly sift through
+candidates to identify those to invite to its intensive assessment centres. The focus
+here is on the recruitment of technical staff who are qualified to at least degree-
+level.
+
+One of the HR representatives suggests giving candidates an IQ test as part of an
+initial selection day as she recalls reading that having a higher IQ is associated with
+better job performance in technical roles. The company management are willing to
+consider this but want to undertake some in-house investigations first. As such, a
+random sample of 325 employees who work in technical roles in the company were
+asked to undertake an IQ test and a company data analyst produces the histogram in
+Figure 1.1 below.
+                                                                                          17
+The analyst decides to undertake another hypothesis test to investigate
+whether average (mean) performance score differs between the two groups
+(Group A and Group B). As detailed previously, Group A represents
+employees in lower-level technical roles and Group B represents employees
+in higher-level technical roles. She computes the following statistics from
+the sample of data:
+Table 1.2: Sample statistics relating to performance scores for Groups A and B (n = 325)
+
+                                                 Group A      Group B
+                                                (n = 166)     (n = 159)
+         Mean:                                71.48           77.15
+         Median:                              73              82
+         (Min, Max):                          (26, 98)        (19, 100)
+         Test statistic:                      t = 2.984
+         95% confidence interval for          (1.9, 9.4)
+         difference between means:                                                     18
+d) By thinking about what is being compared, and looking at relevant information in
+Table 1.2, state the hypothesis test that has been undertaken. Obtain the P value for
+the test and carefully interpret the result. Show all steps of your working.
+
+                                                                           (7 marks)
+
+
+
+
+                                                                                        19
+d) By thinking about what is being compared, and looking at relevant
+information in Table 1.2, state the hypothesis test that has been undertaken.
+Obtain the P value for the test and carefully interpret the result. Show all
+steps of your working.
+
+                                                                      (7 marks)
+
+• (1 mark) A two sample t test has been undertaken
+
+• (Note: no marks for just saying ‘t test’. The specific type of t test must be
+  specified)
+
+
+
+
+                                                                                  20
+d) By thinking about what is being compared, and looking at relevant information in
+Table 1.2, state the hypothesis test that has been undertaken. Obtain the P value for
+the test and carefully interpret the result. Show all steps of your working. (7 marks)
+
+• (1 mark) For this test we have (166-1) + (159-1) = 323 degrees of freedom
+
+• (1 mark) From tables of the t distribution, we can see that 0.001 < P/2 < 0.005…
+
+• (1 mark) As such, 0.002 < P < 0.01
+
+• From the P value obtained, we have (1 mark) strong evidence that there is (1
+  mark) a difference (1 mark) between the mean performance scores in the two
+  groups.
+
+                                               Note: when calculating the P value, either the 120 row or
+                                               the ∞ row can be used since it makes no difference to the
+                                               result. Marks are awarded for obtaining the correct P
+                                               value and indicating that the values from the table have
+                                               been multiplied by 2.
+f) After reviewing the reported statistics in Table 1.2 again, the analyst is not happy with
+the hypothesis test she has undertaken to compare the mean performance scores between
+Group A and Group B. She realises that she didn’t explore the data thoroughly enough
+beforehand and the test might not be suitable. Clearly stating any evidence from Table 1.2,
+discuss why she has reached this conclusion.                                   (6 marks)
+
+Table 1.2: Sample statistics relating to performance scores for Groups A and B (n = 325)
+
+                                                     Group A      Group B
+                                                     (n = 166)    (n = 159)
+            Mean:                                  71.48          77.15
+            Median:                                73             82
+            (Min, Max):                            (26, 98)       (19, 100)
+            Test statistic:                        t = 2.984
+            95% confidence interval for            (1.9, 9.4)
+            difference between means:
+                                                                                               22
+  Solution
+• (2 marks) An assumption of the t test is that the data in the two groups is sampled from
+  Normal populations…
+
+• (1 mark) Since for both groups the median is greater than the mean (…and quite
+  substantially so for Group B)…
+
+• (2 marks) The distributions of performances in the two groups may be negatively
+  skewed…
+
+• (Note: 1 mark can be awarded if the student just states that the distributions could be
+  skewed without specifying the direction)
+
+• (1 mark) As such, the Normal distribution assumption does not appear to be satisfied.
+
+
+                                                                                             23
+                       Acceptance rates
+Table 1. Acceptance rates for Engineering in 1996 in Cambridge broken down by gender
+
+                       Accepte     Not accepted Total
+                       d
+        Women          52          112               164
+        Men            252         720               972
+        Total          304         832               1,136
+    Acceptance rates:
+
+    Women: 52/164=32%                Are women more likely to be
+                                      accepted for Engineering?
+    Men:        252/972=26%
+
+    Overall: 304/1136=27%
+                       Acceptance rates
+Table 1. Acceptance rates for Engineering in 1996 in Cambridge broken down by gender
+
+                 Accepted       Not accepted        Total
+       Women 52                 112                 164
+       Men       252            720                 972
+       Total     304            832                 1,136
+
+
+ Acceptance rates:                    Are women more likely to be
+ Women 32%                            accepted for Engineering?
+ Men 26%
+                         The difference is 6%
+         We can test a hypothesis that this difference is not 0
+                        Acceptance rates
+Table 1. Acceptance rates for Engineering in 1996 in Cambridge broken down by gender
+
+                   Accepted     Not accepted       Total
+      Women        52           112                164
+      Men          252          720                972
+      Total        304          832                1,136
+
+                  How do we test this hypothesis?
+
+              We first need assume a null hypothesis
+
+   The null hypothesis is what we assume to be true unless
+                 we have evidence against it
+                        Acceptance rates
+Table 1. Acceptance rates for Engineering in 1996 in Cambridge broken down by gender
+
+                       Accepted       Not            Total
+                                      accepted
+        Women          52             112            164
+        Men            252            720            972
+        Total          304            832            1,136
+
+ Our null hypothesis is that there is no difference between the
+    genders: men and women are as likely to be accepted
+
+Now we can generate samples based on this null hypothesis and
+  see whether the particular one we are interested is unusual
+                   We know that overall acceptance rate 27%
+
+Then if women are as likely to be accepted as men, the probability to be accepted
+                              for either gender is 27%
+
+Now, for our sample size of women (164) and our sample size of men (972) we can
+ generate 1,000 samples under this assumption (overall acceptance rate 27%).
+
+        And then see what the distribution of the difference is going to be
+
+      Difference=Proportion women accepted – Proportion men accepted
+Women   Men
+Women   Men
+
+
+
+
+              30
+The difference in our
+    data was 6%
+ It is not very
+ close to the
+mean but is it far
+    enough?
+How do we determine        We use a P-value
+  when can we reject
+ the null hypothesis?   P-value is the probability
+                         to observe a result as
+                           extreme as we did
+                             under the null
+                               hypothesis
+    One-tailed
+     P –value:
+The area right of our
+     estimate
+  One-tailed P –value
+   corresponds to a
+directional hypothesis:
+Proportion is larger for       One-tailed
+        women                   P –value:
+                           The area right of our
+                                estimate
+
+
+
+
+                              P-value=0.056
+  Two tailed P –value
+corresponds to a non-
+directional hypothesis:
+
+Proportion is different
+     from zero
+
+
+     P-value=0.11
+ Simulation method is       Another way is to make
+one way to establish the   use of probability theory
+   distribution of the     which is more convenient
+  statistic of interest           sometimes
+                            Chi-squared test
+   Table 1. Acceptance rates for Engineering in 1996 in Cambridge broken down by gender
+
+                           Accepted       Not            Total
+                                          accepted
+            Women          52             112            164
+            Men            252            720            972
+            Total          304            832            1,136
+• Chi-squared test is a generally used to establish a dependence between two
+  categorical variables
+
+• We could simulate the difference when the variables only had two
+  levels(categories).
+
+• It is harder to do that when the variables have more than 2 levels.
+                               Chi-squared test
+  Table 1. Acceptance rates for Engineering in 1996 in Cambridge broken down by gender
+
+                         Accepted          Not accepted       Total
+           Women         52 (164× 0.27)    112 (164× 0.73)    164
+           Men           252 (972× 0.27)   720 (972× 0.73)    972
+           Total         304               832                1,136
+
+                    Overall acceptance rate: 304/1136=0.27
+We will calculate what the expected number should be for each cell under the null
+hypothesis
+
+Expected proportion:
+Imagine that we did that simulation again with probability 0.27 to be accepted
+Now we will look at the mean across these simulations: that is simply the overall
+proportion 0.27×the sample size for the group (164) for women
+                                    Chi-squared test
+       Table 1. Acceptance rates for Engineering in 1996 in Cambridge broken down by gender
+
+                                  Accepted         Not              Total
+                                                   accepted
+                 Women            52 (44.28)       112 (119.72)     164
+                 Men              252 (262.44)     720 (709.56)     972
+                 Total            304              832              1,136
+                          Overall acceptance rate: 304/1136=0.27
+We will calculate what the expected number should be for each cell under the null hypothesis
+
+Expected proportion:
+Imagine that we did that simulation again with probability 0.27 to be accepted
+Now we will look at the mean across these simulations: that is simply the overall proportion 0.27×the
+sample size for the group (164) for women
+            Chi-squared test
+                                                               r    c     (Oij − Eij )2
+                                                       X 2 = 
+                                                              i =1 j =1        Eij
+Table 1. Acceptance rates for Engineering in 1996 in Cambridge broken down by gender
+                    Accepted          Not accepted Total
+         Women      52 (44.28)        112 (119.72)    164
+         Men        252 (262.44)      720 (709.56)    972
+         Total      304               832             1,136
+
+     Now we can calculate a statistic that measures how far these real
+      numbers are from the expected one (under the null hypothesis!)
+
+      We can assume that statistic follows a chi-squared distribution
+
+              2   (112−119.72)2   (252−262.44)2   (720−709.56)2
+ 2 (52−44.28)
+𝑋 =             +               +               +               =2.41
+      44.28           119.72          262.44          709.56
+                        𝜒 2 distribution with 1 degree of freedom
+
+
+
+
+Value of the
+statistic 2.41
+                 P-value=0.12
+                        𝜒 2 distribution with 1 degree of freedom
+
+
+
+
+Value of the
+statistic 2.41
+                 P-value=0.12
+                 P-value for the simulation was 0.11
+                      𝜒 2 distribution with 1 degree of freedom
+
+
+
+
+                           We will NOT reject the null
+                           that the proportions are the
+                           same
+
+Value of the
+  statistic
+    2.41       P-value=0.12
+                                           Remember
+1. Watch the videos on my.wbs each week before coming to the live lecture
+2. Do the quiz questions after watching the videos each week
+3. Solve the exercises before the seminar in the following week (week 9)
+4. Participate in the seminar discussion
+5. Read the module information on my.wbs
+6. Check my.wbs regularly
+
+
+                                 DON’T LEAVE IT UNTIL THE END!
+                       YOU WILL HAVE PROBLEMS PASSING THIS COURSE
+

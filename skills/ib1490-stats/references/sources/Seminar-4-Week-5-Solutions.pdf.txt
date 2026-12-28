@@ -1,0 +1,134 @@
+                                     Seminar (Week 5)
+
+
+                                           Solutions
+Solution Q1
+The probability of A is 0.60 and the probability of B is 0.45 and the probability of either is
+0.80. What as the probability of both A and B?
+Answer: P(A) = 0.60, P(B) = 0.45, P(A u B) = 0.80 (we are using the union here since we are
+reporting the probability of either A OR B).
+The probability we need to calculate is P(A AND B) = P(A n B). Using the addition rule, we know
+that: P(A u B) = P(A) + P(B) – P(A n B)
+As such: 0.80 = 0.60 + 0.45 – P(A n B). If we rearrange this then we find that: P(A n B) = 0.60
++ 0.45 – 0.80 = 0.25. So the probability that both A and B occur is 0.25 or 25%.
+
+
+Solution Q2
+The probability of A is 0.60 and the probability of B is 0.45 and the probability of both is 0.30.
+What is the conditional probability of A given B?
+Are A and B independent in a probability sense?
+Answer:
+Using the conditional probability rule (Rule 3 in Lecture 4), we know that:
+                                                  𝑃(𝐴 ∩ 𝐵)
+                                      𝑃(𝐴|𝐵) =
+                                                    𝑃(𝐵)
+             0.3
+𝑃(𝐴 ∩ 𝐵) =        = 0.667
+            0.45
+We can conclude that A and B are not independent since the P(A) ≠ P(A|B). In other words, if
+the two events of were independent, the probability of A occurring wouldn’t be affected by B
+occurring.
+Solution Q3
+Let C = “Signed up for critical appraisal course” and M = “Signed up for maths course”.
+Then, P(C) = 0.40; P(M) = 0.50; P(M | C) = 0.30 (i.e. the probability that a person signed up for
+the maths course given that s/he had already signed up for the critical appraisal course).
+   a) The probability of signing up for both courses is denoted as 𝑃(𝐶 ∩ 𝑀)𝑜𝑟 𝑃(𝑀 ∩ 𝐶) =
+       𝑃(𝑀 𝐴𝑁𝐷 𝐶)Using the conditional probability rule:
+                        𝑃(𝐶 ∩ 𝑀) = 𝑃(𝑀|𝐶)𝑃(𝐶) = 0.3 ∗ 0.4 = 0.12
+   b) We now need to work out the conditional probability P(C | M). Again, we know that:
+                                        𝑃(𝐶 ∩ 𝑀) 0.12
+                           𝑃(𝐶|𝑀) =               =       = 0.24
+                                           𝑃(𝑀)      0.5
+   c) To calculate the probability that a randomly selected student signed up for at least one
+        of the two courses, we need to calculate 𝑃(𝐶 ∪ 𝑀). Remember, the union of the two
+        events means either C or M or both. Using the addition rule: The two events are not
+        mutually exclusive since they can both happen at the same time (i.e. a student is allowed
+      to sign up for both courses).
+               𝑃(𝐶 ∪ 𝑀) = 𝑃(𝐶) + 𝑃(𝑀) − 𝑃(𝐶 ∩ 𝑀) = 0.4 + 0.5 − 0.12 = 0.78
+   d) If the two events are statistically independent, then it would follow that:
+                                         𝑃(𝐶 ∩ 𝑀) = 𝑃(𝐶)𝑃(𝑀)
+        However, P(C) × P(M) = 0.40 × 0.50 = 0.20 whereas 𝑃(𝐶 ∩ 𝑀)= 0.12 (as calculated in
+a previous question). The two events are therefore not independent.
+
+
+Solution Q4
+  Planned to                        Actually Purchased
+   Purchase           Yes (B)             No (Bc)               Total
+
+Yes:    (A)     200                 50                   250
+No:     (Ac)    100                 650                  750
+
+Total           300                 700                  1000
+
+
+The completed probability tree is shown overleaf. Where possible, the probabilities have been
+given as fractions of 1000 to tie in with the information in Table 1, but equivalent fractions or
+decimals are also correct (e.g. 250/1000 = 1/4 = 0.25).
+To obtain the probabilities, you must first find P(A) and P(Ac). By looking at the table, 250
+people in total said that they planned to purchase a large screen TV (see circled number) out
+of 1000. The probability of event A is therefore 250/1000. By subtraction (or by looking at the
+table), it then follows that P(Ac) = 750/1000.
+You can then use the table to find the joint probabilities. For example, to calculate the
+probability of A and B, we need to look to see how many people said they intended to buy a
+TV and also went on the purchase one. There were 200 people in this group –
+see the shaded cell in Table 1. The other three joint probabilities can be obtained in the
+same way, by identifying the appropriate information in the table.
+
+
+There are two ways to calculate the conditional probabilities:
+   1. You plug in what you have into the formula
+                                               𝑃(𝐴 ∪ 𝐵)
+                                    𝑃(𝐵|𝐴) =
+                                                 𝑃(𝐴)
+   2. You can calculate those from the table. To calculate P(B|A), you need to look for
+       the number of those who bought the TV and wanted to (𝑃(𝐴 ∪ 𝐵)) and divide by
+       the number of those who wanted the tv (𝑃(𝐴)) .
+
+
+b. Suggested answer: Our study suggests that the demand for this product is moderate.
+Our data shows that the probability that consumers will be this product in within 12
+months is 30%. At the same, we can see that if the consumer intents to buy this product
+they will with high probability (80%).
+NOTE: There are many other observations you can make. The purpose of this question
+was to practice explaining probabilistic information in a way that is simple for a lay reader
+to understand. There is no point talking about event A or conditional probabilities,
+because nine times out of ten (pardon the unintended probability pun), the reader won’t
+understand what you’re talking about. The skill of simplifying and explaining complex
+information is not restricted to probability and is something you should work hard to
+master.
+
+
+Solution Q5
+Let’s start by noting down what we know and deducing the rest:
+   •   2000 people in the study (Sample size = 2000)
+   •   825 women responded 2000 – 825 = 1175 men responded
+   •   600 women use the Internet for ≥ 30 hours per month
+   •   825 – 600 = 225 women use the Internet for < 30 hours per month
+   •   750 men use the Internet for ≥ 30 hours per month
+   •   1175 – 750 = 425 men use the Internet for < 30 hours per month
+   a. Two events of interest:
+Let A be the event “Respondent is female”
+Let B be the event “Online usage per month ≥ 30 hours”
+Table 2: Internet usage by gender in a given geographical location (n = 2000)
+
+
+                                               Internet Usage
+               Gender
+                              ≥ 30 hours (B)   < 30 hours (Bc)      Total
+              F:       (A)         600              225              825
+           M:          (Ac)        750              425             1175
+                   Total          1350              650             2000
+
+
+   b. In the survey results, 1350 people reported using the Internet for ≥ 30 hours per
+       month. We therefore estimate that P(B) = 1350/2000 = 0.675. The chance of a
+       randomly selected person using the Internet for 30 hours or more per month is
+       therefore estimated to be 67.5%.
+   c. We need to estimate P(B | A). P(A) = Probability of being female = 825/2000 =
+       0.4125; P(B ∩ A) = Probability of ≥ 30 hours usage and being female = 600/2000
+       = 0.3. As such, P(B | A) = 0.3/0.4125 = 0.73 (to 2 decimal places).
+   d. We now need to estimate P(Bc | Ac). P(Ac) = Probability of being male =
+       1175/2000 = 0.5875. P(Bc ∩Ac) = Probability of < 30 hours Internet usage and
+       being male = 425/2000 = 0.2125. As such, P(Bc | Ac) = 0.2125/0.5875 = 0.36 (to
+       2 decimal places).
+

@@ -1,0 +1,118 @@
+This data is available on my.wbs under Week 2 Seminar Resources, which contains the number of
+sales in four quarters in ten local stores.
+
+  Store            Q1            Q2             Q3            Q4             Total     Average
+               1           108            118           235             55
+               2            98            135           270            105
+               3           104            175           246             89
+               4            90            135           205            120
+               5           120            149           292            132
+               6           102            153           263            123
+               7           104             92           280             90
+               8           109            181           258             64
+               9           108            129           365             81
+              10            97            189           298             58
+  Total
+  Average
+
+
+Please carry out these tasks:
+
+    1.    Calculate the total sales per store.
+    2.    Calculate the average quarterly sales per store.
+    3.    Calculate the total sales in each quarter across all stores.
+    4.    Calculate the average sales per quarter across all stores.
+    5.    Count the number of stores with more than 100 sales in quarter 1.
+    6.    Count the number of stores with less than 100 sales in quarter 2.
+    7.    Count the number of stores with more than 250 but less than 280 sales in quarter 3.
+    8.    Plot a histogram of the sales in Q1.
+9. Plot a line chart to show the sales of each store across the four quarters.
+
+                  Sales of each store across the four quarters
+     400
+     350
+     300
+     250
+     200
+     150
+     100
+      50
+       0
+                   Q1                           Q2                          Q3                           Q4
+
+                    Series1           Series2                Series3         Series4              Series5
+                    Series6           Series7                Series8         Series9              Series10
+
+10. Plot a line chart to show the sales of each quarter across all stores.
+
+                     Sales for each quarter across all stores
+     400
+
+     350
+
+     300
+
+     250
+
+     200
+
+     150
+
+     100
+
+      50
+
+       0
+              1         2         3         4            5         6             7        8          9        10
+
+                                       Q1                Q2            Q3            Q4
+
+11. Plot a bar chart to show the sales of each quarter across all stores.
+
+                  Multiple bar chart (Grouped bar chart)
+     400
+     350
+     300
+     250
+     200
+     150
+     100
+      50
+       0
+             1      2         3        4             5         6        7            8        9      10
+
+                                       Q1        Q2          Q3    Q4
+                 Component bar chart (Stacked bar chart)
+     800
+     700
+     600
+     500
+     400
+     300
+     200
+     100
+       0
+             1       2        3       4            5         6            7        8   9   10
+
+                                          Q1       Q2   Q3           Q4
+
+12. Plot a pie chart to show the average sales for each quarter.
+
+             Pie chart of the average sales for each quarter;
+                                  n=612
+
+
+
+
+                                          Q1       Q2   Q3           Q4
+
+13. Plot a pie chart to show the total sales for each store.
+
+                 Pie chart of the total sales for each store;
+                                   n=6123
+
+
+
+
+                          1       2   3        4   5    6        7    8       9   10
+

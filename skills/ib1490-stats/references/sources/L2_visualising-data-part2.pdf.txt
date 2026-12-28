@@ -1,0 +1,465 @@
+IB149 Introduction to Statistics
+
+Lecture 2:
+Visualising data – part 2
+                        1
+
+Dr Wenjuan Zhang
+Aims for lecture 2 – part 2
+
+• Create and interpret graphs to represent numerical data (histogram,
+  scatter plot, time series plot)
+
+• Recognise appropriate and inappropriate ways to display data
+  graphically
+Numerical data...
+Making sense of numbers
+   • A company records the time taken by a sample of
+     300 employees to complete and submit their
+     expense claims(minutes)
+
+   • Even just 56 values are difficult to interpret...!
+
+           91    67    76    35    58    69     96
+           72    59    64    75    49    74     76
+           74    91    66    50    81    21     73
+           59    99    55    59    55    71     81
+           90    57    45    38    59    50     90
+           85    92    43    64    59    60     58
+           42    45    59    84    35    48     82
+           71    73    76    34    52    66     75
+Summarising numerical data
+• To make sense of numerical data, we must answer three
+  important questions:
+
+  1. What is the shape of the data?
+
+  2. What is a typical or average value?
+
+  3. How spread out are the data values?
+Summarising numerical data
+• To make sense of numerical data, we must answer three
+  important questions:
+                                            We will focus
+                                            on this during
+  1. What is the shape of the data?          this session
+
+
+  2. What is a typical or average value?
+
+  3. How spread out are the data values?
+Summarising numerical data
+• To make sense of numerical data, we must answer three
+  important questions:
+
+        We will look at ways to summarise these in
+  1. What is the shapeLecture
+                         of the data?
+                                3....
+
+  2. What is a typical or average value?
+
+  3. How spread out are the data values?
+Histograms
+                  120
+
+
+                  100
+
+
+      Frequency    80
+
+
+                   60
+
+
+                   40
+
+
+                   20
+
+
+                    0
+
+                        0   50        100      150   200
+                                 Time (mins)
+Histograms
+                  120
+
+
+                  100
+                                               What can you
+                                               deduce about
+      Frequency    80                          the data from
+                                                 this plot?
+                   60
+
+
+                   40
+
+
+                   20
+
+
+                    0
+
+                        0   50        100      150    200
+                                 Time (mins)
+Features of histograms
+• Used to display numerical data
+
+• No gaps between the bars
+
+• Helps to see the shape of the frequency distribution of a
+  variable....
+
+• ... ‘how often each data value occurs in a sample of data’
+• The ‘area’ of each bar is proportional to [or equal to] frequency
+Histograms
+                  120
+
+
+                  100
+
+
+      Frequency    80
+
+
+                   60
+
+
+                   40
+
+
+                   20
+
+
+                    0
+
+                        0   50        100      150   200
+                                 Time (mins)
+Constructing a histogram
+      Raw Data
+Constructing a histogram
+      Raw Data
+                       Grouped Data
+                     Time range   Frequency
+                       (mins)       (count)
+                       0 – 19        7
+                       20 – 39       25
+                       40 – 59       115
+                       60 – 79       110
+                       80 – 99       28
+                      100 – 119      11
+                      120 – 139      2
+                      140 – 159      1
+                      160 – 179      1
+Constructing a histogram
+                                       Histogram                              Grouped Data
+               120                115                                       Time range   Frequency
+                                        110
+                                                                              (mins)       (count)
+               100
+                                                                              0 – 19        7
+                80                                                           20 – 39        25
+   Frequency
+
+
+
+
+                                                                             40 – 59        115
+                60
+                                                                             60 – 79        110
+                40
+                                                                             80 – 99        28
+                             25               28
+                20
+                                                                            100 – 119       11
+                                                   11
+                         7                                                  120 – 139       2
+                                                        2   1     1
+                 0
+                                                                            140 – 159       1
+                     0            50           100          150       200
+                                                                            160 – 179       1
+                                         Time (mins)
+Histograms: intervals
+• How many intervals should we use?
+   • i.e. How many classes/groups?
+
+• How wide should the intervals be?
+  – Should they have equal width?
+  – What happens if they don’t....?
+
+• ...If we have intervals of unequal width, the area (and not the
+  height) of the bars must be proportional to the frequencies
+Histograms: intervals
+                             Note:
+• How many intervals      • should
+                             Statistical we software
+                                            use?
+    • i.e. How many classes/groups?
+                             packages tend to generate
+                             histograms that have
+• How wide should the intervals be?
+                             intervals of equal width by
+    – Should they have equal width?
+                             default (e.g. SPSS, Stata,
+    – What happens if they don’t....?
+                             Minitab, R, SAS....)
+• ...If we have intervals of unequal width, the area (and not the
+   height) of the bars•must  Excel   beisproportional to the
+                                          not a good tool forfrequencies
+   (textbook p.42/43)
+                             drawing histograms...!
+Histograms: width of intervals
+• A retail business wants to understand its customers' spending
+  patterns to support sales and marketing decisions.
+
+• The purchase values (in pounds) of a sample of 200 transactions
+  were recorded.
+
+• Let’s visualise the frequency distribution for this variable using a
+  histogram....
+Histograms: width of intervals
+                      100
+                                                  Narrow intervals
+                      80
+
+
+
+
+          Frequency
+                      60
+
+
+                      40
+
+
+                      20
+
+
+
+                       0
+                            0   3   6    9 12 15 18 21 24 27 30 33 36 39 42 45 47
+                                        The purchase
+                                        Respiratory ratevalues  (inper minute)
+                                                         (breaths
+                                        pounds)
+Histograms: width of intervals
+                      100
+                                               Wider intervals
+                      80
+
+
+
+
+          Frequency
+                      60
+
+
+                      40
+
+
+                      20
+
+
+
+                       0
+                            0   5    10   15    20   25   30    35   40      45   50
+                                    The purchase
+                                    Respiratory ratevalues  (inper minute)
+                                                     (breaths
+                                    pounds)
+Histograms: width of intervals
+                      100
+                                                     Even wider intervals
+                      80
+
+
+
+
+          Frequency
+                      60
+
+
+                      40
+
+
+                      20
+
+
+
+                       0
+                            0   8      16       24      32       40      48
+                                The purchase
+                                Respiratory ratevalues  (inper minute)
+                                                 (breaths
+                                pounds)
+Histograms: width of intervals
+                      100                                                                                  100
+
+
+                      80                                                                                   80
+
+
+
+
+          Frequency
+
+
+
+
+                                                                                               Frequency
+                      60                                                                                   60
+
+
+                      40                                                                                   40
+
+
+                      20                                                                                   20
+
+
+
+                       0                                                                                    0
+                            0   3   6   9 12 15 18 21 24 27 30 33 36 39 42 45 47                                 0        5    10   15    20   25   30   35    40      45   50
+                                         The purchase
+                                        Respiratory rate values
+                                                         (breaths(in
+                                                                   per minute)                                                 The purchase
+                                                                                                                              Respiratory rate values
+                                                                                                                                               (breaths(in
+                                                                                                                                                         per minute)
+                                         pounds)                                                                                pounds)
+
+                                                                      100
+
+
+                                                                      80
+
+
+
+
+                                                          Frequency
+                                                                      60
+
+
+                                                                      40
+
+
+                                                                      20
+
+
+
+                                                                       0
+                                                                            0   8       16     24                    32        40        48
+                                                                                 The purchase
+                                                                                Respiratory ratevalues (inper minute)
+                                                                                                (breaths
+                                                                                    pounds)
+Distribution shapes
+        1.                       2.
+
+
+                   Symmetric      Uniform
+
+
+
+
+        3.                       4.
+
+
+             Positively skewed    Negatively skewed
+Scatter diagram
+• Also called scatter plot or scattergram
+
+• A useful way to visualise the relationship between two numerical
+  variables
+
+• One variable shown on the x-axis, the other variable is shown on
+  the y-axis
+Scatter diagram: example
+• A school uniform manufacturer wants to better understand
+  students' body sizes to improve its product sizing.
+
+• The heights (in cm) and weights (in kg) of 200 secondary school
+  students aged 11–15 were recorded.
+
+• What kind of relationship would you expect to see?
+
+• A scatter diagram can help with this....
+Scatter diagram: example
+                     80
+
+
+                     70
+       Weight (kg)
+                     60
+
+
+                     50
+
+
+                     40
+
+
+                     30
+
+
+                     20
+                          130   140       150       160   170
+                                      Height (cm)
+Visualising time series data
+• A time series plot is a line chart used to show the values of a
+  variable over time
+
+• Time is shown on the horizontal axis
+
+• Values of the variable of interest are shown on the vertical axis
+
+• Let’s see an example.....
+Time series plot: example
+                                        Sales ofof
+                                          Sales  a brand of wine
+                                                   shampoo  over over a 3 year
+                                                                 a 3 year period
+                              700       period
+                              600
+       Total sales (litres)
+
+                              500
+
+                              400
+
+                              300
+
+                              200
+
+                              100
+                                    0               12               24            36
+                                                          Months
+Tips for presenting data
+• Clearly label figures and tables
+   • State the units of measurement
+   • State the sample size in the title of the figure or table
+
+• Present data without distortion
+   – Avoid using three dimensional plots
+   – Be careful about the scale of the axes
+   – Avoid unnecessary use of colour
+
+• Ensure the chart type is appropriate for the data type
+
+                                    KEEP IT SIMPLE!!
+Summary: parts 1 and 2
+• Understand the term ‘variable’
+
+• Identify different data types
+   • Numerical (continuous, discrete)
+   • Categorical (binary, nominal, ordinal)
+• Tables and graphs to represent categorical data (bar chart, pie chart, Pareto
+  chart)
+• Plots to represent numerical data (histogram, scatter plot, time series plot)
+• Understand what a distribution is
+• Recognise good (and bad) practice in presenting data
+

@@ -1,0 +1,68 @@
+                                    Exercises (Week 7)
+
+
+Q1:
+According to a large-scale survey, 75% of residents in England are unhappy with the amount
+of council tax they pay. A random sample of 100 residents is taken. Note: in this question, a
+person is either ‘happy’ or ‘unhappy’.
+      a) What is the mean of the distribution of the sample proportion of residents who are
+         unhappy with the amount of council tax they pay?
+      b) What is the variance and standard error of the sample proportion?
+      c) What is the probability that the sample proportion exceeds 0.8?
+
+
+Q2:
+The admissions team for the MBA programme at a Business School has determined that
+applicants have undergraduate grade point averages that are Normally distributed with
+standard deviation 0.45. This assumes that the undergraduate programmes are graded on a
+seven-point scale. From a random sample of 25 applications from the current year, the
+sample mean grade point average is 2.90.
+      a) Find a 95% confidence interval for the population mean.
+      b) Based on these sample results, a statistician computes a confidence interval for the
+         population mean extending from 2.81 to 2.99. Find the confidence level associated
+         with this interval.
+
+
+Q3.
+What is the most common method to pay a gas bill? An independent commission checked a
+random sample of 500 consumers in a region of the UK and found that 200 people paid
+online using a monthly direct debit, 160 paid online in response to receiving a bill, and the
+remainder paid by other offline methods (e.g. by sending a cheque, using an official pay
+point, over the telephone etc).
+      a) Estimate the proportion of people in the UK population who pay their gas bill using an
+         offline method. Construct a 90% confidence interval for your estimate.
+      b) Estimate the proportion of people who pay by monthly direct debit. Construct a 95%
+         confidence interval for your estimate.
+Q4:
+The following table is taken from a paper which reports the results of a study looking at the
+use of a triage scoring system to prioritise patient care upon arrival at hospital in an
+ambulance:
+
+
+
+
+      a) Calculate a 95% confidence interval for the mean age of people in the adverse event
+         group. Do the same for the ‘no adverse event group’. Do the two confidence intervals
+         overlap each other?
+      b) Identify the variable type for each of the variables listed in the table.
+      c) The table reports characteristics of patients in two groups: those who suffered an
+         adverse event and those who did not. Write a few sentences to draw comparisons
+         between these two groups and to summarise the information for a lay reader.
+
+
+Q5:
+In the field of accountancy, times spent studying by students in the week before professional
+exams follow a Normal distribution with a standard deviation of 8 hours. A random sample of
+4 students was taken in order to estimate the mean study time for the population of all
+students.
+      a) What is the probability that the sample mean exceeds the population mean by more
+         than 2 hours?
+      b) What is the probability that the sample mean differs from the population mean by
+         more than 4 hours?
+      c) Suppose that a second (independent) random sample of 10 students was taken.
+         Without doing any calculations, state whether the probabilities in parts (a) and (b)
+         would be higher, lower or the same for the second sample.
+
+
+                                       END OF QUESTIONS
+

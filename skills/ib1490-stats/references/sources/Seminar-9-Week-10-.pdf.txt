@@ -1,0 +1,70 @@
+                                         Exercises (Week 10)
+
+Q1:
+Look at the data in Sheet 1 of the accompanying Excel spreadsheet. You are given data values
+for three pairs of variables: (x1, y1), (x2, y2) and (x3, y3).
+      a) Calculate Pearson’s correlation coefficient between each (x, y) pair. What do you find?
+            Use Excel for your calculations.
+      b) Use the scatter plot function in Excel to plot the three datasets and comment on your
+            results.
+Q2:
+Following is a random sample of seven (x, y) pairs of data points:
+(1, 5) (3, 7) (4, 6) (5, 8) (7, 9) (3, 6) (5, 7)
+      a) Produce a suitable plot of the data
+      b) Compute the covariance
+      c) Compute Pearson’s correlation coefficient
+      d) Compute Spearman’s correlation coefficient
+How to rank scores:
+Step 1: Write the scores down in order of size, and starting off with the smallest at the left-hand side.
+8 9 9 10 12 13 14 14 14 15 17 21 22 22 22 22
+Step 2: Count the number of scores which are to be ranked. In this case, the group comprises 16 scores.
+Step 3: Below each score, write a number. Start at the left with number 1 and proceed to number off
+each score until you finish with the final score at the right-hand side. The final score should have the
+same number as that found in Step 2.
+8       9       9      10   12      13     14      14   14   15   17     21    22     22     22     22
+1       2       3      4    5       6      7       8    9    10   11     12    13     14     15     16
+
+
+Step 4: Look along the top line of the numbers for any which are the same. These are called tied and
+their ranks, on the bottom line, must reflect the fact. There are two scores of 9, three of 14 and four of
+22.
+Step 5: If there are two numbers in a tie, then the rank given to these two will be halfway between; i.e.
+the ranks will not be a whole number, but something-and-a-half. Three tied numbers will each take the
+value in the middle rank, i.e. a whole number, as will any uneven numbered group of tied scores. The
+two values of 9 tie for ranks 2 and 3, and each will take the value 2.5. The three values of 14, occupying
+ranks 7, 8 and 9, will each take rank 8. The four values of 22, taking ranks 13, 14, 15 and 16, will each
+have rank 14.5.
+
+
+Q3: (From ‘Simple Statistics’ by Frances Clegg)
+See three data sets in the Excel file under Q3. Use scatter plots to decide what kind of
+relationship is shown by the following pairs of scores. Then state whether Pearson’s correlation
+or Spearman’s rho would provide the more appropriate correlation coefficient and calculate by
+hand.
+
+
+Q4:
+Look at the data in Sheet 4 of the accompanying Excel. You have data on the lengths (cm) and
+ages (months) of 190 infants.
+      a) Use an appropriate plot to explore the relationship between age and length. Clearly
+         describe the nature of any apparent relationship.
+      b) Calculate Pearson’s correlation coefficient between age and length. Calculate the
+         coefficient of determination and explain what it means.
+      c) Fit a simple linear regression model to investigate the relationship between age and
+         length. Is age a predictor of an infant’s length? Write down the form of the fitted model
+         and a sentence to explain what it means in simple terms.
+      d) Provide the 95% confidence interval for the estimate of the slope coefficient. The
+         formula for the residual standard deviation is:
+
+                                                           ∑(𝑦 − 𝑦̂)2
+                                                𝑠𝑟𝑒𝑠 = √
+                                                             𝑛−2
+      e) Test whether the slope coefficient is different from 0.
+      f) Use the data analysis package in Excel (ToolPak) to check your results.
+      g) Produce three plots: a scatter plot of the predicted values (x-axis) against the model
+         residuals (y-axis), a scatter plot of x values (x-axis) and the residuals, and the histogram
+         of the residuals. Comment on whether the model assumptions appear to be satisfied.
+
+
+                                           END OF QUESTIONS
+

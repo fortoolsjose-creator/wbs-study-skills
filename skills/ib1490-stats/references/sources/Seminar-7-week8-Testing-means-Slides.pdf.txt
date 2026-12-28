@@ -1,0 +1,568 @@
+Seminar 7
+   Week 8
+Tests for means
+• The z-test assumes that the data come from a Normal population and
+  the standard deviation is known, or that the sample size is large (CLT).
+
+• The t-test assumes that the data come from a Normal population and
+  the standard deviation is unknown (the sample size is small).
+
+• Since the t test and the z test give practically identical results for large
+  samples, you may as well use the t test in all cases.
+Q1 A chemical process has produced, on average, 800 tons of chemical per day. The daily yields for the past week are
+785, 805, 790, 793 and 802 tons. Do these data indicate that the average yield is different to 800 tons? Test at the 5%
+level of significance.
+Q1 A chemical process has produced, on average, 800 tons of chemical per day. The daily yields for the past week are
+785, 805, 790, 793 and 802 tons. Do these data indicate that the average yield is different to 800 tons? Test at the 5%
+level of significance.
+
+
+Step 1: H0: A mean of 800 tons of chemical is produced each day: (μ = 800)
+
+Step 2: H1: The mean chemical produced each day is not equal to 800 tons: (μ ≠ 800)
+
+Step 3: Assume that the null hypothesis, H0, is true.
+Q1 A chemical process has produced, on average, 800 tons of chemical per day. The daily yields for the past week are
+785, 805, 790, 793 and 802 tons. Do these data indicate that the average yield is different to 800 tons? Test at the 5%
+level of significance.
+
+
+Step 1: H0: A mean of 800 tons of chemical is produced each day: (μ = 800)
+
+Step 2: H1: The mean chemical produced each day is not equal to 800 tons: (μ ≠ 800)
+
+Step 3: Assume that the null hypothesis, H0, is true.
+
+Step 4: Calculate the appropriate value of the test statistic and obtain the corresponding p
+value
+                                                                      800
+
+
+
+                                                        𝑥ҧ − 𝜇0 𝑥ҧ − 𝜇0
+                                                   𝑡=           = 𝑠
+                                                        𝑆𝐸(𝑥ҧ ሻ
+                                                                    𝑛        5
+Q1 A chemical process has produced, on average, 800 tons of chemical per day. The daily yields for the past week are
+785, 805, 790, 793 and 802 tons. Do these data indicate that the average yield is different to 800 tons? Test at the 5%
+level of significance.
+
+
+Step 1: H0: A mean of 800 tons of chemical is produced each day: (μ = 800)
+
+Step 2: H1: The mean chemical produced each day is not equal to 800 tons: (μ ≠ 800)
+
+Step 3: Assume that the null hypothesis, H0, is true.
+
+Step 4: Calculate the appropriate value of the test statistic and obtain the corresponding p
+value
+                                                                      800
+
+
+
+                                                        𝑥ҧ − 𝜇0 𝑥ҧ − 𝜇0
+                                                   𝑡=           = 𝑠
+                                                        𝑆𝐸(𝑥ҧ ሻ
+                                                                    𝑛        5
+
+
+                                   We still need the sample mean and sample standard deviation
+Q1 A chemical process has produced, on average, 800 tons of chemical per day. The daily yields for the past week are
+785, 805, 790, 793 and 802 tons. Do these data indicate that the average yield is different to 800 tons? Test at the 5%
+level of significance.
+
+
+
+
+Step 4: Calculate the appropriate value of the test statistic and obtain the corresponding p
+value
+                                                               795
+
+
+
+                                                     𝑥ҧ − 𝜇0 𝑥ҧ − 𝜇0
+                                                  𝑡=         = 𝑠            8.3367
+                                                     𝑆𝐸(𝑥ҧ ሻ
+                                                                 𝑛
+Q1 A chemical process has produced, on average, 800 tons of chemical per day. The daily yields for the past week are
+785, 805, 790, 793 and 802 tons. Do these data indicate that the average yield is different to 800 tons? Test at the 5%
+level of significance.
+
+
+
+
+Step 4: Calculate the appropriate value of the test statistic and obtain the corresponding p
+value
+                                                               795
+
+
+
+                                                     𝑥ҧ − 𝜇0 𝑥ҧ − 𝜇0
+                                                  𝑡=         = 𝑠            8.3367
+                                                     𝑆𝐸(𝑥ҧ ሻ
+                                                                 𝑛
+
+                 One-tailed?                              795 − 800
+                                                     𝑡=               = −1.34
+                 DF?                                      8.3367Τ 5
+Q1 A chemical process has produced, on average, 800 tons of chemical per day. The daily yields for the past week are
+785, 805, 790, 793 and 802 tons. Do these data indicate that the average yield is different to 800 tons? Test at the 5%
+level of significance.
+
+
+
+
+Step 4: Calculate the appropriate value of the test statistic and obtain the corresponding p
+value
+
+
+Two-tailed
+                                      795 − 800
+                                 𝑡=               = −1.34
+DF=4                                  8.3367Τ 5
+
+
+               𝑃(𝑇 > 1.34ሻ > 𝑃(𝑇 > 1.533ሻ = 0.1
+
+
+                   Two-tailed test -> p > 0.2
+Q1 A chemical process has produced, on average, 800 tons of chemical per day. The daily yields for the past week are
+785, 805, 790, 793 and 802 tons. Do these data indicate that the average yield is different to 800 tons? Test at the 5%
+level of significance.
+
+
+
+
+Step 4: Calculate the appropriate value of the test statistic and obtain the corresponding p
+value
+
+
+
+                 Two-tailed                              795 − 800
+                                                    𝑡=               = −1.34
+                 DF=4                                    8.3367Τ 5
+
+
+                                      𝑃(𝑇 > 1.34ሻ > 𝑃(𝑇 > 1.533ሻ = 0.1
+
+                                            Two-tailed test -> p > 0.2
+
+
+           Step 5: We therefore have no evidence that mean daily chemical production is not equal to 800 tons.
+Q2 Carry out t-tests on the following sets of data. In each case assume a two-tailed hypothesis and a 5% level of
+significance.
+a) Do the test by hand for the independent samples:
+     Set A: 3, 5, 2, 4, 6, 2, 7
+     Set B: 9, 25, 4, 16, 36, 4, 49
+b) Do the test in Excel for the independent samples:
+     Set A: 3, 8, 4, 6, 9, 2, 12
+     Set B: 6, 14, 8, 4, 16, 7, 19
+c) Use the data in part (b), but treat as if related (paired). You can do it by hand or in Excel. Compare the two values of
+t you obtain. Discuss.
+Q2 Carry out t-tests on the following sets of data. In each case assume a two-tailed hypothesis and a 5% level of
+significance.
+Do the test by hand for the independent samples:
+     Set A: 3, 5, 2, 4, 6, 2, 7
+     Set B: 9, 25, 4, 16, 36, 4, 49
+
+
+Step 1: H0: The population means are the same in the two groups (i.e. μA = μB)
+
+Step 2: H1: The population means are not the same in the two groups (i.e. μA ≠ μB)
+
+Step 3: Assume that H0 is true
+Q2 Carry out t-tests on the following sets of data. In each case assume a two-tailed hypothesis and a 5% level of
+significance.
+Do the test by hand for the independent samples:
+     Set A: 3, 5, 2, 4, 6, 2, 7
+     Set B: 9, 25, 4, 16, 36, 4, 49
+
+
+Step 1: H0: The population means are the same in the two groups (i.e. μA = μB)
+
+Step 2: H1: The population means are not the same in the two groups (i.e. μA ≠ μB)
+
+Step 3: Assume that H0 is true
+
+
+
+
+                                                𝑥ҧ1 − 𝑥ҧ2
+                                           𝑡=
+                                              𝑆𝐸 𝑥ҧ1 − 𝑥ҧ2
+Q2 Carry out t-tests on the following sets of data. In each case assume a two-tailed hypothesis and a 5% level of
+significance.
+Do the test by hand for the independent samples:
+     Set A: 3, 5, 2, 4, 6, 2, 7
+     Set B: 9, 25, 4, 16, 36, 4, 49
+
+
+Step 1: H0: The population means are the same in the two groups (i.e. μA = μB)
+
+Step 2: H1: The population means are not the same in the two groups (i.e. μA ≠ μB)
+
+Step 3: Assume that H0 is true
+Step 4: Calculate the appropriate value of the test statistic and obtain the corresponding p value
+
+
+
+
+                                                  𝑥ҧ1 − 𝑥ҧ2
+                                             𝑡=
+                                                𝑆𝐸 𝑥ҧ1 − 𝑥ҧ2
+Q2 Carry out t-tests on the following sets of data. In each case assume a two-tailed hypothesis and a 5% level of
+significance.
+Do the test by hand for the independent samples:
+     Set A: 3, 5, 2, 4, 6, 2, 7
+     Set B: 9, 25, 4, 16, 36, 4, 49
+
+
+Step 1: H0: The population means are the same in the two groups (i.e. μA = μB)
+
+Step 2: H1: The population means are not the same in the two groups (i.e. μA ≠ μB)
+
+Step 3: Assume that H0 is true
+Step 4: Calculate the appropriate value of the test statistic and obtain the corresponding p value
+
+
+
+
+                                                  𝑥ҧ1 − 𝑥ҧ2    4.14 − 20.43
+                                             𝑡=              =
+                                                𝑆𝐸 𝑥ҧ1 − 𝑥ҧ2   𝑆𝐸 𝑥ҧ1 − 𝑥ҧ2
+ Q2 Carry out t-tests on the following sets of data. In each case assume a two-tailed hypothesis and a 5% level of
+ significance.
+ Do the test by hand for the independent samples:
+      Set A: 3, 5, 2, 4, 6, 2, 7
+      Set B: 9, 25, 4, 16, 36, 4, 49
+
+Step 4: Calculate the appropriate value of the test statistic and obtain the corresponding p value
+
+
+
+                                                                 1   1
+                                            𝑆𝐸 𝑥ҧ1 − 𝑥ҧ2 = 𝑠       +
+                                                                 𝑛1 𝑛2
+
+
+                                          (𝑛1 −1ሻ 𝑠1 2 + (𝑛2 −1ሻ 𝑠2 2
+                                    𝑠=                                = 12.22215
+                                                 𝑛1 + 𝑛2 − 2
+
+
+                                              1   1                     1 1
+                         𝑆𝐸 𝑥ҧ1 − 𝑥ҧ2 = 𝑠       +   = 12.22215           +  = 6.533014
+                                              𝑛1 𝑛2                     7 7
+
+                                                     𝑡 = −2.49
+Q2 Carry out t-tests on the following sets of data. In each case assume a two-tailed hypothesis and a 5% level of
+significance.
+Do the test by hand for the independent samples:
+     Set A: 3, 5, 2, 4, 6, 2, 7
+     Set B: 9, 25, 4, 16, 36, 4, 49
+
+
+Step 1: H0: The population means are the same in the two groups (i.e. μA = μB)
+
+Step 2: H1: The population means are not the same in the two groups (i.e. μA ≠ μB)
+
+Step 3: Assume that H0 is true
+Step 4: Calculate the appropriate value of the test statistic and obtain the corresponding p value
+
+
+
+
+                                                  𝑥ҧ1 − 𝑥ҧ2    4.14 − 20.43
+                                             𝑡=              =
+                                                𝑆𝐸 𝑥ҧ1 − 𝑥ҧ2     6.533014
+                       One-tailed?
+                                            𝑡 = −2.49
+                       DF?
+Q2 Carry out t-tests on the following sets of data. In each case assume a two-tailed hypothesis and a 5% level of
+significance.
+Do the test by hand for the independent samples:
+     Set A: 3, 5, 2, 4, 6, 2, 7
+     Set B: 9, 25, 4, 16, 36, 4, 49
+
+
+Step 1: H0: The population means are the same in the two groups (i.e. μA = μB)
+
+Step 2: H1: The population means are not the same in the two groups (i.e. μA ≠ μB)
+
+Step 3: Assume that H0 is true
+
+Step 4: Calculate the appropriate value of the test statistic
+and obtain the corresponding p value
+
+
+            Two-tailed
+                                     𝑡 = −2.49
+            DF=(7-1)+(7-1)=12
+ 2.49 lies between 2.179 and 2.681 which correspond to
+ P values 0.025 and 0.010
+
+ Two tailed test: 0.02 < P < 0.05
+Q2 Carry out t-tests on the following sets of data. In each case assume a two-tailed hypothesis and a 5% level of
+significance.
+Do the test by hand for the independent samples:
+     Set A: 3, 5, 2, 4, 6, 2, 7
+     Set B: 9, 25, 4, 16, 36, 4, 49
+
+
+Step 1: H0: The population means are the same in the two groups (i.e. μA = μB)
+
+Step 2: H1: The population means are not the same in the two groups (i.e. μA ≠ μB)
+
+Step 3: Assume that H0 is true
+Step 4: Calculate the appropriate value of the test statistic and obtain the corresponding p value
+
+
+Step 5: Two tailed test: 0.02 < P < 0.05. We conclude that we have evidence of a difference between the means
+of the two groups.
+Q2 Carry out t-tests on the following sets of data. In each case assume a two-tailed hypothesis and a 5% level of
+significance.
+Do the test in Excel for the independent samples:
+     Set A: 3, 8, 4, 6, 9, 2, 12
+     Set B: 6, 14, 8, 4, 16, 7, 19
+Data analysis toolpak Add-ins
+
+
+
+
+                                21
+22
+23
+1
+2   C   D               E                    F
+3
+4                           E4                   F4
+5                           E5                   F5
+6                           E6                   F6
+7
+8
+9                (𝑛  −1ሻ 𝑠  2 + (𝑛 −1ሻ 𝑠 2
+                   1      1       2     2
+            𝑠2 =
+                        𝑛1 + 𝑛2 − 2
+1
+2
+3
+4   E4   F4
+5   E5   F5
+6   E6   F6
+7
+8
+9
+1
+2
+3
+4                                E4             F4
+5                                E5             F5
+6                                E6             F6
+7
+8
+9
+
+
+
+           𝑥ҧ1 − 𝑥ҧ2                    1   1
+    𝑡=                = (𝑥ҧ1 −𝑥ҧ2 ሻ/𝑠     +
+         𝑆𝐸 𝑥ҧ1 − 𝑥ҧ2                   𝑛1 𝑛2
+1
+2
+3
+4   E4    F4
+5   E5    F5
+6   E6    F6
+7   E7    F7
+8   E8    F8
+9   E9    F9
+    E10   F10
+Q2 Carry out t-tests on the following sets of data. In each case assume a two-tailed hypothesis and a 5% level of
+significance.
+
+Use the data in part (b), but treat as if related (paired). You can do it by hand or in Excel. Compare the two values of t
+you obtain. Discuss.
+Part b
+
+
+
+
+         Part c
+Q3
+ Table: Differences in mean BMI, mean weight (kg), and mean length (cm) at 24 months in [a] study of [the]
+ effect of [a] home based early intervention on BMI in children
+
+
+
+
+We will focus on the comparison of the mean weight in the two groups (i.e. intervention versus control). From
+the information in the table, we can derive the standard error of the difference between the two means. It is
+roughly 0.148*.
+Q3
+
+
+
+
+Use the information in the table and the derived standard error of the difference between the means to carry
+out a two sample t test (i.e. a t test for independent samples) to compare the mean weight in the intervention
+and the control groups. Note that you already know what P value you are aiming to get since the authors
+reported this. You will need to report your P value in a range since the results corresponding to the large
+number of degrees of freedom are not reported exactly in statistical tables.
+Q3
+
+
+
+
+Step 1: Define the null hypothesis. H0: There is no difference in the mean weight between the intervention group and
+the control group
+
+Step 2: Define the alternative hypothesis. H1: There is a difference in the mean weight between the intervention group
+and the control group
+
+Step 3: Assume that the null hypothesis is true.
+Q3
+
+
+
+
+                                                                  SE of the difference=?
+
+
+
+
+Step 4: Calculate the test statistic and corresponding p value.
+
+
+
+                                    ഥ𝟏 − 𝒙
+                                    𝒙    ഥ𝟐
+                             𝐭=
+                                  𝑺𝑬 𝒙ഥ𝟏 − 𝒙
+                                           ഥ𝟐
+Q3
+
+
+
+
+                                                                       SE of the difference=?
+
+                                                                     (1 - )100% CI: estimate  t ,/2 SE
+
+
+Step 4: Calculate the test statistic and corresponding p value.
+                                                                     −0.46 = −0.17 − 𝑡𝑣,𝛼 𝑆𝐸
+                                                                                            2
+
+                                    ഥ𝟏 − 𝒙
+                                    𝒙    ഥ𝟐                       (𝑣 = 249 + 234 − 2 = 481, 𝛼/2 = 0.025)
+                             𝐭=
+                                  𝑺𝑬 𝒙ഥ𝟏 − 𝒙
+                                           ഥ𝟐
+                                                                      −0.46 = −0.17 − 1.96 × 𝑆𝐸
+
+
+                                                                            −0.46 + 0.17
+                                                                       𝑆𝐸 =              = 0.148
+                                                                               −1.96
+Q3
+
+
+
+
+                                                                        SE of the difference=?
+
+                                                                      (1 - )100% CI: estimate  t ,/2 SE
+
+
+Step 4: Calculate the test statistic and corresponding p value.
+                                                                      −0.46 = −0.17 − 𝑡𝑣,𝛼 𝑆𝐸
+                                                       ഥ𝟏 − 𝒙
+                                                       𝒙    ഥ𝟐                               2
+                                                  𝐭=
+                                                     𝑺𝑬 𝒙ഥ𝟏 − 𝒙
+                                                              ഥ𝟐   (𝑣 = 249 + 234 − 2 = 481, 𝛼/2 = 0.025)
+
+
+                                                                       −0.46 = −0.17 − 1.96 × 𝑆𝐸
+
+
+                                                                             −0.46 + 0.17
+                                                                        𝑆𝐸 =              = 0.148
+                                                                                −1.96
+Q3
+
+
+
+
+Step 4: Calculate the test statistic and corresponding p value.
+
+
+
+                                            𝑥ҧ −𝑥ҧ        12.98−13.15
+                                      t = 𝑆𝐸 1𝑥ҧ −2𝑥ҧ =      0.148
+                                                                      = −1.149
+                                              1      2
+
+
+
+
+                                                  𝐷𝐹 = 249+234−2 = 481
+
+                 𝑡 = 1.149 < 1.282 𝑃 − 𝑣𝑎𝑙𝑢𝑒 𝑜𝑓 0.1 ⇒ 𝑡𝑤𝑜 − 𝑡𝑎𝑖𝑙𝑒𝑑 𝑝 − 𝑣𝑎𝑙𝑢𝑒 𝑖𝑠 0.2
+Q3
+
+
+
+
+ Step 5: Interpret the evidence
+ We conclude that we have no evidence to reject the null hypothesis and that we therefore have no evidence of a
+ difference in the mean weights between the groups.
+Q3
+
+
+
+
+Look at the 95% confidence interval for the difference in mean weights between the intervention and the control
+groups. Explain how you can tell from this CI that the comparison was not statistically significant at the 5% level.
+Q3
+
+
+
+
+Look at the confidence interval for the difference in mean age (months). What is wrong with it?
+Q4:
+
+Decide whether a paired t test or an independent samples t test (i.e. two sample t test)
+would be appropriate for the following scenarios:
+a) A comparison of heights in a study of twins where one twin is in the experimental group (let’s call this group A) and
+   the other twin is in the control group (let’s call this group B).
+
+b) An analysis of differences in exam marks obtained by boys and girls in a particular year, with a view to showing that
+   one of the sexes obtained better marks.
+
+c) ‘Before’ and ‘after’ scores obtained from a group of people who only participated in an experiment once.
+Q5: In the Excel file for this seminar you will find the marks of 600 girls and 800 boys in a large mixed school. Are
+these boys better at the subject than these girls? Consider whether the obtained statistical result translates into
+something meaningful in the real-world context.
+Q5: In the Excel file for this seminar you will find the marks of 600 girls and 800 boys in a large mixed school. Are
+these boys better at the subject than these girls? Consider whether the obtained statistical result translates into
+something meaningful in the real-world context.
+Q5: In the Excel file for this seminar you will find the marks of 600 girls and 800 boys in a large mixed school. Are
+these boys better at the subject than these girls? Consider whether the obtained statistical result translates into
+something meaningful in the real-world context.
+Q5: In the Excel file for this seminar you will find the marks of 600 girls and 800 boys in a large mixed school. Are
+these boys better at the subject than these girls? Consider whether the obtained statistical result translates into
+something meaningful in the real-world context.
+
+
+
+
+                                       𝑥ҧ1 − 𝑥ҧ2                      1   1
+       p-value                    𝑡=              = (𝑥ҧ1 −𝑥ҧ2 ሻ/𝑠       +
+                                     𝑆𝐸 𝑥ҧ1 − 𝑥ҧ2                     𝑛1 𝑛2
+
+     When the sample size is large, statistical tests tend to produce significant result.
+
+     However, statistical significance does not necessarily mean practical significance
+

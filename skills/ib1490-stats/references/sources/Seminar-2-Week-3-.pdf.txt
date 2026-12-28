@@ -1,0 +1,199 @@
+                                             Exercises (Week 3)
+
+Q1     State whether each of the following variables is categorical or numerical. If
+       categorical, give the level of measurement. If numerical, is it discrete or
+       continuous?
+            a. Number of email messages sent daily by a publishing rep
+            b. Actual cost of a student’s textbooks for a given term
+            c. Your monthly mobile phone bill
+            d. University department ranks (professor, associate professor, assistant
+               professor, instructor)
+
+
+
+Q2     Employees were asked to indicate their level of satisfaction with their current job.
+       Responses from a random sample of employees are as follows:
+
+         Very satisfied                                 30
+         Moderately satisfied                           54
+         No opinion                                      6
+         Moderately dissatisfied                        22
+         Very dissatisfied                               7
+
+            a. Modify this table to also show relative frequency and percentage for the five
+               groups
+            b. Using your knowledge about how to ‘present information well’, improve the
+               appearance of this table ready for presentation
+            c. Draw a bar chart to represent this data (note: you can do this by hand,
+               using Excel or any statistical package of your choice)
+
+
+Q3 (Taken from: Newbold et al, ‘Statistics for Business and Economics’, 6th ed)
+
+
+What percent of undergraduate alumni made a donation to their university? The Institutional Research
+Office at one university reported the following percentages for the period from 2001 to 2005. Draw a time
+series plot of the data (by hand, using Excel, or a statistical package of your choice). What action could
+the school take?
+                        Year                                     Percent
+                        2001                                      26.72
+                        2002                                      27.48
+                        2003                                      24.89
+                        2004                                      25.83
+                        2005                                      30.22
+
+
+
+
+Q4 Take a look at the pie chart below. Imagine that you attend a meeting in the Business
+     School and this chart is presented to you in a report. What do you think to it? Critically
+     appraise this figure making a list of things you would improve and things that you
+     think are done well.
+Q5        Exploring histograms
+
+The table below shows the 200 respiratory rates (breaths per minute) that were mentioned in
+the online materials. Follow the instructions on the next three pages to sketch histograms
+showing the frequency distribution for this variable.
+
+
+
+Table 1: Respiratory rates for 200 injured people (measured in breaths per minute)
+
+     4       14      16      18     20      20       22      24       26       30
+     8       14      16      18     20      20       22      24       26       30
+     8       14      16      18     20      20       22      24       26       30
+     8       14      16      18     20      20       22      24       26       31
+     9       15      16      18     20      20       22      24       26       32
+     10      15      16      18     20      20       22      24       27       32
+     10      16      16      18     20      20       22      24       27       32
+     12      16      16      18     20      20       22      24       27       32
+     12      16      16      18     20      20       22      24       28       34
+     12      16      17      18     20      20       22      24       28       34
+     12      16      17      18     20      20       22      24       28       34
+     12      16      17      18     20      20       24      24       28       35
+     12      16      17      18     20      20       24      24       28       35
+     12      16      18      18     20      22       24      24       28       36
+     14      16      18      19     20      22       24      25       28       40
+     14      16      18      20     20      22       24      25       28       40
+     14      16      18      20     20      22       24      25       28       40
+     14      16      18      20     20      22       24      25       30       40
+     14      16      18      20     20      22       24      26       30       40
+     14      16      18      20     20      22       24      26       30       45
+Step 1
+Group the data and count the number of values in each group, i.e. the ‘frequency’ in each group. The
+minimum observed respiratory rate is 4 breaths per minute and the maximum is 45 breaths per minute,
+so groups of width 5 seem like a good idea. Fill in the missing information in the following table using the
+information in Table 1:
+
+
+    Respiratory rate group
+     (breaths per minute)                     Frequency
+                      0–4                         1
+                      5–9                         ?
+                       ?                          ?
+                       ?                          ?
+                       ?                          ?
+                       ?                          ?
+                  30 – 34                        14                             A width of 5 was
+                       ?                          ?                            chosen purely for
+                  40 – 44                         ?                              convenience...
+
+                  45 – 49                         ?
+
+Step 2
+Sketch the bars of the histogram on the plot below using the frequencies from your
+table:
+
+
+
+
+         100
+
+
+         80
+
+
+         60
+
+
+         40
+
+
+         20
+
+
+
+              0
+                  0    5    1 0   1 5   2 0    2 5    3 0   3 5   4 0    4 5    5 0
+                             Respiratory rate (breaths per minute)
+Step 3
+We’re now going to see what happens if we choose groups of different widths, or unequal
+intervals. Using the information in Table 1, fill in the missing values in the table below. As
+before, frequency is just the number of observations in each group. Frequency density
+represents the ‘frequency per unit respiratory rate’ and is calculated as the frequency divided
+by the width of the interval.
+
+
+    Respiratory rate group
+     (breaths per minute)        Width           Frequency        Frequency density
+              0 – 10                11               7               7/11 = 0.64
+              11 – 17               7                ?                     ?
+              18 – 20               3                ?                     ?
+              21 – 24               4                ?                     ?
+              25 – 28               4                23              23/4= 5.75
+              29 – 45              17                ?                     ?
+
+
+Step 4
+Sketch the bars of the histogram for the intervals of unequal width using the frequency densities,
+rather than the frequencies, from the above table.
+
+
+
+
+    20
+
+
+
+     16
+
+
+
+     12
+
+
+
+     8
+
+
+
+     4
+
+
+
+      0
+          0              11        18 21 25 29                        45
+                   Respiratory rate (breaths per minute)
+Step 5
+Now sketch the bars of the histogram for the intervals of unequal width using frequencies,
+rather than the frequency densities, from the table on the previous page. What do you think
+to the shape? Does it look correct?
+
+
+
+
+Step 6
+Compare the three histograms you have drawn. Bearing in mind that these histograms
+represent the same data, what do you think to them? Focus, in particular, on the overall shape
+and note down your thoughts:
+Q6     Interpreting data using appropriate percentages (past exam question)
+
+The following question was asked in the QAM I 2015 summer examination. Think about the
+best way to answer it – many people got into a mess when attempting this question in the
+exam.
+
+
+
+
+                                   END OF QUESTIONS
+

@@ -41,6 +41,27 @@ This skill follows `system-wbs` (study-session variant) with `deep-research-wbs`
 
 Read the topic file before teaching that topic. When a topic file and a source disagree, or a detail is missing, search `references/sources/` with Grep and say what you found. Text from PDFs loses some symbols and all graphs, so the topic files describe the figures. The mock paper and the Seminar 5 question and solution PDFs are images with no text; they are covered in `references/past-papers.md` and `references/topics/04-distributions.md`. Lecture transcripts appear only in condensed form inside the topic files, marked "Lecturer:".
 
+## Week-by-week route
+
+Use this when the student asks for the syllabus or "teach me week N". The official topic list is in `references/sources/Lecture-10-Week-10.pdf.txt` ("Topics covered"). Week numbers come from lecture and seminar file names; week 1 is assigned to the introduction.
+
+| Week | Lecture content | Seminar that week | Topic files |
+|---|---|---|---|
+| 1 | Introduction, the cycle of a statistical investigation | none | 01 |
+| 2 | Data types, charts, Simpson's paradox | 1: Excel | 01 |
+| 3 | Descriptive statistics, start of probability | 2: visualisation | 02, 03 |
+| 4 | Conditional probability, trees | 3: descriptive statistics | 03 |
+| 5 | Binomial, Poisson, Normal, Normal approximation | 4: probability | 04 |
+| 6 | Data collection, sampling, Central Limit Theorem | 5: distributions | 05, 06 |
+| 7 | Confidence intervals | 6: sampling and intervals | 06, 07 |
+| 8 | Hypothesis tests: z, t, chi-squared | 7: tests for means | 08, 09 |
+| 9 | Correlation | 8: proportions and chi-squared | 09, 10 |
+| 10 | Linear regression, exam review | 9: correlation and regression | 11 |
+
+For a week: state its aims in plain words; teach each idea with the Understand mode; then work that week's seminar questions one at a time; end with three check questions and note what to revisit. To practise a topic use the seminar that follows it (the next week's).
+
+Close to the exam, prefer blocks in this order: weeks 6 to 8, then 9 and 10, then 1 to 5, then timed papers.
+
 ## Scope rule
 
 Teach only what the module materials cover. Before using anything beyond them (for example ANOVA, multiple regression diagnostics, Bayesian methods), say what it is, why it is relevant, what it costs, and ask yes or no. Default is no.

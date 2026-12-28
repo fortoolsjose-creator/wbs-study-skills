@@ -124,6 +124,29 @@ The slides give no mean or SD. A curve with mean about 3.48 kg and SD about 0.46
 
 The slide concludes that the parents should be concerned and monitor the weight. A balanced reading: about 1 full-term baby in 9 is this light or lighter, and it is well above the 2.5 kg point the graph marks (1.7% fall below it). Monitoring is sensible; "extraordinary" would overstate it. The reference group is one US population, which may not suit another baby.
 
+## Normal approximation to the Binomial and the Poisson
+
+On the module topic list [L10 slides, "Topics covered"]. The slides in the folder give little detail, so the source of each line is marked.
+
+**Why it works.** A Binomial count is a sum of n values of 0 or 1, so for large samples the CLT makes it roughly bell shaped [Sem6 slide 2]. A Poisson count with a large enough mean is also roughly bell shaped [L8, chi-squared slides].
+
+| Count | Approximating Normal | When it is reasonable |
+|---|---|---|
+| X ~ Bin(n, p) | mean np, variance np(1 − p) | np > 5 and n(1 − p) > 5 [rule used in the module for proportions] |
+| X ~ Pois(λ) | mean λ, variance λ (SD √λ) [L8] | λ "not too small" [L8]; above 5 is a common rule of thumb (outside the materials) |
+
+**Steps:** check the condition; write the Normal; standardise z = (x − mean)/SD; read the table.
+
+**Continuity correction (standard theory, outside the module materials).** A count jumps in whole numbers and the Normal is continuous, so half a unit improves accuracy: P(X ≤ k) uses k + 0.5; P(X > k) uses k + 0.5; P(X ≥ k) uses k − 0.5; P(X < k) uses k − 0.5. Use it if the question or lecturer asks. If you use it, say so. Follow the exam instruction first.
+
+**Binomial example.** X ~ Bin(100, 0.75), find P(X > 80). np = 75 and n(1 − p) = 25, both above 5. Mean 75, SD = √(100 × 0.75 × 0.25) = 4.330. Without correction: z = (80 − 75)/4.330 = 1.15, P = 1 − 0.8749 = 0.125 (matches the proportion method in Sem6 Q1). With correction: z = 1.27, P = 0.102. Exact Binomial: 0.0995.
+
+**Poisson example (made up for practice).** X ~ Pois(25), find P(X ≤ 30). SD = 5. Without correction: z = 1.00, P = 0.841. With correction: z = 1.10, P = 0.864. Exact: 0.863.
+
+**Trap:** the SD is √(np(1 − p)) or √λ. Do not divide by √n for a count.
+
+---
+
 ## 6. Past exam question on the Normal distribution (2018/19 Q1) [L6 slides 26 to 35]
 
 **Context.** A large technology company receives a huge number of applications and wants to sift candidates quickly for assessment centres, focusing on technical staff with at least a degree. An HR representative suggests an IQ test because she recalls that higher IQ is associated with better job performance in technical roles. Management want an in-house check first: a random sample of 325 technical employees took an IQ test.

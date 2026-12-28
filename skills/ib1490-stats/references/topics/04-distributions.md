@@ -143,6 +143,9 @@ On the module topic list [L10 slides, "Topics covered"]. The slides in the folde
 
 **Poisson example (made up for practice).** X ~ Pois(25), find P(X ≤ 30). SD = 5. Without correction: z = 1.00, P = 0.841. With correction: z = 1.10, P = 0.864. Exact: 0.863.
 
+**Practise (made up; try before reading the answers).** (1) X ~ Bin(200, 0.4): P(X < 70)? (2) X ~ Pois(36): P(X > 45)?
+Answers without correction: (1) mean 80, SD 6.93, z = −1.44, P = 0.075. (2) mean 36, SD 6, z = 1.50, P = 0.067.
+
 **Trap:** the SD is √(np(1 − p)) or √λ. Do not divide by √n for a count.
 
 ---

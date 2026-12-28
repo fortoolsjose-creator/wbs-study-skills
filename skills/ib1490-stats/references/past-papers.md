@@ -1,6 +1,6 @@
 # Past paper (January 2022) and mock paper, with worked solutions
 
-No official solutions were in the course folder. These solutions were written for this skill and every number was recomputed in Python. Treat the wording of interpretations as a model to learn from, and check anything marked CHECK with the module forum.
+No official solutions for these two papers were in the course folder (the 2018/19 paper, with official marking, is in `past-paper-2018-19.md`). These solutions were written for this skill and every number was recomputed in Python. Treat the wording of interpretations as a model to learn from, and check anything marked CHECK with the module forum.
 
 Tutor rule: show a question first, wait for the student's attempt, then reveal the solution.
 
@@ -104,7 +104,11 @@ A two-sided test on whether mean house insurance cost differs between under-40s 
 **Solution.** The alternative hypothesis allows a difference in either direction (μ1 ≠ μ2). It is appropriate because the question is whether the mean costs differ, with no direction specified in advance.
 
 **c) State which test and deduce the P value (7).**
-**Solution.** Independent two-sample t test (two separate groups; df = n1 + n2 − 2 = 56 + 38 − 2 = 92). H0: μ1 = μ2, H1: μ1 ≠ μ2. Use |t| = 6.435. The t table (read at the nearest df below 92) shows this is far beyond even the smallest tail area listed, so P < 0.001. Strong evidence that mean cost differs; the negative sign shows the first group's mean (under 40, if listed first) is lower.
+**Solution.**
+Test: independent two sample t test (two separate groups; df = n1 + n2 − 2 = 56 + 38 − 2 = 92).
+H0: μ1 = μ2 (mean house insurance cost is the same for under-40s and 40 and over). H1: μ1 ≠ μ2.
+P value: the booklet has no row for 92, so read the nearest rows, 60 and 120. |t| = 6.435 is beyond the largest column (α = 0.0005: 3.460 at df 60, 3.373 at df 120). So one tail is below 0.0005, and doubled, P < 0.001.
+Conclusion: there is very strong evidence that mean house insurance cost differs between clients under 40 and those 40 and over. The negative sign means the first group in the calculation has the lower mean; if that is the under-40s, they pay less on average.
 
 **d) Assumptions (3).**
 **Solution.** Observations independent (within and between groups); the cost is approximately Normally distributed in each group (large samples help through the CLT); the two populations have equal variances.

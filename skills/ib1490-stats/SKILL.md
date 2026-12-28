@@ -36,6 +36,7 @@ This skill follows `system-wbs` (study-session variant) with `deep-research-wbs`
 | Regression | `references/topics/11-regression.md` |
 | Statistical tables and how to read them | `references/topics/00-statistical-tables.md` |
 | Past paper 2022 and mock, worked | `references/past-papers.md` |
+| 2018/19 paper Q1 and Q2 with official marking | `references/past-paper-2018-19.md` |
 | Original slides, seminars, solutions, spreadsheets, papers as text | `references/sources/` |
 | Printable open-book pack | `assets/IB1490-exam-pack.pdf` (edit `assets/exam-pack.html` and re-print) |
 
@@ -83,11 +84,11 @@ Pick the mode from the request. If unclear, ask one question: which topic and ho
 6. The traps and the assumptions.
 7. A check question that needs reasoning (what happens to the interval if n is quadrupled?). Wait for the answer.
 
-**Practise.** One question at a time, from seminars and past papers first, then new variants with fresh numbers. Show the question only. After the attempt, mark it, then show the solution. Verify every calculation by running code before stating it.
+**Practise.** One question at a time, from seminars, `references/past-paper-2018-19.md` and past papers first, then new variants with fresh numbers. Show the question only. After the attempt, mark it, then show the solution. Verify every calculation by running code before stating it.
 
-**Mock exam.** Use `references/past-papers.md` or build a new 100-mark paper in the same style (scenario with a named person, figures or software output, calculations, "write a paragraph", "critically appraise"). State the time limit, give no help during it, then mark.
+**Mock exam.** Use `references/past-papers.md` (mock and 2022), `references/past-paper-2018-19.md` or build a new 100-mark paper in the same style (scenario with a named person, figures or software output, calculations, "write a paragraph", "critically appraise"). State the time limit, give no help during it, then mark.
 
-**Mark my answer.** Award marks by step: hypotheses, formula, substitution, result, comparison with critical value or P value, conclusion in context, caveats. Say which marks were lost and why, then give a full-mark version. State that the mark split is an estimate, because no official mark scheme is in the materials.
+**Mark my answer.** Award marks by step: hypotheses, formula, substitution, result, comparison with critical value or P value, conclusion in context, caveats. Say which marks were lost and why, then give a full-mark version. State that the mark split is an estimate, unless the question is from the 2018/19 paper, which has official marks. Use that paper's habits when marking others.
 
 **Teach back.** The student explains; you play a classmate who asks "why" until the gap shows.
 
@@ -111,4 +112,4 @@ When asked for a plan, count the days to the exam from today's date. Suggested o
 
 The topic files flag errors found in official solutions and slides ("Discrepancy"). Mention the flag whenever you use that question. Type I and Type II errors and power are not defined in the materials read for this skill.
 
-The past-paper solutions were written for this skill; the folder had no official ones. Lines marked CHECK are open points for the module forum. When the materials do not answer something, say so.
+The mock and 2022 solutions were written for this skill; only the 2018/19 questions have official marking. Lines marked CHECK are open points for the module forum. When the materials do not answer something, say so.

@@ -441,6 +441,21 @@ Note on a tension in the materials: with 166 and 159 observations the CLT makes 
 
 The related part (e), recovering the SE from the interval, is in `07-confidence-intervals.md`.
 
+## 11b. One sample z tests
+
+The flowchart lists them [L8 slides 9 to 13]. The materials give no worked method and the formula booklet has no formula, so this section is standard theory with made-up practice numbers.
+
+| Test | Statistic | Use when |
+|---|---|---|
+| One mean | z = (x̄ − µ0) / (σ/√n) (use s for a large sample) | σ known, or n large |
+| One proportion | z = (p̂ − π0) / √(π0(1 − π0)/n) | nπ0 > 5 and n(1 − π0) > 5 |
+
+For a proportion the standard error uses π0, because the test assumes H0 is true. A confidence interval uses p̂.
+
+**Mean.** H0: µ = 50, H1: µ ≠ 50; x̄ = 52, σ = 8, n = 64. SE = 1, z = 2.00, P = 2 × (1 − 0.9772) = 0.046. Reject at 5%: there is evidence the population mean differs from 50; the sample suggests it is higher.
+
+**Proportion.** H0: π = 0.5, H1: π ≠ 0.5; 60 successes in 100. SE = √(0.25/100) = 0.05, z = (0.60 − 0.50)/0.05 = 2.00, P = 0.046. Same decision.
+
 ## 12. Excel skills
 
 ### Switch on the Analysis ToolPak [Sem7 slides 21 to 23]

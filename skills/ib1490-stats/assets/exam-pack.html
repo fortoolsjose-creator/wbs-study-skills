@@ -70,6 +70,27 @@ ul,ol{margin:2px 0;padding-left:16px}p{margin:3px 0}.f{font-family:"DejaVu Sans 
 <ol><li><b>Wording:</b> "proves", "definitely", "clearly" are too strong.</li><li><b>Causation:</b> observational data show association. Name a third factor or reverse direction.</li><li><b>Sample:</b> size, random or not, one site, non-response, self-selection, survivor bias.</li><li><b>Measurement:</b> who asked, honesty, definitions, cut-offs.</li><li><b>Test or interval:</b> is there one? Significant is different from important. Non-significant is different from "no effect".</li><li><b>Assumptions</b> checked?</li><li><b>Rewrite</b> the sentence fairly.</li></ol>
 <p><b>Report paragraph for non-statisticians:</b> answer first, two or three numbers with units, plain comparison, how sure we are, one limitation.</p>
 
+<h2>7b. More formulae and methods</h2>
+<h3>Position, shape and charts</h3>
+<p>Position of p-th percentile = (n+1)·p/100 (module rule). Q1: (n+1)/4; median: (n+1)/2; Q3: 3(n+1)/4. Fraction: lower + fraction × (upper − lower). <b>Five-number summary:</b> min, Q1, median, Q3, max. <b>Frequency density</b> = frequency / class width (area = frequency; needed for unequal widths). <b>Log scale:</b> equal steps are equal ratios; say the axis is logarithmic.</p>
+<h3>Data types and association</h3>
+<p>Categorical: binary, nominal, ordinal. Numerical: discrete, continuous. <b>Simpson's paradox:</b> a pattern within groups weakens or reverses when the groups are combined. <b>Mutually exclusive:</b> cannot both happen, P(A∩B)=0. Not the same as independent.</p>
+<h3>Screening tests (S = truly has it, B = test positive)</h3>
+<table><tr><th>Sensitivity</th><th>Specificity</th><th>PPV</th><th>NPV</th></tr><tr><td class="f">P(B|S)</td><td class="f">P(not B|not S)</td><td class="f">P(S|B)</td><td class="f">P(not S|not B)</td></tr></table>
+<h3>Difference between two means</h3>
+<p class="f">CI = (x̄1−x̄2) ± t(n1+n2−2)·SE ; SE from the two sample t formula</p>
+<p class="f">Recover SE from a CI: SE = (upper − estimate)/multiplier</p>
+<p>Zero outside the 95% CI matches P &lt; 0.05.</p>
+<h3>One sample z (standard theory, not in the booklet)</h3>
+<p class="f">mean: z=(x̄−µ0)/(σ/√n) ; proportion: z=(p̂−π0)/√(π0(1−π0)/n)</p>
+<h3>Excel regression output</h3>
+<table><tr><th>Label</th><th>Meaning</th></tr><tr><td>Multiple R / R Square</td><td>|r| / share of variation explained</td></tr><tr><td>Standard Error (top)</td><td>residual SD, s_res</td></tr><tr><td>Significance F</td><td>P value of the F test (H0: slope 0). F = MS reg/MS res = t² of slope</td></tr><tr><td>Coefficients</td><td>intercept a and slope b</td></tr><tr><td>Standard Error, t Stat, P-value</td><td>t = coefficient/SE, df n−2, H0: coefficient 0</td></tr><tr><td>Lower / Upper 95%</td><td>CI for the coefficient</td></tr></table>
+<p>1.75E-50 means 1.75×10⁻⁵⁰: write P &lt; 0.001.</p>
+<h3>Definitions</h3>
+<table><tr><td><b>Population / sample</b></td><td>everyone of interest / the part observed</td></tr><tr><td><b>Parameter / statistic</b></td><td>number describing the population / the sample</td></tr><tr><td><b>Sampling distribution</b></td><td>distribution of a statistic over all possible samples of the same size</td></tr><tr><td><b>Standard error</b></td><td>standard deviation of the sampling distribution</td></tr><tr><td><b>Central Limit Theorem</b></td><td>means of large random samples are about Normal, whatever the population shape</td></tr><tr><td><b>95% confidence interval</b></td><td>the method captures the true value in 95% of repeated samples</td></tr><tr><td><b>Significance level</b></td><td>threshold chosen in advance for rejecting H0</td></tr></table>
+<h3>How marks were awarded (2018/19)</h3>
+<p>Full test name; show the doubling of P; name the t multiplier; conclusion states evidence, difference, variable, groups; write "predicted" in regression equations; reports in plain paragraphs without bullet points.</p>
+
 <h2>8. Traps</h2>
 <ul><li>Hypotheses use µ or π, never x̄ or p̂.</li><li>Divide s by √n for a mean; use σ alone for one individual.</li><li>Pooled p for the test; p̂ itself for the interval.</li><li>One-tail table areas must be doubled.</li><li>Left-of-z table: "more than" needs 1 − Φ.</li><li>P(A|B) and P(B|A) are different.</li><li>Keep 4 significant figures until the end.</li><li>Do not extrapolate a regression line.</li><li>Higher score may mean worse (read the scale).</li></ul>
 

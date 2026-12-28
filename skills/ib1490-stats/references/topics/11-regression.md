@@ -143,6 +143,23 @@ Data > Data Analysis (ToolPak) > Regression. Input Y Range = outcome; Input X Ra
 
 Cell formulas used: `=(sumXY-(sumX*sumY)/n)/(sumX2-sumX^2/n)` slope; `=ybar-b*xbar` intercept; `=T.INV(0.975,n-2)`; `=SQRT(SUM(resid_sq)/(n-2))`; `=sres/SQRT(Sxx)`; `=T.DIST.2T(t,n-2)`.
 
+## 8b. P value of the F test and the test for the intercept
+
+On the official topic list [L10 slides]. The materials show the Excel output; the written steps below are standard theory set out for this skill.
+
+**F test: does the model explain anything?**
+- H0: there is no linear relationship (slope b = 0). H1: b ≠ 0.
+- F = MS regression / MS residual, with df 1 and n − 2. MS = SS / df. A large F means the line explains much more variation than is left over.
+- Read the P value from Excel as **Significance F**. The booklet has no F table, so you will not look it up.
+- In simple regression F = t² of the slope and the two P values are equal.
+- Example (Sem9 Q4): F = 7654.75 / 17.79 = 430.3, Significance F = 1.75E-50, so P < 0.001. "There is very strong evidence of a linear relationship between age and length."
+
+**Intercept test**
+- H0: intercept a = 0. H1: a ≠ 0. t = â / SE(â), df n − 2. Take SE(â) and the P value from the output.
+- 2022 paper: t = −3.278 / 11.987 = −0.27, P = 0.79: no evidence the intercept differs from 0. This says nothing about whether x predicts y; the slope answers that. Interpret the intercept only if x = 0 makes sense.
+
+**Check question:** Excel gives Significance F = 0.0011 in the 2022 output's model. What is the slope P value? (The same, 0.0011.)
+
 ## 9. Causation and limits [L10 slide 24; L9 slide 29]
 
 - Being able to run a regression does not mean you have established causality.

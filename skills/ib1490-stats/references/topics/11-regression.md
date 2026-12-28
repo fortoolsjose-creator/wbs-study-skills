@@ -1,6 +1,6 @@
 # 11. Simple linear regression
 
-Sources: Lecture 10 slides [L10 slide n], Lecture 9 slides [L9 slide n], videos L14 parts 1 and 2 [L14-1], [L14-2], Seminar 9 slides, sheet, solutions and Excel file [Sem9 Q4]. "Lecturer:" marks points added verbally.
+Sources: Lecture 10 slides [L10 slide n], Lecture 9 slides [L9 slide n], videos L14 parts 1 to 4 [L14-1] to [L14-4] with the Excel file for part 4, Seminar 9 slides, sheet, solutions and Excel file [Sem9 Q4]. "Lecturer:" marks points added verbally.
 
 ## 1. What and why
 
@@ -59,7 +59,54 @@ Always write the left-hand side as **predicted** or **average** y. Full marks re
 
 Lecture example [L10 slides 18-22]: predicted babies = 1.63 + 0.038 x mortality. "An increase of 1 in child mortality (per 1000) means an average increase of 0.038 in fertility." R² = 0.747: roughly 75% of the variance of fertility can be predicted by child mortality. (The slide asks "do countries with higher child mortality tend to have higher fertility?")
 
-Small data set in the video: advertising expenditure and sales, 13 companies. Scatter plot shows a strong positive linear pattern, r = 0.943, R² about 89% [L14-1]. The video slides and raw data are not in the materials.
+Small data set in the video: advertising expenditure and sales, 13 companies. Scatter plot shows a strong positive linear pattern, r = 0.943, R² about 89% [L14-1]. The full data and calculation are in section 4b.
+
+## 4b. Lecture worked example: advertising and sales [L14-3, L14-4]
+
+y = sales (£000), x = advertising expenses (£000), 13 companies.
+
+| Company | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| x | 3.828 | 3.654 | 3.696 | 4.406 | 5.401 | 5.804 | 7.010 | 7.714 | 8.426 | 7.453 | 8.475 | 9.210 | 9.345 |
+| y | 39.39 | 43.88 | 58.77 | 44.39 | 68.32 | 59.82 | 68.79 | 87.91 | 85.75 | 76.79 | 88.93 | 87.36 | 96.09 |
+
+**By hand** (lecturer: you will not be asked to do the full fit by hand, Excel does it; understand the process).
+n = 13, Σx = 84.422, Σy = 906.19, Σx² = 603.105, Σxy = 6351.54, Σy² = 67631.07.
+b̂ = (6351.54 − 84.422 × 906.19/13) / (603.105 − 84.422²/13) = **8.51**
+â = ȳ − b̂x̄ = 69.71 − 8.51 × 6.494 = **14.47**
+**Predicted sales = 14.47 + 8.51 × advertising.**
+
+**Slope in words:** "For every additional £1,000 spent on advertising, sales are expected to rise on average by £8,510."
+**Intercept:** x observed only from about 3.65 to 9.35 (£3,650 to £9,350). x = 0 is outside that range and the relationship may not stay linear there, so the intercept has no practical meaning. It is still needed for the line to fit.
+
+**Fit:** r = 0.943, R² = 0.89. About 89% of the variation in sales is explained by the linear relationship with advertising. (The part 4 transcript says "70%" once, a slip.)
+**Why R² works:** with no regression, the baseline prediction for every company is mean sales. Total variation (observed − mean) splits into the regression part (fitted − mean) and the residual part (observed − fitted).
+
+**Excel output**
+
+| | df | SS | MS |
+|---|---|---|---|
+| Regression | 1 | 3970.36 | 3970.36 |
+| Residual | 11 | 493.00 | 44.82 |
+| Total | 12 | 4463.35 | |
+
+F = 88.59, Significance F = 1.3E-06. The model predicts significantly better than using mean sales for every company.
+
+| | Coefficient | SE | t | P-value | 95% CI |
+|---|---|---|---|---|---|
+| Intercept | 14.47 | 6.156 | 2.35 | 0.038 | 0.92 to 28.01 |
+| Advertising | 8.507 | 0.904 | 9.41 | 1.3E-06 | 6.52 to 10.50 |
+
+**Slope test, lecturer's steps:** define the significance level (5%). H0: b = 0 (population slope). H1: b ≠ 0. Assume H0. s_res = √44.82 = 6.695; S_xx = 54.87; SE = 6.695/√54.87 = **0.904** (the transcript says 0.990, a slip). t = 8.507/0.904 = 9.41 with n − 2 = 11 df (one-sample t for a mean uses n − 1). Table: 9.41 is beyond the largest 11 df value, 4.437 (one tail 0.0005), so two-sided p < 0.001. Strong evidence of a relationship; advertising is a significant predictor of sales.
+
+**95% CI:** 8.507 ± 2.201 × 0.904 = (6.52, 10.50). "We are 95% confident the population slope lies between about 6.5 and 10.5."
+
+**Checking assumptions [L14-4].** Excel: Data > Data Analysis > Regression; Input Y = sales, Input X = advertising, tick Labels, choose the output cell, tick Residuals, Residual Plots and Normal Probability Plots. Add the ToolPak if Data Analysis is missing.
+- Histogram of residuals: centred near 0. With 13 points it has gaps and is of limited use.
+- Normal probability plot: better for small samples; points close to the line means approximate Normality. Here they are close enough.
+- Residuals against x: spread seems to shrink as x grows, mostly because of one large residual (+12.9, company 3), a possible outlier. With this sample size there is no clear problem; a bigger sample would be needed to judge.
+
+**If an assumption fails** (the remedies go beyond the module): spread changing with x, try transforming y (for example log y); curvature, a different model is needed (for example adding an x² term).
 
 ## 5. R², coefficient of determination
 

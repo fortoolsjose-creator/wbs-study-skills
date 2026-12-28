@@ -36,6 +36,10 @@ Instalación en Claude Code: copia `skills/system-wbs` a `~/.claude/skills/`. En
 
 Depende de 29 skills de terceros que no están en este repo. La lista con su origen y commit está en `skills/marketing-master-system-wbs/references/skill-map.md`. Instalación en Claude Code: copia `skills/marketing-master-system-wbs` a `~/.claude/skills/`. En claude.ai, sube `marketing-master-system-wbs.skill`.
 
+## ib1490-stats: estudiar el examen de Introduction to Statistics
+
+`skills/ib1490-stats` contiene las guías por tema, el texto de los materiales del curso, el mock y el examen 2022 resueltos y un paquete imprimible para el examen open book. Incluye material de Warwick: mantén el repo privado.
+
 ## Usar las skills en chats nuevos conectados a esta repo
 
 Claude Code carga las skills de proyecto desde `.claude/skills/`. Esta repo lo resuelve así:

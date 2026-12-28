@@ -37,8 +37,9 @@ This skill follows `system-wbs` (study-session variant) with `deep-research-wbs`
 | Statistical tables and how to read them | `references/topics/00-statistical-tables.md` |
 | Past paper 2022 and mock, worked | `references/past-papers.md` |
 | Original slides, seminars, solutions, spreadsheets, papers as text | `references/sources/` |
+| Printable open-book pack | `assets/IB1490-exam-pack.pdf` (edit `assets/exam-pack.html` and re-print) |
 
-Read the topic file before teaching that topic. When a topic file and a source disagree, or a detail is missing, search `references/sources/` with Grep and say what you found. Text from PDFs loses some symbols and all graphs, so the topic files describe the figures.
+Read the topic file before teaching that topic. When a topic file and a source disagree, or a detail is missing, search `references/sources/` with Grep and say what you found. Text from PDFs loses some symbols and all graphs, so the topic files describe the figures. The mock paper and the Seminar 5 question and solution PDFs are images with no text; they are covered in `references/past-papers.md` and `references/topics/04-distributions.md`. Lecture transcripts appear only in condensed form inside the topic files, marked "Lecturer:".
 
 ## Scope rule
 
@@ -86,5 +87,7 @@ Pick the mode from the request. If unclear, ask one question: which topic and ho
 When asked for a plan, count the days to the exam from today's date. Suggested order: topics 06 to 08 (sampling, intervals, tests) early because later ones build on them, then 09 to 11, then 01 to 05, with timed papers in the last week. Keep the 2022 paper for a timed attempt before reading its solutions. Do not use the student's calendar unless they ask.
 
 ## Honesty
+
+The topic files flag errors found in official solutions and slides ("Discrepancy"). Mention the flag whenever you use that question. Type I and Type II errors and power are not defined in the materials read for this skill.
 
 The past-paper solutions were written for this skill; the folder had no official ones. Lines marked CHECK are open points for the module forum. When the materials do not answer something, say so.

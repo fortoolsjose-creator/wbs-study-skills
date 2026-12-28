@@ -1,0 +1,77 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8"><title>IB1490 open-book exam pack</title>
+<style>
+@page{size:A4;margin:11mm}body{font:9.3pt/1.32 Arial,Helvetica,sans-serif;color:#111;margin:0}
+h1{font-size:15pt;margin:0 0 4px}h2{font-size:11.5pt;background:#1d2b4f;color:#fff;padding:3px 7px;margin:10px 0 5px;break-after:avoid}
+h3{font-size:10pt;margin:7px 0 2px;border-bottom:1px solid #999;break-after:avoid}
+table{border-collapse:collapse;width:100%;margin:3px 0;break-inside:avoid}td,th{border:1px solid #888;padding:2px 5px;text-align:left;vertical-align:top}th{background:#e8ecf4}
+ul,ol{margin:2px 0;padding-left:16px}p{margin:3px 0}.f{font-family:"DejaVu Sans Mono",monospace;font-size:8.6pt}.q{background:#f3f3f3;border-left:3px solid #1d2b4f;padding:3px 7px;margin:3px 0;break-inside:avoid}
+</style>
+<h1>IB1490 Statistics: open-book exam pack</h1>
+<p>15 January 2027, 2 hours. About 1.1 minutes per mark. Read every instruction (decimal places, method, "no continuity correction"). Show formula, numbers, result, meaning.</p>
+
+<h2>1. Which method?</h2>
+<table><tr><th>The question is about</th><th>Use</th></tr>
+<tr><td>One mean against a claimed value</td><td>One sample t, df = n − 1</td></tr>
+<tr><td>Means of two separate groups</td><td>Two sample t, df = n1 + n2 − 2</td></tr>
+<tr><td>Same people twice, or matched pairs</td><td>Paired t on the differences, df = n − 1</td></tr>
+<tr><td>Two proportions</td><td>z test (2×2 chi-squared gives X² = z²)</td></tr>
+<tr><td>Association of two categorical variables</td><td>Chi-squared, df = (rows − 1)(cols − 1)</td></tr>
+<tr><td>Linear association of two numerical variables</td><td>Pearson r (check scatter first). Ranks or monotonic curve: Spearman</td></tr>
+<tr><td>Predict y from x</td><td>Simple linear regression</td></tr>
+<tr><td>Plausible range for a mean or proportion</td><td>Confidence interval</td></tr>
+<tr><td>Count of successes in n fixed independent trials, constant p</td><td>Binomial</td></tr>
+<tr><td>Count of events per interval, known average rate</td><td>Poisson</td></tr>
+<tr><td>Continuous, bell-shaped measurement</td><td>Normal</td></tr></table>
+
+<h2>2. Hypothesis test: write these lines every time</h2>
+<ol><li>Define parameters (population µ or π).</li><li>H0: no difference / no association. H1: two-sided unless told otherwise.</li><li>Assume H0; state assumptions.</li><li>Formula, numbers, statistic, df.</li><li>Critical value or P range from tables.</li><li>Reject / do not reject at 5%.</li><li>Context sentence with the size and direction of the difference.</li></ol>
+<div class="q">Reject: "There is evidence at the 5% level that the mean [..] differs between [..] and [..] (t = .., df = .., P = ..); the sample suggests [..] is higher by about [..]."<br>Do not reject: "There is no evidence at the 5% level of a difference in [..]. This does not prove the two are equal."</div>
+<p><b>p value:</b> probability of a result at least as extreme as ours if H0 is true. It is not the probability that H0 is true. <b>Two-sided:</b> H1 allows a difference in either direction.</p>
+<p><b>t table (upper-tail areas):</b> row df, find the columns either side of |t|, double for two-sided, quote a range. <b>Normal table (area to the left):</b> two-sided P = 2 × (1 − Φ(|z|)). <b>Chi-squared:</b> reject if X² &gt; critical value (df 1 at 5%: 3.841).</p>
+
+<h2>3. Formulae</h2>
+<table><tr><th>What</th><th>Formula</th><th>Assumptions / note</th></tr>
+<tr><td>Mean, variance</td><td class="f">x̄ = Σx/n ; s² = Σ(x−x̄)²/(n−1)</td><td>SD = √variance</td></tr>
+<tr><td>Quartiles and outliers</td><td class="f">IQR = Q3−Q1 ; fences Q1−1.5·IQR, Q3+1.5·IQR</td><td>Skew or outliers: median and IQR</td></tr>
+<tr><td>Probability</td><td class="f">P(A∪B)=P(A)+P(B)−P(A∩B) ; P(B|A)=P(A∩B)/P(A)</td><td>Independent: P(A∩B)=P(A)P(B). "At least one" = 1 − P(none)</td></tr>
+<tr><td>Binomial</td><td class="f">P(X=r)=n!/(r!(n−r)!) p^r (1−p)^(n−r)</td><td>State X ~ Bin(n,p)</td></tr>
+<tr><td>Poisson</td><td class="f">P(X=k)=e^−λ λ^k / k!</td><td>mean = variance = λ; match the interval</td></tr>
+<tr><td>Standardise</td><td class="f">z=(x−µ)/σ ; inverse x=µ+zσ</td><td>Sketch and shade first. 95%: µ±1.96σ</td></tr>
+<tr><td>Standard error</td><td class="f">mean: s/√n ; proportion: √(p(1−p)/n)</td><td>SD describes individuals, SE describes estimates</td></tr>
+<tr><td>CI, mean, large n</td><td class="f">x̄ ± z·s/√n</td><td>90%: 1.645 ; 95%: 1.96</td></tr>
+<tr><td>CI, mean, small n</td><td class="f">x̄ ± t(n−1)·s/√n</td><td>data about Normal</td></tr>
+<tr><td>CI, proportion</td><td class="f">p̂ ± z·√(p̂(1−p̂)/n)</td><td>np and n(1−p) above 5</td></tr>
+<tr><td>One sample t</td><td class="f">t=(x̄−µ0)/(s/√n)</td><td>Normal data (or large n)</td></tr>
+<tr><td>Two sample t</td><td class="f">s=√[((n1−1)s1²+(n2−1)s2²)/(n1+n2−2)] ; SE=s√(1/n1+1/n2) ; t=(x̄1−x̄2)/SE</td><td>independent, Normal, equal variances</td></tr>
+<tr><td>Paired t</td><td class="f">t = d̄/(s_d/√n)</td><td>differences about Normal</td></tr>
+<tr><td>Two proportions</td><td class="f">p=(n1p1+n2p2)/(n1+n2) ; SE=√(p(1−p)(1/n1+1/n2)) ; z=(p1−p2)/SE</td><td>pooled p under H0</td></tr>
+<tr><td>Chi-squared</td><td class="f">E=row×col/total ; X²=Σ(O−E)²/E</td><td>use counts, never percentages; large expected counts</td></tr>
+<tr><td>Covariance, Pearson</td><td class="f">cov=Σ(x−x̄)(y−ȳ)/(n−1) ; r=cov/(s_x s_y)</td><td>−1 to 1, linear only</td></tr>
+<tr><td>Spearman</td><td class="f">Pearson applied to the ranks</td><td>ties share the average rank</td></tr>
+<tr><td>Regression</td><td class="f">ŷ=a+bx ; b=Σ(x−x̄)(y−ȳ)/Σ(x−x̄)² = r·s_y/s_x ; a=ȳ−b·x̄</td><td>residual = y − ŷ</td></tr>
+<tr><td>R²</td><td class="f">r² = SS_reg/SS_total</td><td>share of variation in y explained</td></tr>
+<tr><td>Slope test and CI</td><td class="f">t=b/SE(b) ; b ± t(n−2)·SE(b)</td><td>SE(b)=s_res/√S_xx ; s_res=√(Σresid²/(n−2))</td></tr></table>
+
+<h2>4. Interpretation sentences</h2>
+<div class="q"><b>CI:</b> "We are 95% confident that the population mean [..] lies between [..] and [..]."</div>
+<div class="q"><b>r:</b> "There is a [weak/moderate/strong] [positive/negative] linear association between [x] and [y]." <b>r²:</b> "About [..]% of the variation in [y] is explained by its linear relationship with [x]."</div>
+<div class="q"><b>Slope:</b> "Each extra [unit of x] is associated with an average [rise/fall] of [b units of y]." <b>Intercept:</b> predicted y at x = 0; say if 0 is impossible or outside the data.</div>
+<div class="q"><b>Probability:</b> "We would expect about [..] in every 100 [..] to [..], if the model holds."</div>
+<p><b>Comparing intervals:</b> no overlap gives evidence of a difference. A small overlap is inconclusive as a rough guide; a formal test settles it.</p>
+
+<h2>5. Describe a graph</h2>
+<ul><li><b>Distribution:</b> centre, spread, shape (symmetric, right or left skew, number of peaks), outliers.</li><li><b>Box plots:</b> compare medians, box widths, whiskers, outliers, overlap; give values with units.</li><li><b>Scatter:</b> direction, form (linear or curved), strength, outliers, subgroups, range of x.</li><li><b>Bad graph:</b> truncated axis, distorted areas or 3D, unequal bins without frequency density, missing labels or units, too many slices.</li><li>Right skew: mean usually above median.</li></ul>
+
+<h2>6. Assumptions of simple linear regression</h2>
+<table><tr><th>Assumption</th><th>How to check</th></tr><tr><td>Linear relationship</td><td>Scatter plot of y against x</td></tr><tr><td>Independent observations</td><td>How the data were collected</td></tr><tr><td>Residuals about Normal, mean zero</td><td>Histogram or Normal probability plot of residuals</td></tr><tr><td>Constant variance</td><td>Residual plot: even band, no funnel or curve</td></tr></table>
+
+<h2>7. Critically appraise a claim</h2>
+<ol><li><b>Wording:</b> "proves", "definitely", "clearly" are too strong.</li><li><b>Causation:</b> observational data show association. Name a third factor or reverse direction.</li><li><b>Sample:</b> size, random or not, one site, non-response, self-selection, survivor bias.</li><li><b>Measurement:</b> who asked, honesty, definitions, cut-offs.</li><li><b>Test or interval:</b> is there one? Significant is different from important. Non-significant is different from "no effect".</li><li><b>Assumptions</b> checked?</li><li><b>Rewrite</b> the sentence fairly.</li></ol>
+<p><b>Report paragraph for non-statisticians:</b> answer first, two or three numbers with units, plain comparison, how sure we are, one limitation.</p>
+
+<h2>8. Traps</h2>
+<ul><li>Hypotheses use µ or π, never x̄ or p̂.</li><li>Divide s by √n for a mean; use σ alone for one individual.</li><li>Pooled p for the test; p̂ itself for the interval.</li><li>One-tail table areas must be doubled.</li><li>Left-of-z table: "more than" needs 1 − Φ.</li><li>P(A|B) and P(B|A) are different.</li><li>Keep 4 significant figures until the end.</li><li>Do not extrapolate a regression line.</li><li>Higher score may mean worse (read the scale).</li></ul>
+
+<h2>9. My own notes and worked examples</h2>
+<p style="height:120mm;border:1px dashed #aaa"></p>
+</html>

@@ -1,6 +1,6 @@
 # 10. Covariance, Pearson and Spearman correlation, coefficient of determination, correlation vs causation
 
-Sources: Lecture 9 slides [L9 slide n], video L13 part 1 transcript [L13] (part 2 is not in the materials), Seminar 9 slides, sheet, solutions and Excel files [Sem9 Qn], Lecture 10 slides [L10 slide n]. "Lecturer:" marks points added verbally.
+Sources: Lecture 9 slides [L9 slide n], video L13 parts 1 and 2 transcripts [L13], Seminar 9 slides, sheet, solutions and Excel files [Sem9 Qn], Lecture 10 slides [L10 slide n]. "Lecturer:" marks points added verbally.
 
 ## 1. Association between numerical variables
 
@@ -51,7 +51,14 @@ Equivalent hand form (the (n - 1) cancels): r = S_xy / √(S_xx S_yy), with S_xy
 - The **slope of the line does not matter** for r; what matters is how close the points are to a straight line [L13]. "It describes how close the relationship is to a perfect line" [L9 slide 13].
 - Draw an ellipse round the cloud: the narrower it is, the stronger the correlation [L13].
 - Perfect correlations are very rare in practice [L13].
-- No numerical cut-offs for "weak" or "strong" are given in these materials.
+- **How strong is strong?** The lecturer calls 0.7 strong and says it depends on the application: 0.2 between test scores is hardly worth attention, while in behavioural science 0.2 is often noteworthy. There is no fixed cut-off [L13 video part 2].
+
+### Video example: maths and biology marks [L13 video part 2]
+Ten students sit a maths test (x) and a biology test (y). Plot first: the cloud looks linear. r = **0.733**: a fairly strong positive linear association; students with higher maths marks tend to have higher biology marks. r² = 0.54: about **54%** of the variability is explained by the linear association, 46% is not.
+
+Picture for the sign of the covariance: draw lines at x̄ and ȳ. Points top right and bottom left give positive products, points top left and bottom right give negative ones. Mostly positive products mean positive covariance and positive r.
+
+**Confidence interval for ρ.** r is an estimate with a standard error, so an interval can be built. The lecturer says the calculation is for interest or a seminar challenge and not to worry about it.
 
 ### Lecture example [L9 slides 10-15]
 184 countries, 2018: fertility (babies per woman) and child mortality (deaths under age 5 per 1000 born). r = 0.865.
@@ -76,6 +83,8 @@ Sentence: "Countries with higher fertility tend to have higher child mortality."
 - Films featuring Nicolas Cage per year vs swimming pool drownings, 1999-2009: r = 0.666 [L9 slide 22].
 - Per capita margarine consumption vs divorce rate in Maine, 2000-2009: r = 0.992 [L9 slide 23].
 - In silly cases common sense tells you there is no real link. Sometimes it is harder [L9 slide 24].
+**Four explanations for an association between A and B** [L13 video part 2]: (1) chance; (2) A causes B; (3) B causes A; (4) one or more other variables cause both. Ice cream and shark bites: hot weather brings more people to the beach, raising both sales and bites (4).
+
 - The slides say spurious correlations are produced by **something else** affecting the variables [L9 slide 25]:
   - Homelessness and murder rate: level of poverty/unemployment may drive both.
   - Vaccines and autism: children are vaccinated at about the age when symptoms of autism start to appear.
@@ -90,7 +99,7 @@ Sentence: "Countries with higher fertility tend to have higher child mortality."
 
 **What:** Pearson's correlation applied to the **ranks** of the data [Sem9 Q2].
 
-**Why / when:** it measures **monotonic** association, so it handles a curved relationship that keeps going the same way. It cannot handle one that changes direction [Sem9 Q3]. Ranking discards the actual values, so some information and precision are lost [Sem9 Q2].
+**Why / when:** used with **ordinal** (ranked) data, such as strongly agree to strongly disagree; with numerical data and a linear pattern keep Pearson [L13 video part 2]. It measures **monotonic** association, so it handles a curved relationship that keeps going the same way. It cannot handle one that changes direction [Sem9 Q3]. Ranking discards the actual values, so some information and precision are lost [Sem9 Q2].
 
 r_s = Pearson formula applied to rank(x) and rank(y). This is the only method the materials give; use it, especially with ties.
 

@@ -54,7 +54,10 @@ SE(x̄1 − x̄2) is the pooled formula in `08-hypothesis-tests.md`.
 |---|---|---|---|---|
 | 90% | 10% | 5% | 0.95 | 1.64 or 1.645 |
 | 95% | 5% | 2.5% | 0.975 | **1.96** |
+| 98% | 2% | 1% | 0.99 | 2.33 |
 | 99% | 1% | 0.5% | 0.995 | 2.58 |
+
+Beyond the basics [L8 part 2 slides]: the intervals here are **asymptotic** (estimate ± z × SE, rely on large samples). **Exact** intervals (Binomial, Poisson) suit small samples; **bootstrapping** is for complicated statistics and is not expected of beginners.
 
 The Standard Normal table gives the area to the **left**, so for 95% you look up 0.975 inside the table and read z = 1.96. For 0.95 the table has no exact entry (it lies between 1.64 and 1.65); seminar work uses 1.64. (The transcript records "1.6" at one point; use 1.64 or 1.645.)
 

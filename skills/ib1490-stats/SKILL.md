@@ -110,6 +110,6 @@ When asked for a plan, count the days to the exam from today's date. Suggested o
 
 ## Honesty
 
-The topic files flag errors found in official solutions and slides ("Discrepancy"). Mention the flag whenever you use that question. Type I and Type II errors and power are not defined in the materials read for this skill.
+The topic files flag errors found in official solutions and slides ("Discrepancy"). Mention the flag whenever you use that question.
 
 The mock and 2022 solutions were written for this skill; only the 2018/19 questions have official marking. Lines marked CHECK are open points for the module forum. When the materials do not answer something, say so.

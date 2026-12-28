@@ -1,6 +1,6 @@
 # 08. Hypothesis tests: logic, t tests, z tests for proportions, p values
 
-Sources: Lecture 8 slides [L8], Lecture 10 videos part 1 and 2 [L10 video], Lecture 10 slides [L10], Seminar 7 [Sem7], Seminar 8 [Sem8], Formulae and Statistical Tables. Slide numbers are PDF page numbers. "Lecturer:" marks points made on the videos. The chi-squared test of independence is covered in its own topic file; here it appears only where it compares two proportions.
+Sources: Lecture 8 slides [L8], Lecture 9 videos on hypothesis testing parts 1 and 2 [L9 video], Lecture 10 videos part 1 and 2 [L10 video], Lecture 10 slides [L10], Seminar 7 [Sem7], Seminar 8 [Sem8], Formulae and Statistical Tables. Slide numbers are PDF page numbers. "Lecturer:" marks points made on the videos. The chi-squared test of independence is covered in its own topic file; here it appears only where it compares two proportions.
 
 Exam context [L10 slides]: 2 hour open-book paper, 80% of the module, focus on understanding and interpretation. Follow instructions exactly and **show all working**: a calculator answer without steps and formulas earns no marks.
 
@@ -82,7 +82,7 @@ It is **not** the probability that H0 is true, and not the probability that the 
 Critical value route [L10 video part 1]: for a two-sided test put α/2 in each tail; if |t| exceeds the table value for α/2, the statistic is in the **rejection region**, so p < α.
 
 ### Wording of the evidence, as used in the official solutions
-The materials give no formal scale. These are the phrases used:
+The lecture scale is in section 2b. The official solutions use these phrases:
 
 | p value in the solution | Wording | Where |
 |---|---|---|
@@ -100,13 +100,50 @@ The materials give no formal scale. These are the phrases used:
 Lecturer: use a two-sided test even when the sample mean already points one way. If you already knew the direction you would not need to test it [L10 video part 1]. The January 2022 paper asks you to explain what a two-sided test is and why it suits a "is the mean different" question: it allows for a difference in either direction.
 
 ### Errors
-The materials do not define Type I or Type II errors, α as an error rate, or power. The closest content is in the correlation lecture [L9 slides], which calls "a relationship appears when there is none" a **false positive** (potentially serious consequences; spurious correlations are coincidences) and "no correlation shown when a relationship exists" a **false negative**.
+Type I and Type II errors, α, β and power are defined in section 2b [L9 video]. A related idea appears in the correlation lecture [L9 slides], which calls "a relationship appears when there is none" a **false positive** (potentially serious consequences; spurious correlations are coincidences) and "no correlation shown when a relationship exists" a **false negative**.
 
 ### Statistical significance and practical significance
 With large samples, tests tend to produce significant results. A significant difference may be too small to matter [Sem7 Q5]. Always report the **size** of the difference in real units next to the p value.
 
 ### Caveats about the method [L8 slide 18]
 Hypothesis tests come with conditions: know the assumptions of the statistic you use. Testing has fallen somewhat out of favour and alternatives such as Bayesian statistics have grown, yet it remains the most popular way of conducting research.
+
+## 2b. The lecture videos on hypothesis testing [L9 video parts 1 and 2]
+
+**Key messages (lecturer).** We look for **evidence**, never proof. H0 is always "no difference, no effect, no relationship". **Absence of evidence is not evidence of absence**: a large p means "do not reject", never "accept H0"; a real difference may exist that the sample was too small to detect. A small p shows strong evidence that a difference exists and says nothing about its size. With a large sample a trivial difference (0.2 g of cereal) can be significant.
+
+**Lecturer's p value guide.** p is a continuous scale; 0.05 is a convention, so avoid treating 0.049 and 0.051 as opposites.
+
+| p | Wording |
+|---|---|
+| above 0.10 | little or no evidence of a difference or relationship |
+| 0.05 to 0.10 | weak evidence |
+| 0.01 to 0.05 | evidence |
+| below 0.01 | strong evidence |
+| below 0.001 | very strong evidence |
+
+This table is on the L9 part 1 slides (after Bland, 2000). Use it for wording in the exam.
+
+Software showing p = 0.000 means p is below 0.001.
+
+**Worked example: cereal packets (one sample z test).** Target µ = 368 g; σ = 15 g (assumed known); n = 40; x̄ = 372.5 g.
+1. H0: µ = 368. 2. H1: µ ≠ 368. 3. Assume H0.
+4. z = (372.5 − 368) / (15/√40) = **1.90** (two decimals, to match the table). Table: area left of 1.90 = 0.9713, so one tail 0.0287 and **p = 0.0574**.
+5. p is just above 0.05. Black and white answer: the data are consistent with 368 g. **Better answer (lecturer):** the evidence is weak and borderline; recommend testing a larger sample.
+
+**When can the z test be used?** The sample mean is (approximately) Normal if the data are Normal and σ is known, or if n is large (CLT). Small n with σ unknown: use a t test, assuming Normal data. With large n, z and t give practically the same result, so a t test can always be used when the data are Normal.
+
+**One sided tests (lecturer's warning).** A one sided 5% test has a smaller critical value (1.645 against 1.96), so it rejects more easily. Switching to one sided after seeing a result of, say, z = 1.80 is wrong. And if the result falls in the other direction you cannot reject, however extreme it is. Use it only in rare cases where only one direction is possible.
+
+**Type I and Type II errors.**
+| | H0 true | H0 false |
+|---|---|---|
+| Reject H0 | **Type I error** (false positive), probability α | correct, probability 1 − β = **power** |
+| Do not reject H0 | correct | **Type II error** (false negative), probability β |
+
+β depends on the size of effect of interest and the sample size. Courtroom: H0 = innocent; Type I convicts an innocent person; Type II frees a guilty one. The lecturer says this is for completeness and not to worry about calculating β.
+
+**Recording slips:** "p is greater than 0.5" means 0.05; one tail is 0.0287 (heard as 0.087).
 
 ## 3. Reading p values from the tables
 
@@ -272,7 +309,15 @@ d̄ mean of the differences; s_d their standard deviation; n number of **pairs**
 
 **Why it helps:** each subject is its own control, so variation between subjects drops out, the SE shrinks and the test is more able to detect a difference.
 
-The lecture video on the paired test is not among the materials; this section rests on Seminar 7 and the formula sheet.
+The differences must be approximately Normal; the two original sets of measurements do not need to be [L10 video part 3].
+
+### Lecture example: training programme [L10 video part 3]
+11 people timed (seconds) on a task before and after training. d = before − after; d̄ = 2.4, s_d = 1.3091.
+1. H0: µd = 0. 2. H1: µd ≠ 0. 3. Assume H0.
+4. SE = 1.3091/√11 = 0.395; t = 2.4/0.395 = **6.08**, ν = 10.
+5. **p < 0.001**: very strong evidence that the time differs before and after training; the data suggest training reduced it.
+
+Recording slip: the standard error is heard as 0.847; 0.395 is what gives t = 6.08. With no control group, other causes of the improvement (for example practice) are not ruled out (our caveat).
 
 ### Sem7 Q2c: same data treated as paired [Sem7 Q2c; Sem7 slides 31 to 33]
 **Question.** Use the Q2b data but treat them as related. Compare the two t values and discuss.
@@ -321,6 +366,14 @@ p1, p2 sample proportions; n1, n2 sample sizes; p̂ pooled proportion. On the fo
 **Compare z with the chi-squared test:** for a 2 × 2 table they are equivalent: z² = X², same p value [Sem8 Q3].
 
 The z test can only be used with large samples; it is less commonly used than t and chi-squared tests [L8 slide 13].
+
+### Lecture example: voting for proposition A [L11 video part 1]
+30 of 75 men and 31 of 50 women said yes (independent samples).
+1. H0: π1 = π2. 2. H1: π1 ≠ π2. 3. Assume H0.
+4. p1 = 0.40, p2 = 0.62; p̂ = (30 + 31)/125 = 0.488; SE = √(0.488 × 0.512 × (1/75 + 1/50)) = 0.0912; z = (0.40 − 0.62)/0.0912 = **−2.41**.
+5. Area left of 2.41 = 0.9920, so **p = 2 × 0.0080 = 0.016**: evidence that the proportion voting yes differs between men and women; more women said yes.
+
+The sign of z depends only on the order of subtraction. Condition: large samples and proportions not close to 0 or 1, so p1 − p2 is approximately Normal (CLT). Recording slip: "30 out of 70" means 30 of 75.
 
 ### Sem8 Q2: breakfast cereal [Sem8 Q2; Sem8 slides 27 to 35]
 **Question.** A random sample of 100 adults taste a new cereal. 40 of 57 women and 21 of 43 men say they like it.
@@ -443,7 +496,7 @@ The related part (e), recovering the SE from the interval, is in `07-confidence-
 
 ## 11b. One sample z tests
 
-The flowchart lists them [L8 slides 9 to 13]. The materials give no worked method and the formula booklet has no formula, so this section is standard theory with made-up practice numbers.
+The flowchart lists them [L8 slides 9 to 13]. The one mean case is taught on video (cereal example, section 2b). The formula booklet has no formula, so put it in your notes. The proportion case is standard theory; the practice numbers below are made up.
 
 | Test | Statistic | Use when |
 |---|---|---|

@@ -15,6 +15,28 @@ Contents: 1 Meaning · 2 Notation and trees · 3 Rules · 4 Independence · 5 Co
 - In a sentence: "If we repeated this many times under similar conditions, the event would happen in about p of every 100 repeats."
 - Traps: a probability estimated from data is an estimate, and it applies to conditions similar to those in the data. A short run can be far from p.
 
+### 1b. Lecture videos on probability [videos L4.1, L4.2]
+Lecturer: probability, chance and risk mean the same here; write it as words, a percentage or a decimal, from 0 (impossible) to 1 (certain). It is needed for decisions under uncertainty, for probability distributions and for tests ("could this result have happened by chance alone?").
+
+**Terms.** **Experiment (trial):** a well defined procedure with an observable outcome that cannot be predicted perfectly. **Outcome:** one possible result. **Sample space (S):** all possible outcomes. **Event:** a pre-specified collection of outcomes. With equally likely outcomes, P(event) = outcomes in the event / all possible outcomes. More trials give a better estimate (45 heads in 100 gives 0.45; 480 in 1000 gives 0.48).
+
+**Three tosses of a fair coin:** S = HHH, HHT, HTH, THH, HTT, THT, TTH, TTT. P(three heads) = 1/8 = 0.125; P(two heads) = 3/8 = 0.375 (37.5%); P(one head) = 3/8; P(no heads) = 1/8. (The transcript says 7.5% and 0.15, both slips.)
+
+**Three properties to check before combining events**
+| Property | Meaning |
+|---|---|
+| Collectively exhaustive | together the events cover the whole sample space; at least one must happen |
+| Mutually exclusive | they cannot happen together, so P(A and B) = 0 |
+| Independent | one happening does not change the chance of the other |
+
+A and its complement are both exhaustive and mutually exclusive. These are two separate properties (the video blurs the names once). Mutually exclusive events with non-zero probabilities are always **dependent**. Two coin tosses are independent.
+
+**Worked example: big screen TV** (same data as Seminar 4 Q4). 1,000 households: A = planned to buy (250), B = actually bought (300), both 200.
+P(A) = 0.25, P(B) = 0.30, P(A and B) = 0.20, P(A or B) = 0.25 + 0.30 − 0.20 = **0.35**.
+P(B | A) = 0.20/0.25 = **0.80**, different from P(B) = 0.30, so the events are dependent: planning goes with buying.
+P(A | B) = 0.20/0.30 = 0.67 (of buyers, two thirds had planned). Lecturer: this pair is the simple form of **Bayes' theorem**, P(B | A) = P(A | B) P(B) / P(A).
+Lecturer: notation Aᶜ or Ā for the complement; note the spelling "complement". The example is artificial: everyone answered yes or no and nobody dropped out of the follow-up, which a real study would have to deal with.
+
 ## 2. Notation and probability trees
 
 | Symbol | Read as | Meaning |

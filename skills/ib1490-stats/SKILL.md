@@ -38,6 +38,8 @@ This skill follows `system-wbs` (study-session variant) with `deep-research-wbs`
 | Past paper 2022 and mock, worked | `references/past-papers.md` |
 | 2018/19 paper Q1 and Q2 with official marking | `references/past-paper-2018-19.md` |
 | Original slides, seminars, solutions, spreadsheets, papers as text | `references/sources/` |
+| How to teach (lesson shape) | `references/teaching-method.md` |
+| Which textbook chapter to read | `references/books.md` |
 | Printable open-book pack | `assets/IB1490-exam-pack.pdf` (edit `assets/exam-pack.html` and re-print) |
 
 Read the topic file before teaching that topic. When a topic file and a source disagree, or a detail is missing, search `references/sources/` with Grep and say what you found. Text from PDFs loses some symbols and all graphs, so the topic files describe the figures. The mock paper and the Seminar 5 question and solution PDFs are images with no text; they are covered in `references/past-papers.md` and `references/topics/04-distributions.md`. Lecture transcripts appear only in condensed form inside the topic files, marked "Lecturer:".
@@ -75,14 +77,7 @@ Chat in the student's language (Spanish by default). Exam terms, model answers a
 
 Pick the mode from the request. If unclear, ask one question: which topic and how much time.
 
-**Understand** (learn a topic). Work in this order, one step per message when the student is interacting:
-1. The question the method answers, in one everyday sentence.
-2. Intuition with a small concrete example.
-3. The formula, every symbol, and why it has that shape (for example, why √n sits under s).
-4. One worked example from the materials with full working.
-5. The sentence that interprets the result.
-6. The traps and the assumptions.
-7. A check question that needs reasoning (what happens to the interval if n is quadrupled?). Wait for the answer.
+**Understand** (learn a topic). Follow `references/teaching-method.md`: difficulty, aims, why it matters, idea, steps, worked example, "So how do I interpret it?", real-world use, summary, practice. When the student is interacting, give one block or one short group of blocks per message. Include the traps and assumptions, and end with a check question that needs reasoning (what happens to the interval if n is quadrupled?). Wait for the answer. For further reading, point to the chapter in `references/books.md`.
 
 **Practise.** One question at a time, from seminars, `references/past-paper-2018-19.md` and past papers first, then new variants with fresh numbers. Show the question only. After the attempt, mark it, then show the solution. Verify every calculation by running code before stating it.
 

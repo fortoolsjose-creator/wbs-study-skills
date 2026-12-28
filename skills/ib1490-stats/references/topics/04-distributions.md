@@ -32,6 +32,9 @@ Contents: 1 Random variables · 2 Choosing · 3 Binomial · 4 Poisson · 5 Norma
 | more than 4 | X ≥ 5 | 1 − P(X ≤ 4) |
 | at least 2 | X ≥ 2 | 1 − P(0) − P(1) |
 
+### Frequency and probability distributions [videos L5.1, L5.2]
+Lecturer: a **frequency distribution** (also empirical or sample distribution) is the pattern in the sample, shown by a histogram, and is rarely neat. A **probability distribution** is its theoretical counterpart: what we would expect with data from the whole population, which we rarely have. We look at the sample's shape, pick a suitable theoretical model, and use it to estimate probabilities of outcomes, including ones beyond what we observed. For a continuous variable it is called a **probability density function**: density is probability per unit of the variable, so area (width × density) is probability and the total area is 1.
+
 ## 3. Binomial distribution
 
 **What:** the distribution of the number of successes r in a sequence of n independent experiments (trials) when the probability of success in each is p [L5 slide 19].
@@ -65,6 +68,16 @@ With 100,000 daily cases, p = 0.001515:
 
 In a sentence: "On about 88 days in 100 there would be no new case in the school; if national cases double, that falls to about 77 in 100."
 Caveats to raise (critical reasoning): infections spread within a school, so independence is doubtful; a national average may not match local or age-specific risk.
+
+### Lecture videos on the Binomial [video L6.1]
+Lecturer: "success" means the outcome of interest, even a bad one such as death. Conditions: **identical** trials, **two outcomes** each (a Bernoulli trial), **same** probability of success, **independent** trials. The formula is for small to medium n; with large n there are too many terms to add.
+
+**Mean = np. Variance = np(1 − p)**, also written npq with q = 1 − p. SD = √variance.
+
+**Worked example: claustrophobia.** About 10% of people may experience it. Ask two people. Outcomes: yes/yes 0.1 × 0.1 = 0.01; yes/no 0.09; no/yes 0.09; no/no 0.81. So P(X = 0) = 0.81, P(X = 1) = 0.18, P(X = 2) = 0.01, total 1. Mean 0.2, variance 0.18.
+P(at least one) = 1 − P(X = 0) = 1 − 0.81 = **0.19** (the transcript says 0.9, a slip). Lecturer: prefer "1 minus P(none)" when n is large. Write down what you know in symbols first: X ~ Bin(2, 0.1), find P(X ≥ 1).
+
+**Shape.** n = 20, p = 0.5: symmetric, mean 10. n = 20, p = 0.8: left skewed, mean 16. n = 50, p = 0.1: right skewed, mean 5, though the bulk still looks fairly Normal. Larger n, or p near 0.5, makes the shape more symmetric and closer to a Normal.
 
 ## 4. Poisson distribution
 
@@ -100,6 +113,14 @@ In a sentence: "The Poisson model matches the observed pattern closely; a day wi
 **Slide typo:** slide 31 shows "0.000065 × 1542 days = 1"; it should be 0.00065 × 1542 = 1.
 Trap: "never observed" does not mean "impossible".
 
+### Lecture videos on the Poisson [video L6.2]
+Lecturer: used for **rare events** (for example a rare disease per 100,000 people) and, more often, for counts over an interval of time or space. Assumptions: counts in non-overlapping intervals are independent; counts run 0, 1, 2, ...; the mean rate is the same in every interval over the study period; events occur independently and at random. Uses: arrivals at a store on weekday mornings, telephone calls per minute, queueing theory.
+λ is both the mean and the variance, and the only parameter.
+
+**Worked example.** A small business sells high-end items, 3 a day on average. P(5 sales in a day) = e^(−3) × 3^5 / 5! = **0.10**. "The probability that the business sells exactly five items in a day is about 10%, which is not very high."
+**Shape.** λ = 1 and λ = 4 are right skewed; λ = 10 is close to symmetric.
+**Exam warning (lecturer):** always interpret the number in words. A bare 0.1 loses marks.
+
 ## 5. Normal distribution
 
 **What:** the "bell curve": symmetric, with mean = median = mode [L5 slide 7]. Set by μ (centre) and σ (spread).
@@ -124,9 +145,30 @@ The slides give no mean or SD. A curve with mean about 3.48 kg and SD about 0.46
 
 The slide concludes that the parents should be concerned and monitor the weight. A balanced reading: about 1 full-term baby in 9 is this light or lighter, and it is well above the 2.5 kg point the graph marks (1.7% fall below it). Monitoring is sensible; "extraordinary" would overstate it. The reference group is one US population, which may not suit another baby.
 
+### 5.3 Lecture videos on the Normal and Z tables [videos L5.1, L5.2]
+**Properties.** Also called Gaussian or bell curve; symmetric, one peak; mean = median = mode; tails approach the axis and never touch it; fixed by µ and σ (population values). Smaller σ: narrower and taller (mean 100, σ from 15 to 10). Larger σ: flatter and wider (σ = 25). Total area stays 1. Changing µ moves the curve without changing its shape.
+**Why assume Normality:** with µ and σ we know the whole curve and can answer "what proportion is above, below or between" more generally than with sample relative frequencies. µ and σ are estimated from the sample.
+**Standardising** shifts the mean to 0 (x − µ) and rescales the SD to 1 (divide by σ). Example: µ = 5, σ = 2, x = 4 gives z = −0.5.
+**Key z values:** 90% of values within ±1.64 SDs of the mean, 95% within ±1.96 (people often round to 2), 99% within ±2.58.
+
+**Reading the module's Z table (area to the LEFT).** Lecturer: other books tabulate other areas; this module uses the left area, and the table is provided in the exam. Row = z to one decimal, column = second decimal.
+- P(Z < 0.82) = 0.7939.
+- P(Z > 0.82) = 1 − 0.7939 = 0.2061.
+- P(0.82 < Z < 1.46) = 0.9279 − 0.7939 = 0.1340.
+- For continuous variables P(Z ≤ a) = P(Z < a).
+- Negative z is not tabulated: use symmetry, P(Z < −a) = 1 − P(Z < a).
+
+**Worked example: height of 12-year-old girls.** A children's clothing company samples heights (roughly symmetric histogram). Assume Normal with µ = 147 cm, σ = 7.7 cm (estimated from the sample). How unusual is 140 cm or less?
+1. Sketch the curve and shade the left of 140.
+2. z = (140 − 147)/7.7 = −0.91.
+3. P(Z < −0.91) = 1 − P(Z < 0.91) = 1 − 0.8186 = 0.1814.
+4. State the assumption and interpret: "If height is Normally distributed with mean 147 cm and SD 7.7 cm, about 18% of 12-year-old girls are shorter than 140 cm."
+
+Lecturer: **always sketch the curve**, and never stop at the calculation.
+
 ## Normal approximation to the Binomial and the Poisson
 
-On the module topic list [L10 slides, "Topics covered"]. The slides in the folder give little detail, so the source of each line is marked.
+On the module topic list [L10 slides, "Topics covered"]. The slides in the folder give little detail, so the source of each line is marked. Lecturer [video L6.1]: a Binomial looks Normal when n is large and p is around 0.5, to be discussed later in the module.
 
 **Why it works.** A Binomial count is a sum of n values of 0 or 1, so for large samples the CLT makes it roughly bell shaped [Sem6 slide 2]. A Poisson count with a large enough mean is also roughly bell shaped [L8, chi-squared slides].
 

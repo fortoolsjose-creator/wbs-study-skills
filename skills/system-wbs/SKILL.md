@@ -89,7 +89,12 @@ PEER stands for Point (one idea in the first sentence), Explanation (why it hold
 
 **Marketing task (strategy, positioning, pricing, brand, marketing plan, measurement).** Run steps 0 and 1, then hand the content work to `marketing-master-system-wbs`. It picks the phase, the lead skill and the supporting skills, and adds the textbook frameworks the installed skills lack. This skill keeps control of the scope rule, the evidence checks (steps 3 and 5), the clean-up (step 6), the final audit (step 7) and the AI use note (step 8). In step 2, take framework references from `marketing-master-system-wbs/references/sources.md` and raise each one to the verification level the brief expects. A framework from a skill counts as a tool and a source from the reference list counts as a citation.
 
-**Presentation or slides.** Step 1 with `brainstorming`, then `pptx` for the file. Run `no-ai-slop` on the slide text. Use `ux-writing` for short labels and button-style text.
+**Presentation or slides.** Read `references/slide-quality.md` first.
+1. Steps 0 and 1 with `brainstorming`. The plan is the list of slide titles, each one a full-sentence finding that together tells the argument.
+2. Steps 2 and 3 for every figure that goes on a slide, with a source line for each.
+3. Build with `pptx` on the slide master, with native editable charts. Use `ux-writing` for short labels.
+4. Step 5 on the titles read in order, then step 6 (`no-ai-slop`, `humanizer`) on the slide text.
+5. Run the six checks in `references/slide-quality.md`, look at every rendered slide, and report any check that failed or could not be run. Then steps 7 and 8.
 
 **Study session.** `deep-research-wbs` (`wbs/study-modes.md`): quiz, teach-back, explain. The brief's AI rule decides how much help is allowed.
 
@@ -104,6 +109,7 @@ PEER stands for Point (one idea in the first sentence), Explanation (why it hold
 - `brainstorming`: shapes a new structure or plan before building it.
 - `marketing-master-system-wbs`: the front door for marketing work. It routes a request through seven phases (diagnose, strategy, offer and price, plan and goals, execute, measure, operate) and names the lead skill for each.
 - `pptx` and `ux-writing`: slides and short interface-style copy.
+- `references/slide-quality.md`: finding-first titles, six checks and the AI slop tells to remove from slides.
 - `find-skills`: finds an installable skill when the task needs a capability this system lacks.
 
 ## Hand-off order
